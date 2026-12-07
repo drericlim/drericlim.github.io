@@ -10,7 +10,7 @@
  * Setup and testing: tools/vgr-sync/README.md. Master copy: this file in GitHub.
  */
 var SHEET_ID = '1E8TL6qWcpl7RqUT46GPLmxMvM08R-h863AVdJJajmJM';
-var MAIN_TAB = 'Sheet1';
+// The programme tab: the one named with the latest year (e.g. "2027"); if none is, the first tab.
 var PHOTOS_TAB = 'Photos';
 var REPO = 'drericlim/drericlim.github.io';
 var PATH = '_data/vgr-programme.csv';
@@ -43,8 +43,9 @@ function syncVgrProgramme() {
 
 function buildCsv_() {
   var ss = SpreadsheetApp.openById(SHEET_ID);
-  var main = ss.getSheetByName(MAIN_TAB);
-  if (!main) throw new Error('Tab "' + MAIN_TAB + '" not found in the vGR sheet.');
+  var years = ss.getSheets().filter(function (s) { return /^\d{4}$/.test(s.getName().trim()); });
+  years.sort(function (a, b) { return Number(b.getName()) - Number(a.getName()); });
+  var main = years[0] || ss.getSheets()[0];
   var values = main.getDataRange().getValues();
   var shown = main.getDataRange().getDisplayValues();
   var head = values[0].map(function (h) { return String(h).trim().toLowerCase(); });
