@@ -19,7 +19,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Home | `/` | v1.27 | 15 Nov 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
 | For patients | `/for-patients` | v1.12 | 15 Nov 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
 | For professionals | `/for-professionals` | v1.13 | 15 Nov 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
-| virtual Grand Rounds | `/virtual-grand-rounds` | v1.15 | 7 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
+| virtual Grand Rounds | `/virtual-grand-rounds` | v1.16 | 7 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
 | About | `/about` | v1.26 | 20 Nov 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
 | Contact | `/contact-us` | v1.6 | 15 Nov 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
 | Personalised care | `/personalised-care` | v1.8 | 15 Nov 2026 | `personalised-care/index.html` | not yet saved to Drive (see "Patient guides") |
@@ -43,6 +43,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **virtual Grand Rounds v1.16, 7 Dec**: the two main sponsor logos aligned vertically, at Professor Lim's request: AstraZeneca's lettering sits low beside its symbol, so its logo is lifted 13px (10px on phones) to line its wordmark up with Medtronic's.
 - **virtual Grand Rounds v1.15, 7 Dec**: partner logos balanced by eye rather than by box height, at Professor Lim's request (he still saw a mismatch in v1.14): the two main sponsors are the largest (Medtronic's solid wordmark 38px tall, AstraZeneca with its lighter lettering and symbol 54px) and Medela, the affiliate sponsor, is smaller (28px), all three on one row on a laptop; the logo addresses carry `?v=2` so browsers fetch the trimmed files rather than old copies (30px and 42px on phones). The Medela picture from the public logo website has a large empty border, so the page shows only its logo area; replace it with Medela's official file when it arrives. Upcoming sessions now list six talks after the featured one (was seven), his request; set in `tools/vgr-sync/sync.py` (`UPCOMING`).
 - **virtual Grand Rounds v1.14, 7 Dec**: partner logos enlarged to the height of the CME seal (68px; 48px on phones), at Professor Lim's request. The Medtronic and AstraZeneca SVGs had wide empty margins inside them, so their viewBoxes were trimmed to the logo itself; logos wider than 280px are scaled down to fit (Medtronic). Medela (still from a public logo website until the official file arrives) moves to a second row on laptops.
 - **virtual Grand Rounds v1.13, 7 Dec**: at Professor Lim's request, "Hosted by Professor Eric Lim and co-hosted by Dr Leanne Ashrafian." moved from the How to join section to the page header, under the introduction.
