@@ -1,15 +1,13 @@
 #!/usr/bin/env python3
 """Update the virtual Grand Rounds page from the programme sheet.
 
-Reads the "Website" tab of the vGR programme Google Sheet (published as CSV:
-Date, Title, Speaker, Institution), saves it to _data/vgr-programme.csv and
-rewrites the parts of virtual-grand-rounds/index.html that come from it:
+Reads _data/vgr-programme.csv (Date, Title, Speaker, Institution, Photo), which
+Code.gs saves there daily from the vGR programme sheet (see README.md), and rewrites the parts of virtual-grand-rounds/index.html that come from it:
 the upcoming sessions, the year's programme, the lecture count and the
 search-engine event data (JSON-LD). Everything else on the page is left alone.
 
-Usage:  python3 tools/vgr-sync/sync.py [URL or path to CSV]
-With no argument it reads the URL in tools/vgr-sync/sheet-url.txt.
-Speaker photos: the sheet's Photo column (from its "Photos" tab). A Google Drive
+Usage:  python3 tools/vgr-sync/sync.py [path or URL of a CSV; default _data/vgr-programme.csv]
+Speaker photos: the Photo column (from the sheet's "Photos" tab). A Google Drive
 link (shared "anyone with the link") is downloaded, cropped square, resized to
 400 by 400 and saved as assets/speakers/firstname-lastname.jpg. Any other link,
 such as a university profile page, is listed as needing Claude, and the speaker
@@ -213,7 +211,7 @@ def splice(src, start_mark, end_mark, new, after_start=False):
 
 
 def main():
-    src_arg = sys.argv[1] if len(sys.argv) > 1 else open(os.path.join(os.path.dirname(__file__), 'sheet-url.txt')).read().strip()
+    src_arg = sys.argv[1] if len(sys.argv) > 1 else DATA
     raw, rows = read_csv(src_arg)
     T = talks(rows)
     need = photos(T)
@@ -231,7 +229,8 @@ def main():
     page = re.sub(r'virtual Grand Rounds \d{4}: Free Thoracic', f'virtual Grand Rounds {year}: Free Thoracic', page)
     page = re.sub(r'The \d{4} series has finished', f'The {year} series has finished', page)
     old = open(PAGE, encoding='utf-8').read()
-    open(DATA, 'w', encoding='utf-8').write(raw if raw.endswith('\n') else raw + '\n')
+    if os.path.abspath(src_arg) != DATA:
+        open(DATA, 'w', encoding='utf-8').write(raw if raw.endswith('\n') else raw + '\n')
     if page != old:
         open(PAGE, 'w', encoding='utf-8').write(page)
         print(f'Updated the page: {N} talks in {year}.')

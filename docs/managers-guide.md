@@ -284,8 +284,8 @@ The programme on the virtual Grand Rounds page comes from Professor Lim's [vGR p
 
 - **Sheet1** is the working list: date, title, first speaker, the speaker's institution and country (for example "McGill University, Canada"), and private details such as email addresses. Only the first speaker is shown on the website. Weeks with a title but no speaker (a conference, Good Friday) are left off the website. Write "TBC" when the speaker is not yet known: the website shows "Speaker to be confirmed". Anything in brackets after a name, such as "(500)", is never shown. Talks are always at 8am UK time, so only the date is needed.
 - **Photos** is the list of speakers with a link to each one's photo. The best link is to the headshot the speaker sent, saved in the shared Google Drive folder "vGR speaker photos" (shared so that anyone with the link can view): the website downloads it, crops it square and shows it in a circle. A link to the speaker's page on their hospital or university website also works, but the website cannot fetch those by itself: ask Claude ("please get the vGR speaker photos") and it will save them. Until a photo arrives, the speaker shows a drawn placeholder. Speakers' names must be spelled the same on both tabs.
-- **Website** is filled in automatically from the other two tabs and holds only what the website shows (no email addresses). It is the only tab published for the website to read. **Do not type in it.**
-- **To update straight away** rather than waiting for 5pm: in GitHub, open the site's **Actions** tab, choose "vGR programme sync" and press **Run workflow**, or ask Claude to update the vGR page.
+- **How it reaches the website:** a small script in Professor Lim's Google account copies the date, title, first speaker, institution and photo link (never the email addresses or any other column) to the website every day between 5pm and 6pm UK time. The sheet itself is not published or shared. Keep the column names **Date**, **Topic**, **Speaker 1** and **Institution 1** as they are; other columns can be added or moved freely.
+- **To update straight away** rather than waiting for 5pm, ask Claude to update the vGR page, or open the script (script.google.com, "drericlim.com vGR programme sync"), choose **syncVgrProgramme** and press **Run**.
 - If something looks wrong on the website after 5pm, check the sheet first. The Actions tab shows each day's run; a red cross means it failed, and Claude can look at why.
 
 ## 6. Photos and logos
@@ -424,7 +424,7 @@ Last updated 6 November 2026.
 | File | Used on | What it holds |
 |---|---|---|
 | `_data/testimonials.yml` | Homepage "In their own words" | Patient testimonials, newest first |
-| `_data/vgr-programme.csv` | virtual Grand Rounds programme | Copy of the sheet's Website tab, written by the daily sync; do not edit here |
+| `_data/vgr-programme.csv` | virtual Grand Rounds programme | What the website shows from the vGR programme sheet, saved daily at 5pm by the script; do not edit here |
 | `_data/vgr-feedback.yml` | virtual Grand Rounds "In their own words" | Attendee and speaker quotes, newest first |
 | `_data/photo-rotation.yml` | Homepage and About | How often the rotating photos change |
 | `_data/about-films.yml` | About page | The three Vimeo films and their cover pictures |

@@ -26,7 +26,7 @@ Read `README.md` first. Its **Version register** is the single record of which v
 
 ## virtual Grand Rounds programme
 
-The programme, upcoming sessions and speaker photos on `/virtual-grand-rounds` are written by `tools/vgr-sync/sync.py` from Professor Lim's programme sheet (see the managers' guide, section 5, and the v1.12 entry in `README.md`). Do not edit those parts of the page by hand: change the sheet and run the "vGR programme sync" workflow, or run the script with a CSV of the Website tab. When asked to fetch speaker photos from profile-page links, save a square headshot as `assets/speakers/firstname-lastname.jpg` (400 by 400) and do not hotlink.
+The programme, upcoming sessions and speaker photos on `/virtual-grand-rounds` are written by `tools/vgr-sync/sync.py` from Professor Lim's programme sheet (see the managers' guide, section 5, and the v1.12 entry in `README.md`). Do not edit those parts of the page by hand: change the sheet; the Apps Script `tools/vgr-sync/Code.gs` copies it to `_data/vgr-programme.csv` at 5pm UK time and the "vGR programme sync" workflow rebuilds the page. To update at once, read the sheet with the Google Sheets connector, write the same five columns (Date, Title, Speaker, Institution, Photo; never emails) to `_data/vgr-programme.csv` and push. When asked to fetch speaker photos from profile-page links, save a square headshot as `assets/speakers/firstname-lastname.jpg` (400 by 400) and do not hotlink.
 
 ## Images
 
