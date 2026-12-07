@@ -18,6 +18,7 @@
 | For patients | `/for-patients` | Guides, articles and videos about conditions, operations and recovery |
 | For professionals | `/for-professionals` | Research, statistics teaching and the Thoracic Reflections articles |
 | virtual Grand Rounds | `/virtual-grand-rounds` | The teaching programme, upcoming talks and archive |
+| virtual Grand Rounds archive | `/grand-rounds-archive` | Every past lecture since 2021, to watch or listen to |
 | About | `/about` | Professor Lim's story, career, where he practises and the team |
 | Contact | `/contact-us` | The enquiry form, phone number and directions |
 
@@ -288,6 +289,15 @@ The programme on the virtual Grand Rounds page comes from Professor Lim's [vGR p
 - **To update straight away** rather than waiting for 5pm, ask Claude to update the vGR page, or open the script (script.google.com, "drericlim.com vGR programme sync"), choose **syncVgrProgramme** and press **Run**.
 - If something looks wrong on the website after 5pm, check the sheet first. The Actions tab shows each day's run; a red cross means it failed, and Claude can look at why.
 
+### The virtual Grand Rounds archive (built 7 December 2026)
+
+The archive page (`/grand-rounds-archive`) lists every past lecture, one year at a time. Everything on it comes from one file, `_data/vgr-archive.yml`, which the team can edit in GitHub (or ask Claude: "please add this talk to the vGR archive").
+
+- Each year starts with `- year: 2027` and lists its talks in date order. The newest year goes at the top of the file.
+- Each talk has: `date` (written 2027-01-22), `title`, `speaker` (no Dr or Professor), `institution` ("Institution, Country", as it was at the time of the talk), `vimeo` (the number at the end of the Vimeo address), `spotify` (the code at the end of an open.spotify.com/episode/ address) and, for the talks the audience rated highest, `star: true`. Leave out `vimeo` or `spotify` if there is none yet; a talk with no Vimeo number shows "Recording to follow".
+- Copy an existing talk, keep the spaces at the start of each line exactly as they are, and put words in "double quotes".
+- At the end of each year, Claude can move the year's programme across from the programme sheet in one go.
+
 ## 6. Photos and logos
 
 Every picture on the website is kept in GitHub, in the **`assets`** folder, with one folder for each kind of picture:
@@ -426,6 +436,7 @@ Last updated 6 November 2026.
 | `_data/testimonials.yml` | Homepage "In their own words" | Patient testimonials, newest first |
 | `_data/vgr-programme.csv` | virtual Grand Rounds programme | What the website shows from the vGR programme sheet, saved daily at 5pm by the script; do not edit here |
 | `_data/vgr-feedback.yml` | virtual Grand Rounds "In their own words" | Attendee and speaker quotes, newest first |
+| `_data/vgr-archive.yml` | virtual Grand Rounds archive | Every past lecture: date, title, speaker, institution, Vimeo and Spotify links, stars |
 | `_data/photo-rotation.yml` | Homepage and About | How often the rotating photos change |
 | `_data/about-films.yml` | About page | The three Vimeo films and their cover pictures |
 | `_data/publications.json` | For professionals, Publications | Professor Lim's papers, from A3. Not edited by hand |
