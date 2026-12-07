@@ -25,7 +25,7 @@ UK = ZoneInfo('Europe/London')
 URL = 'https://www.drericlim.com/virtual-grand-rounds'
 SPEAKERS = os.path.join(ROOT, 'assets', 'speakers')
 SOURCES = os.path.join(SPEAKERS, 'sources.csv')
-UPCOMING = 8  # featured session plus the next seven
+UPCOMING = 7  # featured session plus the next six (Professor Lim: seven looked unbalanced)
 e = lambda s: html.escape(s, quote=True)
 
 
