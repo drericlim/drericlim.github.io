@@ -24,6 +24,10 @@ Read `README.md` first. Its **Version register** is the single record of which v
 - **Contact:** Professor Lim prefers patients to make contact through the web form (15 Nov 2026). The telephone number is shown on the Contact page only (and in the JSON-LD for search engines). Everywhere else, including footers, link to the form on the Contact page (`/contact-us#message`) and do not print the number.
 - Mock-ups carry a version number (v0.x for drafts, v1.0 when approved, v1.1 and so on for later amendments).
 
+## virtual Grand Rounds programme
+
+The programme, upcoming sessions and speaker photos on `/virtual-grand-rounds` are written by `tools/vgr-sync/sync.py` from Professor Lim's programme sheet (see the managers' guide, section 5, and the v1.12 entry in `README.md`). Do not edit those parts of the page by hand: change the sheet and run the "vGR programme sync" workflow, or run the script with a CSV of the Website tab. When asked to fetch speaker photos from profile-page links, save a square headshot as `assets/speakers/firstname-lastname.jpg` (400 by 400) and do not hotlink.
+
 ## Images
 
 All images live in `assets/`, one folder per kind: `images/` (Professor Lim and the hospital), `team/`, `awards/`, `books/`, `partners/`, `speakers/`, `testimonials/`, `articles/`. Each folder has a `README.md` describing its contents and naming; keep it up to date and add new folder READMEs to `exclude` in `_config.yml`. File names are lower case with hyphens and say what the picture is (`sarah-booth.jpg`). Pages refer to images as `/assets/...`; social-preview and JSON-LD images use the full `https://www.drericlim.com/assets/...` address. Where a picture is expected but not yet supplied, the page already points at the expected file name and shows a fallback (initials or a drawn placeholder) until it is uploaded. Never hotlink images from Squarespace or other websites.

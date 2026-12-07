@@ -11,6 +11,7 @@ exclude:
   - assets/books/README.md
   - assets/partners/README.md
   - assets/speakers/README.md
+  - assets/speakers/sources.csv
   - assets/testimonials/README.md
   - assets/articles/README.md
   - assets/rotating/README.md

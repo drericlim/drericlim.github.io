@@ -1,0 +1,47 @@
+# Updates the virtual Grand Rounds page from the programme Google Sheet.
+# Runs every day at 5pm UK time (both crons fire; the check keeps the one that is 5pm in London),
+# and on demand from the Actions tab ("Run workflow"). See tools/vgr-sync/sync.py.
+name: vGR programme sync
+on:
+  schedule:
+    - cron: '0 16 * * *'
+    - cron: '0 17 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: vgr-sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Only at 5pm UK time
+        id: when
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Europe/London date +%H)" != "17" ]; then
+            echo "run=no" >> "$GITHUB_OUTPUT"; echo "Not 5pm in London; skipping."
+          else
+            echo "run=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.when.outputs.run == 'yes'
+      - uses: actions/setup-python@v5
+        if: steps.when.outputs.run == 'yes'
+        with:
+          python-version: '3.12'
+      - name: Update the page from the sheet
+        if: steps.when.outputs.run == 'yes'
+        run: |
+          if [ ! -s tools/vgr-sync/sheet-url.txt ]; then
+            echo "No sheet address in tools/vgr-sync/sheet-url.txt yet; nothing to do." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
+          pip install --quiet pillow
+          python3 tools/vgr-sync/sync.py
+      - name: Commit any changes
+        if: steps.when.outputs.run == 'yes'
+        run: |
+          git add -A virtual-grand-rounds/index.html _data/vgr-programme.csv assets/speakers
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git config user.name "vGR programme sync"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "virtual Grand Rounds: programme updated from the sheet"
+          git push

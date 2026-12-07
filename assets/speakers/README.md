@@ -4,7 +4,8 @@ Headshots of virtual Grand Rounds speakers.
 
 ## In this folder
 
-- Empty so far. Until a photo is added, the site shows the speaker's initials.
+- Saved automatically every day at 5pm UK time from the Photos tab of the vGR programme sheet (Google Drive links), or by Claude on request (profile-page links). Until a photo is added, the site shows a drawn placeholder.
+- `sources.csv`: which sheet link each photo came from, so the sync downloads a photo again only when its link changes. Not published.
 
 ## Naming
 

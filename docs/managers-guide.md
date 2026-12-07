@@ -278,6 +278,16 @@ The virtual Grand Rounds page has its own "In their own words" section, with com
 
 ---
 
+### The virtual Grand Rounds programme (built 7 December 2026)
+
+The programme on the virtual Grand Rounds page comes from Professor Lim's [vGR programme sheet](https://docs.google.com/spreadsheets/d/1E8TL6qWcpl7RqUT46GPLmxMvM08R-h863AVdJJajmJM). The website updates itself from it **every day at 5pm UK time**, so there is nothing to send or tell anyone.
+
+- **Sheet1** is the working list: date, title, first speaker, the speaker's institution and country (for example "McGill University, Canada"), and private details such as email addresses. Only the first speaker is shown on the website. Weeks with a title but no speaker (a conference, Good Friday) are left off the website. Write "TBC" when the speaker is not yet known: the website shows "Speaker to be confirmed". Anything in brackets after a name, such as "(500)", is never shown. Talks are always at 8am UK time, so only the date is needed.
+- **Photos** is the list of speakers with a link to each one's photo. The best link is to the headshot the speaker sent, saved in the shared Google Drive folder "vGR speaker photos" (shared so that anyone with the link can view): the website downloads it, crops it square and shows it in a circle. A link to the speaker's page on their hospital or university website also works, but the website cannot fetch those by itself: ask Claude ("please get the vGR speaker photos") and it will save them. Until a photo arrives, the speaker shows a drawn placeholder. Speakers' names must be spelled the same on both tabs.
+- **Website** is filled in automatically from the other two tabs and holds only what the website shows (no email addresses). It is the only tab published for the website to read. **Do not type in it.**
+- **To update straight away** rather than waiting for 5pm: in GitHub, open the site's **Actions** tab, choose "vGR programme sync" and press **Run workflow**, or ask Claude to update the vGR page.
+- If something looks wrong on the website after 5pm, check the sheet first. The Actions tab shows each day's run; a red cross means it failed, and Claude can look at why.
+
 ## 6. Photos and logos
 
 Every picture on the website is kept in GitHub, in the **`assets`** folder, with one folder for each kind of picture:
@@ -376,7 +386,7 @@ These sections of the guide will be added as each piece is built:
 
 - **The contact form:** where enquiries arrive and how to reply.
 - **Privacy notice:** what the practice tells patients about their data.
-- **virtual Grand Rounds:** updating the programme, speakers and the Zoom registration link. **Agreed on 1 November 2026, not yet built:** Annie will keep next year's programme in a shared Google Sheet. One tab, *Website*, will hold only what the website shows (date, title, speaker, institution, country, a Status column, and a link to the speaker's photo); planning notes, fees and Zoom links stay on other tabs. Every day at 5pm the website will read that tab and update itself; only rows marked Confirmed appear. Talks are always at 8am UK time, so only the date is needed. Speaker photos: save the headshot the speaker sent into the shared Drive folder "vGR speaker photos", copy its link and paste it into the sheet; the website crops and resizes it and shows the speaker's initials until a photo arrives. Please don't paste links to university web pages (they are usually not a photo, and the photo is not ours to copy) or put pictures inside the sheet (they cannot be read back out).
+- **virtual Grand Rounds:** the Zoom registration link. (The programme and speaker photos now update from the sheet: see section 5.)
 - **Testimonials by email:** live on trial from 15 November 2026 for Professor Lim's own forwards (section 5); for Professor Lim's and Maria's forwards.
 - **Publications (For professionals page):** the list of Professor Lim's papers comes from A3, his academic record, not from anything the team types. It is kept in `_data/publications.json` and written into the page by a small script (`tools/publications/build.py`). To add or correct a paper, change it in A3, then ask Claude: "Please update the publications on drericlim.com from A3." As of 15 November 2026 the list on the test site is a provisional copy; how A3 passes its list to the website is still being settled.
 - **Thoracic Reflections:** shown as "Coming soon" until the first essays are ready. The full design for the section is saved in `docs/thoracic-reflections-section-v1.8.html`.
@@ -404,7 +414,7 @@ Last updated 6 November 2026.
 | `assets/books/` | About page, books | `integrated-textbook-of-medicine-and-surgery.jpg`, `churchills-pocketbook-of-differential-diagnosis.jpg` | None |
 | `assets/films/` | About page, cover pictures for the three films | `vimeo-199325659.jpg`, `vimeo-199445739.jpg`, `vimeo-231725351.jpg` | None |
 | `assets/partners/` | virtual Grand Rounds page, partner logos | `astrazeneca.svg`, `medtronic.svg` | Official Medtronic, AstraZeneca and Medela logos |
-| `assets/speakers/` | virtual Grand Rounds page, speaker headshots | none yet | Speaker headshots |
+| `assets/speakers/` | virtual Grand Rounds page, speaker headshots | none yet | Saved by the daily sync from the sheet's Photos tab (400 by 400, named after the speaker); `sources.csv` records which link each came from |
 | `assets/testimonials/` | Homepage quotes and the future testimonials page | `duilio-barbosa.jpg`, `erika-dwek.jpg`, `richard-warren.jpg`, `rachel-loye.jpg` | None |
 | `assets/articles/` | Patient guides (the round picture at the top of each guide), articles and Thoracic Reflections | `single-keyhole-surgery-stone.jpg`, `personalised-care-stone.jpg`, `your-consultation-stone.jpg`, `your-operation-stone.jpg` (800 by 800; Your operation shows Professor Lim operating, his own choice; the others are stand-ins cropped from photos already on the site) | A picture of its own for each guide, square, at least 800 by 800, subject in the middle. Your recovery has none yet |
 | `assets/icons/` | Every page: the logo beside Professor Lim's name, the browser-tab icon and phone icons | Logo files (`logo-on-dark.svg`, `logo-on-light.svg` and PNG copies), icon files (`favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`) and their sources | None |
@@ -414,6 +424,7 @@ Last updated 6 November 2026.
 | File | Used on | What it holds |
 |---|---|---|
 | `_data/testimonials.yml` | Homepage "In their own words" | Patient testimonials, newest first |
+| `_data/vgr-programme.csv` | virtual Grand Rounds programme | Copy of the sheet's Website tab, written by the daily sync; do not edit here |
 | `_data/vgr-feedback.yml` | virtual Grand Rounds "In their own words" | Attendee and speaker quotes, newest first |
 | `_data/photo-rotation.yml` | Homepage and About | How often the rotating photos change |
 | `_data/about-films.yml` | About page | The three Vimeo films and their cover pictures |
