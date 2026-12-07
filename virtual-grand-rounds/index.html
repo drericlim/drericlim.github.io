@@ -777,7 +777,7 @@ footer .base{border-top:1px solid rgba(255,255,255,.12);margin-top:50px;padding-
 .sup-lbl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--text-soft);margin-bottom:16px;}
 .partners{list-style:none;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:flex-start;}
 .partner{display:flex;flex-direction:column;align-items:flex-start;gap:6px;}
-.partner img{display:block;height:54px;width:auto;max-width:none;transition:opacity .2s;}.partner img.lg-wordmark{height:38px;margin:8px 0;}.partner img.az{transform:translateY(-13px);}.p-crop{display:block;position:relative;overflow:hidden;width:145px;height:28px;margin:13px 0;}.p-crop img{position:absolute;left:-8px;top:-67px;width:161px;height:161px;margin:0;}
+.partner img{display:block;height:54px;width:auto;max-width:none;transition:opacity .2s;}.partner img.lg-wordmark{height:34px;margin:10px 0;}.partners li.p-aff{border-left:1px solid #E3E9F0;padding-left:28px;align-self:stretch;}.partners li.p-aff.p-wrap{border-left:0;padding-left:0;}.partner img.az{transform:translateY(-13px);}.p-crop{display:block;position:relative;overflow:hidden;width:145px;height:28px;margin:13px 0;}.p-crop img{position:absolute;left:-8px;top:-67px;width:161px;height:161px;margin:0;}
 a.partner:hover img{opacity:.75;}
 .partner [hidden]{display:none!important;}
 a.partner:focus-visible{outline:2px solid var(--blue);outline-offset:4px;}
@@ -790,7 +790,7 @@ a.partner:focus-visible{outline:2px solid var(--blue);outline-offset:4px;}
 .cme-text strong{display:block;font-family:var(--serif);font-weight:400;font-size:21px;color:var(--ink);}
 .cme-text span{display:block;font-size:13.5px;line-height:1.45;color:var(--text-soft);max-width:31ch;margin-top:3px;}
 @media(max-width:900px){.support-in{grid-template-columns:1fr;}.sup-cme{padding:22px 0 0;border-left:0;border-top:1px solid #E3E9F0;}}
-@media(max-width:480px){.partners{gap:16px 28px;}.partner img{height:42px;}.partner img.lg-wordmark{height:30px;margin:6px 0;}.partner img.az{transform:translateY(-10px);}.p-crop{width:114px;height:22px;margin:10px 0;}.p-crop img{left:-6px;top:-52px;width:127px;height:127px;}.p-name{line-height:42px;}}
+@media(max-width:480px){.partners{gap:16px 28px;}.partner img{height:42px;}.partner img.lg-wordmark{height:27px;margin:7px 0;}.partners li.p-aff{border-left:0;padding-left:0;}.partner img.az{transform:translateY(-10px);}.p-crop{width:114px;height:22px;margin:10px 0;}.p-crop img{left:-6px;top:-52px;width:127px;height:127px;}.p-name{line-height:42px;}}
 .site-nav .brand{display:flex;align-items:center;gap:12px;}
 .site-nav .brand .brand-logo{display:block;width:45px;height:36px;flex:none;}
 .site-nav .brand .brand-text{display:block;font:inherit;letter-spacing:inherit;text-transform:none;opacity:1;margin:0;}
@@ -896,9 +896,9 @@ main section.film-band{padding:60px 0;}
     <div class="sup-partners">
       <h2 class="sup-lbl" id="support-title">Free to attend, thanks to our partners</h2>
       <ul class="partners">
-      <li><a class="partner" href="https://www.medtronic.com/" target="_blank" rel="sponsored noopener"><img class="lg-wordmark" src="/assets/partners/medtronic.svg?v=2" alt="Medtronic" width="217" height="38" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="p-name" hidden>Medtronic</span></a></li>
+      <li><a class="partner" href="https://www.medtronic.com/" target="_blank" rel="sponsored noopener"><img class="lg-wordmark" src="/assets/partners/medtronic.svg?v=2" alt="Medtronic" width="194" height="34" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="p-name" hidden>Medtronic</span></a></li>
       <li><a class="partner" href="https://www.astrazeneca.co.uk/" target="_blank" rel="sponsored noopener"><img class="az" src="/assets/partners/astrazeneca.svg?v=2" alt="AstraZeneca" width="204" height="54" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="p-name" hidden>AstraZeneca</span></a></li>
-      <li><a class="partner" href="https://www.medela.com/" target="_blank" rel="sponsored noopener"><span class="p-crop"><img src="https://images.seeklogo.com/logo-png/18/1/medela-logo-png_seeklogo-188552.png" alt="Medela" width="161" height="161" loading="lazy" onerror="this.parentNode.hidden=true;this.parentNode.nextElementSibling.hidden=false"></span><span class="p-name" hidden>Medela</span><span class="p-role">Affiliate sponsor</span></a></li>
+      <li class="p-aff"><a class="partner" href="https://www.medela.com/" target="_blank" rel="sponsored noopener"><span class="p-crop"><img src="https://images.seeklogo.com/logo-png/18/1/medela-logo-png_seeklogo-188552.png" alt="Medela" width="161" height="161" loading="lazy" onerror="this.parentNode.hidden=true;this.parentNode.nextElementSibling.hidden=false"></span><span class="p-name" hidden>Medela</span><span class="p-role">Affiliate sponsor</span></a></li>
       </ul>
     </div>
     <div class="sup-cme">
@@ -1226,6 +1226,10 @@ main section.film-band{padding:60px 0;}
 <script>
 /* Archive year cards: a different highlight on each visit (v1.17). The first is the default without JavaScript. */
 document.querySelectorAll('.year[data-sums]').forEach(function(c){var o=c.getAttribute('data-sums').split('|'),e=c.querySelector('.y-sum');if(e&&o.length)e.textContent='Including '+o[Math.floor(Math.random()*o.length)];});
+</script>
+<script>
+/* Partner divider: drop the line before Medela when it wraps onto its own row (v1.18). */
+(function(){var a=document.querySelector('.partners li.p-aff'),f=document.querySelector('.partners li');if(!a||!f)return;function c(){a.classList.remove('p-wrap');if(a.offsetTop>f.offsetTop+8)a.classList.add('p-wrap');}c();addEventListener('resize',c);addEventListener('load',c);})();
 </script>
 </body>
 </html>
