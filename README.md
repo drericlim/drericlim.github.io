@@ -19,7 +19,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Home | `/` | v1.27 | 15 Nov 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
 | For patients | `/for-patients` | v1.12 | 15 Nov 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
 | For professionals | `/for-professionals` | v1.13 | 15 Nov 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
-| virtual Grand Rounds | `/virtual-grand-rounds` | v1.22 | 7 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
+| virtual Grand Rounds | `/virtual-grand-rounds` | v1.23 | 18 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
 | About | `/about` | v1.26 | 20 Nov 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
 | Contact | `/contact-us` | v1.6 | 15 Nov 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
 | Personalised care | `/personalised-care` | v1.8 | 15 Nov 2026 | `personalised-care/index.html` | not yet saved to Drive (see "Patient guides") |
@@ -44,6 +44,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **virtual Grand Rounds v1.23, 18 Dec**: the "Register for your free place" button in How to join now opens Professor Lim's Zoom Events registration page for the 2027 series (first session Friday 22 January 2027, 08:00 UK time), in a new tab. Zoom does not allow its registration form to be embedded, so the site links to it. The two "Register free" buttons higher up still lead to How to join.
 - **virtual Grand Rounds archive v0.6 (draft), 7 Dec: new page `/grand-rounds-archive`.** Built to the layout Professor Lim chose on mock-ups v0.1 to v0.5 (claude.ai artifact "virtual Grand Rounds archive"): a row of years (2026 to 2021), one year shown at a time with the newest first, each year in two balanced columns by month (a month split across the columns is marked "continued"), and one search box across every year. No Dr/Prof titles (his choice); institutions as at the time of the talk, in full, "Institution, Country". All 225 talks (2026: 34, 2025: 38, 2024: 40, 2023: 38, 2022: 35, 2021: 40, the 2021 series starting in December 2020) are kept in `_data/vgr-archive.yml`, taken from the old Squarespace pages (`/brompton-grand-rounds` and `/grand-rounds-2021` to `/grand-rounds-2025`) and checked against the Vimeo and Spotify records. Watch plays the Vimeo recording in a player over the page; Listen plays the Spotify episode on a computer and opens the Spotify app on a phone; links that are not yet proper episode links open Spotify in a new tab. The audience's top-rated talks on the old 2023 to 2025 pages carry a gold star; 2026 has none until he chooses. Addresses such as `/grand-rounds-archive#2024` open that year. JSON-LD lists every recording as a VideoObject. Still to come from his team: correct Spotify links for the 2026 talks whose link opens the podcast's main page or an old app link, and confirmation of the November order (Chang 20 November, He 27 November for now).
 - **virtual Grand Rounds v1.22, 7 Dec**: the archive section links to the new archive page and now has six year cards (2026 added, with six rotating highlights) in three columns, read down each column; counts read "225 lectures from six years" and "225 Lectures since 2021"; the cards say "video and podcast" (2024 to 2026) or "video" (2021 to 2023) and "Watch 2025" and so on.
 - **virtual Grand Rounds v1.21, 7 Dec**: Professor Lim approved the logo sizes ("perfect") and asked for AstraZeneca to be listed first, before Medtronic; sizes and baseline unchanged.
@@ -274,5 +275,4 @@ GitHub Pages builds these pages, so **after every push check that the build succ
 - **Thoracic Reflections**: restore the full section from `docs/thoracic-reflections-section-v1.8.html` when the first essays are ready.
 - The `/testimonials` page is built (draft); it needs Professor Lim's approval and a header picture.
 - Check the photo beside Tony Marsh's testimonial (it shows a woman and a baby).
-- The virtual Grand Rounds registration link (Zoom) is a placeholder.
 - Vimeo: each About page film must list `drericlim.com`, `www.drericlim.com` and `drericlim.github.io` under Privacy → "Where can this be embedded?" (Specific domains). Requested from Professor Lim on 25 Oct 2026.

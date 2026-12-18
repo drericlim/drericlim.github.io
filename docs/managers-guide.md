@@ -396,7 +396,7 @@ These sections of the guide will be added as each piece is built:
 
 - **The contact form:** where enquiries arrive and how to reply.
 - **Privacy notice:** what the practice tells patients about their data.
-- **virtual Grand Rounds:** the Zoom registration link. (The programme and speaker photos now update from the sheet: see section 5.)
+- **virtual Grand Rounds registration:** from 18 December 2026 the "Register for your free place" button on the virtual Grand Rounds page opens the series' Zoom Events registration page, set up in Professor Lim's Zoom account. Registration questions, reminder emails and branding are changed in Zoom, not on the website. If Zoom ever gives the series a new registration link, ask Claude: "Please change the vGR registration link to ...". (The programme and speaker photos update from the sheet: see section 5.)
 - **Testimonials by email:** live on trial from 15 November 2026 for Professor Lim's own forwards (section 5); for Professor Lim's and Maria's forwards.
 - **Publications (For professionals page):** the list of Professor Lim's papers comes from A3, his academic record, not from anything the team types. It is kept in `_data/publications.json` and written into the page by a small script (`tools/publications/build.py`). To add or correct a paper, change it in A3, then ask Claude: "Please update the publications on drericlim.com from A3." As of 15 November 2026 the list on the test site is a provisional copy; how A3 passes its list to the website is still being settled.
 - **Thoracic Reflections:** shown as "Coming soon" until the first essays are ready. The full design for the section is saved in `docs/thoracic-reflections-section-v1.8.html`.
