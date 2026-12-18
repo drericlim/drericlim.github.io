@@ -23,6 +23,7 @@ PAGE = os.path.join(ROOT, 'virtual-grand-rounds', 'index.html')
 DATA = os.path.join(ROOT, '_data', 'vgr-programme.csv')
 UK = ZoneInfo('Europe/London')
 URL = 'https://www.drericlim.com/virtual-grand-rounds'
+REGISTER = 'https://events.zoom.us/ev/Atfk5Lw7Q5BLE9VBYSBBcOugQpjvpb2Hp1QrOvBb-7NGgZHX9O9x~Ajwl4rQ0tiJAd0SXOjsLJphkMhoDFN2sVE730wv1vcJAkRLuUhbe33SkyA'  # Zoom Events registration for the series (also in the How to join button)
 SPEAKERS = os.path.join(ROOT, 'assets', 'speakers')
 SOURCES = os.path.join(SPEAKERS, 'sources.csv')
 UPCOMING = 7  # featured session plus the next six (Professor Lim: seven looked unbalanced)
@@ -152,7 +153,7 @@ def upcoming(T):
         <p class="s-label" id="spot-when">Next session · {s["loc"]:%A} {s["loc"].day} {s["loc"]:%B}, 08:00 UK time</p>
         <h3 class="s4-title" id="spot-title">{e(s["title"])}</h3>
         <p class="s4-who"><strong id="spot-who">{e(s["who"] or "Speaker to be confirmed")}</strong><br><span id="spot-inst">{e(s["inst"])}</span></p>
-        <div class="s4-act"><a class="btn-light" href="#join">Register free</a><a class="s-cal light" id="spot-cal" href="{ics(s)}" download="{fname(s)}">Add to calendar</a></div>
+        <div class="s4-act"><a class="btn-light" href="{REGISTER}" target="_blank" rel="noopener">Register free<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a><a class="s-cal light" id="spot-cal" href="{ics(s)}" download="{fname(s)}">Add to calendar</a></div>
       </div>
       <div class="s4-pwrap">{avatar(s, "s4-photo", spot=True)}</div>
     </article>
