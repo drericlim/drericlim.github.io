@@ -4,6 +4,8 @@
  * Runs in Professor Lim's Google account (Apps Script), every day between 5pm and 6pm UK time.
  * It reads the main tab of the vGR programme sheet and the Photos tab, keeps only what the
  * website shows (date, title, first speaker, institution, photo link; never email addresses),
+ * and only names a speaker once the Status column (J) says "Confirmed": until then the talk is
+ * listed with its title and "Speaker to be confirmed", with no name, institution or photo,
  * and saves it to _data/vgr-programme.csv in GitHub if anything changed. GitHub then rebuilds
  * the vGR page from that file (.github/workflows/vgr-sync.yml runs tools/vgr-sync/sync.py).
  *
@@ -51,10 +53,11 @@ function buildCsv_() {
   var head = values[0].map(function (h) { return String(h).trim().toLowerCase(); });
   var col = function (name) {
     var i = head.indexOf(name);
-    if (i < 0) throw new Error('Column "' + name + '" not found in ' + MAIN_TAB + '.');
+    if (i < 0) throw new Error('Column "' + name + '" not found in the ' + main.getName() + ' tab.');
     return i;
   };
   var cDate = col('date'), cTitle = col('topic'), cSpeaker = col('speaker 1'), cInst = col('institution 1');
+  var cStatus = col('status');
 
   var photos = {};
   var p = ss.getSheetByName(PHOTOS_TAB);
@@ -68,7 +71,13 @@ function buildCsv_() {
     if (d === '' || d === null) continue;
     var date = d instanceof Date ? Utilities.formatDate(d, 'Europe/London', 'dd/MM/yyyy') : String(shown[i][cDate]).trim();
     var speaker = clean_(shown[i][cSpeaker]);
-    out.push([date, String(shown[i][cTitle]).trim(), speaker, String(shown[i][cInst]).trim(), photos[speaker.toLowerCase()] || '']);
+    var title = String(shown[i][cTitle]).trim();
+    // Invited but not yet accepted: show the title only. The name never leaves the sheet.
+    if (speaker && !/^confirmed/i.test(String(shown[i][cStatus]).trim())) {
+      out.push([date, title, 'TBC', '', '']);
+      continue;
+    }
+    out.push([date, title, speaker, String(shown[i][cInst]).trim(), photos[speaker.toLowerCase()] || '']);
   }
   return out.map(function (r) { return r.map(csvCell_).join(','); }).join('\n') + '\n';
 }
