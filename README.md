@@ -34,7 +34,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Pleural effusion | `/pleural-effusion-surgery` | v1.0 | 20 Dec 2026 | `pleural-effusion-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
 | Mediastinal surgery | `/mediastinal-surgery` | v1.0 | 20 Dec 2026 | `mediastinal-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
 | Airway and blood vessel reconstruction | `/airway-reconstruction` | v1.1 | 20 Dec 2026 | `airway-reconstruction/index.html` | not yet saved to Drive (see "Patient guides") |
-| Day case thoracic surgery | `/day-case-thoracic-surgery` | v1.0 | 20 Dec 2026 | `day-case-thoracic-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
+| Day case thoracic surgery | `/day-case-thoracic-surgery` | v1.1 | 20 Dec 2026 | `day-case-thoracic-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
 | Single keyhole surgery | `/single-keyhole-surgery` | v1.0 | 20 Dec 2026 | `single-keyhole-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
 | Pericardial effusion | `/keyhole-surgery-for-pericardial-effusion` | v1.0 | 20 Dec 2026 | `keyhole-surgery-for-pericardial-effusion/index.html` | not yet saved to Drive (see "Patient guides") |
 | Lung cancer screening | `/lung-cancer-screening` | v1.0 | 20 Dec 2026 | `lung-cancer-screening/index.html` | not yet saved to Drive (see "Patient guides") |
@@ -59,6 +59,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **Day case thoracic surgery v1.1, 20 Dec**: Caroline Van Oss's quote now uses exactly the same pull-quote style as Personalised care (his request), with her name in a small line below (new `pull-by` style in the patient-guide layout). Wording unchanged.
 - **Home v1.31, For patients v1.17, 20 Dec**: the Day case thoracic surgery card and homepage topic link renamed "Day case surgery" (his choice). The "Surgical techniques" heading, the page address and its title and SEO are unchanged.
 - **Home v1.30, For patients v1.16, 20 Dec**: under Surgical techniques, the Mediastinal surgery card is now "Sub-xiphoid keyhole surgery", with the line "Through a single incision below the breastbone, for thymoma and other mediastinal masses" (his choice; "mediastinal surgery" did not read as a technique). The homepage topic list uses the same name. The page address /mediastinal-surgery and its title and SEO are unchanged.
 - **Single keyhole surgery, v1.0, 20 Dec (approved)**: text reviewed and approved by Professor Lim in the Claude doc "Single keyhole surgery: patient page text". Changes from v0.15: consultant since 2007; VIOLET publication line and NIHR's current name; his VIOLET single- vs multiple-incision pain plot added as a figure (new folder `assets/figures/`, figure style added to the patient-guide layout); new section "Why I do not offer robotic surgery" (his reasoning: 3 to 5 incisions, more pain); drains and same-day discharge aligned with Day case (linked); link to Airway and blood vessel reconstruction; shorter SEO title.
