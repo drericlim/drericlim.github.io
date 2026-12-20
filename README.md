@@ -35,6 +35,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Mediastinal surgery | `/mediastinal-surgery` | v1.0 | 20 Dec 2026 | `mediastinal-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
 | Airway and blood vessel reconstruction | `/airway-reconstruction` | v1.1 | 20 Dec 2026 | `airway-reconstruction/index.html` | not yet saved to Drive (see "Patient guides") |
 | Day case thoracic surgery | `/day-case-thoracic-surgery` | v1.0 | 20 Dec 2026 | `day-case-thoracic-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
+| Single keyhole surgery | `/single-keyhole-surgery` | v1.0 | 20 Dec 2026 | `single-keyhole-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
 | Pericardial effusion | `/keyhole-surgery-for-pericardial-effusion` | v1.0 | 20 Dec 2026 | `keyhole-surgery-for-pericardial-effusion/index.html` | not yet saved to Drive (see "Patient guides") |
 | Lung cancer screening | `/lung-cancer-screening` | v1.0 | 20 Dec 2026 | `lung-cancer-screening/index.html` | not yet saved to Drive (see "Patient guides") |
 | Lung screening FAQs | `/lung-screening-faqs` | v1.0 | 20 Dec 2026 | `lung-screening-faqs/index.html` | not yet saved to Drive (see "Patient guides") |
@@ -48,7 +49,6 @@ These pages are built and can be seen on the test site, but Professor Lim has no
 
 | Page | Address | Draft version | Built on | File |
 |---|---|---|---|---|
-| Single keyhole surgery | `/single-keyhole-surgery` | v0.15 | 20 Dec 2026 | `single-keyhole-surgery/index.html` |
 | Your consultation | `/your-consultation` | v0.34 | 20 Dec 2026 | `your-consultation/index.html` |
 | Your operation | `/your-operation` | v0.22 | 20 Dec 2026 | `your-operation/index.html` |
 | Your recovery (new page) | `/your-recovery` | v0.15 | 20 Dec 2026 | `your-recovery/index.html` |
@@ -59,6 +59,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **Single keyhole surgery, v1.0, 20 Dec (approved)**: text reviewed and approved by Professor Lim in the Claude doc "Single keyhole surgery: patient page text". Changes from v0.15: consultant since 2007; VIOLET publication line and NIHR's current name; his VIOLET single- vs multiple-incision pain plot added as a figure (new folder `assets/figures/`, figure style added to the patient-guide layout); new section "Why I do not offer robotic surgery" (his reasoning: 3 to 5 incisions, more pain); drains and same-day discharge aligned with Day case (linked); link to Airway and blood vessel reconstruction; shorter SEO title.
 - **Day case thoracic surgery, v1.0, 20 Dec (new page)**: same address as the old site. Text copied from the Squarespace page, then edited and approved by Professor Lim in the Claude doc "Day case thoracic surgery: patient page text". Headings and "In brief" added; the old unlisted reference [1] identified as Abdul Khader 2023 JTCVS Open (107 patients; the old page said 100), checked against PubMed; admission time and discharge reassurance aligned with Your operation; LaingBuisson 2025 award added (linked to /about#career); Caroline Van Oss's quote kept on the page as a pull quote (his choice). He wants to add a photo of his first day case lobectomy patient beside that sentence later. SEO: new title and description. No header picture yet.
 - **Airway and blood vessel reconstruction v1.1, Home v1.29, For patients v1.15, 20 Dec**: page retitled "Airway and blood vessel reconstruction" (his request, as it covers both); SEO title and line under the title changed to match; address unchanged (/airway-reconstruction). The homepage topic list and the For patients card now use the new name, and the card text mentions blood vessels.
 - **Airway reconstruction, v1.0, 20 Dec (new page)**: new address /airway-reconstruction (the old Squarespace page was /re-constructions-surgery; redirect it when the site moves). Professor Lim's own new text, edited and approved in the Claude doc "Airway reconstruction: patient page text". Group Surgical techniques. "In brief" added; two references (ENETS 2015, Sarraf 2008, which the old page's "Read more" linked to), checked against PubMed. SEO: new title and description. No header picture yet.
