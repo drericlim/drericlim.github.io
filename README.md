@@ -16,8 +16,8 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 
 | Page | Address | Approved version | Approved on | File in this repository | Copy in Google Drive |
 |---|---|---|---|---|---|
-| Home | `/` | v1.29 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
-| For patients | `/for-patients` | v1.15 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
+| Home | `/` | v1.30 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
+| For patients | `/for-patients` | v1.16 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
 | For professionals | `/for-professionals` | v1.14 | 20 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.25 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
 | About | `/about` | v1.27 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
@@ -59,6 +59,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **Home v1.30, For patients v1.16, 20 Dec**: under Surgical techniques, the Mediastinal surgery card is now "Sub-xiphoid keyhole surgery", with the line "Through a single incision below the breastbone, for thymoma and other mediastinal masses" (his choice; "mediastinal surgery" did not read as a technique). The homepage topic list uses the same name. The page address /mediastinal-surgery and its title and SEO are unchanged.
 - **Single keyhole surgery, v1.0, 20 Dec (approved)**: text reviewed and approved by Professor Lim in the Claude doc "Single keyhole surgery: patient page text". Changes from v0.15: consultant since 2007; VIOLET publication line and NIHR's current name; his VIOLET single- vs multiple-incision pain plot added as a figure (new folder `assets/figures/`, figure style added to the patient-guide layout); new section "Why I do not offer robotic surgery" (his reasoning: 3 to 5 incisions, more pain); drains and same-day discharge aligned with Day case (linked); link to Airway and blood vessel reconstruction; shorter SEO title.
 - **Day case thoracic surgery, v1.0, 20 Dec (new page)**: same address as the old site. Text copied from the Squarespace page, then edited and approved by Professor Lim in the Claude doc "Day case thoracic surgery: patient page text". Headings and "In brief" added; the old unlisted reference [1] identified as Abdul Khader 2023 JTCVS Open (107 patients; the old page said 100), checked against PubMed; admission time and discharge reassurance aligned with Your operation; LaingBuisson 2025 award added (linked to /about#career); Caroline Van Oss's quote kept on the page as a pull quote (his choice). He wants to add a photo of his first day case lobectomy patient beside that sentence later. SEO: new title and description. No header picture yet.
 - **Airway and blood vessel reconstruction v1.1, Home v1.29, For patients v1.15, 20 Dec**: page retitled "Airway and blood vessel reconstruction" (his request, as it covers both); SEO title and line under the title changed to match; address unchanged (/airway-reconstruction). The homepage topic list and the For patients card now use the new name, and the card text mentions blood vessels.
