@@ -8,7 +8,7 @@ For each page listed in `pages.json`:
 
 1. It looks up the page's approved version in the **Version register** in `README.md`. Drafts (v0.x) are never saved.
 2. It fetches the page from GitHub at the latest commit and changes the search-engine setting from `noindex, nofollow` to `index, follow`.
-3. If that differs from the newest Drive copy, it saves `YYYYMMDD-<name>.html` (for example `20261106-hub-about.html`) and checks that its size is exactly the repository file's size minus 4 bytes. Only then does it rename the old copy, for example `20261101-hub-about-v1.13-superseded.html`. If the size is wrong, it deletes the new copy and leaves the old one as it was.
+3. If that differs from the newest Drive copy, it saves `YYYYMMDD-<name>-v<version>.html` (for example `20261220-hub-about-v1.27.html`; from 20 Dec 2026 every copy's name carries its date and version, at Professor Lim's request) and checks that its size is exactly the repository file's size minus 4 bytes. Only then does it rename the old copy, for example `20261220-hub-about-v1.27-superseded.html` (older copies saved without a version, such as `20261101-hub-about.html`, become `20261101-hub-about-v1.13-superseded.html`). If the size is wrong, it deletes the new copy and leaves the old one as it was.
 4. If a page changes twice in one day, that day's copy is updated rather than superseded.
 5. It writes the version (and the GitHub commit) into each copy's Drive **description**. That is how it knows which version number to put in the name when the copy is superseded.
 
