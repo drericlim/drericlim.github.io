@@ -16,13 +16,13 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 
 | Page | Address | Approved version | Approved on | File in this repository | Copy in Google Drive |
 |---|---|---|---|---|---|
-| Home | `/` | v1.27 | 15 Nov 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
-| For patients | `/for-patients` | v1.12 | 15 Nov 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
-| For professionals | `/for-professionals` | v1.13 | 15 Nov 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
-| virtual Grand Rounds | `/virtual-grand-rounds` | v1.24 | 18 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
-| About | `/about` | v1.26 | 20 Nov 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
-| Contact | `/contact-us` | v1.6 | 15 Nov 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
-| Personalised care | `/personalised-care` | v1.8 | 15 Nov 2026 | `personalised-care/index.html` | not yet saved to Drive (see "Patient guides") |
+| Home | `/` | v1.28 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
+| For patients | `/for-patients` | v1.13 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
+| For professionals | `/for-professionals` | v1.14 | 20 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
+| virtual Grand Rounds | `/virtual-grand-rounds` | v1.25 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
+| About | `/about` | v1.27 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
+| Contact | `/contact-us` | v1.7 | 20 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
+| Personalised care | `/personalised-care` | v1.9 | 20 Dec 2026 | `personalised-care/index.html` | not yet saved to Drive (see "Patient guides") |
 | Site map (planning document, not a web page) | none | agreed | 25 Oct 2026 | none | `20261025-sitemap.html` |
 | Logo (dark and light) | none | official | 27 Oct 2026 | `assets/icons/logo-on-dark.svg`, `assets/icons/logo-on-light.svg` | `20261027-logo-dark.svg`, `20261027-logo-light.svg` |
 | Page not built yet | any missing address | test page | 25 Oct 2026 | `404.html` | none |
@@ -33,17 +33,19 @@ These pages are built and can be seen on the test site, but Professor Lim has no
 
 | Page | Address | Draft version | Built on | File |
 |---|---|---|---|---|
-| Single keyhole surgery | `/single-keyhole-surgery` | v0.13 | 15 Nov 2026 | `single-keyhole-surgery/index.html` |
-| Your consultation | `/your-consultation` | v0.33 | 15 Nov 2026 | `your-consultation/index.html` |
-| Your operation | `/your-operation` | v0.21 | 16 Nov 2026 | `your-operation/index.html` |
-| Your recovery (new page) | `/your-recovery` | v0.13 | 20 Dec 2026 | `your-recovery/index.html` |
-| Testimonials | `/testimonials` | v0.4 | 15 Nov 2026 | `testimonials/index.html` |
-| virtual Grand Rounds archive (new page) | `/grand-rounds-archive` | v0.6 | 7 Dec 2026 | `grand-rounds-archive/index.html` (talks in `_data/vgr-archive.yml`) |
+| Single keyhole surgery | `/single-keyhole-surgery` | v0.14 | 20 Dec 2026 | `single-keyhole-surgery/index.html` |
+| Your consultation | `/your-consultation` | v0.34 | 20 Dec 2026 | `your-consultation/index.html` |
+| Your operation | `/your-operation` | v0.22 | 20 Dec 2026 | `your-operation/index.html` |
+| Your recovery (new page) | `/your-recovery` | v0.14 | 20 Dec 2026 | `your-recovery/index.html` |
+| Testimonials | `/testimonials` | v0.5 | 20 Dec 2026 | `testimonials/index.html` |
+| virtual Grand Rounds archive (new page) | `/grand-rounds-archive` | v0.7 | 20 Dec 2026 | `grand-rounds-archive/index.html` (talks in `_data/vgr-archive.yml`) |
 
 These four, and the approved Personalised care page, use one shared design, `_layouts/patient-guide.html` (see "Patient guides" below).
 
 ### Amendment history
 
+- **Heading sizes, site-wide, 20 Dec (Home v1.28, For patients v1.13, For professionals v1.14, virtual Grand Rounds v1.25, About v1.27, Contact v1.7, Personalised care v1.9; drafts Single keyhole surgery v0.14, Your consultation v0.34, Your operation v0.22, Your recovery v0.14, Testimonials v0.5, archive v0.7)**: Professor Lim found the headings too large and chose option B on "Your recovery: heading sizes mock-up v0.1" (claude.ai artifact). Patient guides: page title clamp(1.875rem,3.6vw,2.625rem) (30 to 42px), section headings clamp(1.375rem,2.1vw,1.625rem) (22 to 26px), 40px above. The same reduction (about 0.8 to 0.85) is applied to every page's titles and section headings: hub titles 30 to 42px, hub section headings 24 to 31px (or 24 to 33px), homepage title 34 to 56px and section headings 24 to 36px, 404 page likewise. Body text is unchanged at 17px.
+- **Your recovery, draft v0.14, 20 Dec**: the text agreed with Professor Lim in the Claude doc "Your recovery: page text". Pain relief cites VIOLET (JTCVS Open 2024 for the pain scores; HTA 2022 for keyhole against open); wound infection signs and a clinic review through the contact page; Driving in the RCS "Get well soon" wording; Flying: 7 days with drains out and the lung fully expanded, the 2011 BTS recommendations (he co-authored) and the 2022 BTS statement; work is up to the patient, no decisions on opiates; When to call us: the ward or clinical nurse specialist, A&E for increasing breathlessness, chest pain, crackling under the skin or a swollen calf. **No 999, NHS 111 or GP-for-urgent advice (his decision).** He will paste the hospital's official discharge instructions later, to align the wording.
 - **Your recovery, draft v0.13, 20 Dec**: Professor Lim's first review. The numbered steps are removed (plain headings, as on Your consultation and Your operation). The two placeholders are written: **Driving** (UK position: no fixed waiting time; the patient must be able to control the car safely, seatbelt, looking over the shoulder, emergency stop; tell the DVLA only if still unable to drive three months after the operation, per gov.uk "Surgery and driving"; no driving on drowsy painkillers; check the insurer) and **Flying and returning to work** (fly from 7 days if recovering well, Professor Lim's recommendation as a co-author of the BTS air travel recommendations, Thorax 2011;66 Suppl 1:i1-30, now reference 1; check first after an air leak or a longer drain; return to work depends on the job). **When to call us**: contact the hospital team using the number in the discharge information (no number printed, per the contact rule), NHS 111 if they cannot get through, 999 for sudden breathlessness, chest pain that does not settle, or coughing up more than a streak of blood; non-urgent questions by the web form or GP. Two "In brief" points added (flying and driving; who to contact), and the description now mentions driving, flying and work.
 - **virtual Grand Rounds v1.24, 18 Dec**: at Professor Lim's request, both "Register free" buttons (header and next session) now open the Zoom registration page directly in a new tab instead of scrolling to How to join. The next-session button is written by `tools/vgr-sync/sync.py`, so the link is also kept there as `REGISTER`; change both if Zoom gives a new link.
 - **virtual Grand Rounds v1.23, 18 Dec**: the "Register for your free place" button in How to join now opens Professor Lim's Zoom Events registration page for the 2027 series (first session Friday 22 January 2027, 08:00 UK time), in a new tab. Zoom does not allow its registration form to be embedded, so the site links to it. The two "Register free" buttons higher up still lead to How to join.

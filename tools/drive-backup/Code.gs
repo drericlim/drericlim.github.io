@@ -9,8 +9,9 @@
  *   2. fetches the page from GitHub at the latest commit and swaps the robots tag
  *      from "noindex, nofollow" to "index, follow";
  *   3. if the result differs from the newest Drive copy, saves it as
- *      YYYYMMDD-<name>.html, checks its size (repository file minus 4 bytes),
- *      and only then renames the old copy <old name>-v<version>-superseded.html.
+ *      YYYYMMDD-<name>-v<version>.html (date and version in the name, his request
+ *      of 20 Dec 2026), checks its size (repository file minus 4 bytes), and only
+ *      then renames the old copy <old name>-superseded.html.
  *      A second change on the same day updates that day's copy instead.
  * It emails Professor Lim only when something was saved or went wrong.
  *
@@ -101,11 +102,12 @@ function savePage_(page, versions, folder, sha, today, report) {
     current.file.setContent(text);
     checkSize_(current.file, expected, false);
     current.file.setDescription(description);
+    current.file.setName(today + '-' + page.drive + '-' + version + '.html');
     report.saved.push(page.name + ' ' + version + ': updated today\'s copy ' + current.file.getName());
     return;
   }
 
-  var name = today + '-' + page.drive + '.html';
+  var name = today + '-' + page.drive + '-' + version + '.html';
   var blob = Utilities.newBlob('', 'text/html', name).setDataFromString(text, 'UTF-8');
   var created = folder.createFile(blob);
   checkSize_(created, expected, true);
@@ -114,10 +116,11 @@ function savePage_(page, versions, folder, sha, today, report) {
   var line = page.name + ' ' + version + ': saved ' + name;
   if (current) {
     var oldName = current.file.getName();
-    var newOldName = oldName.replace(/\.html$/, (currentVersion ? '-' + currentVersion : '') + '-superseded.html');
+    var hasVersion = /-v\d+(?:\.\d+)*\.html$/.test(oldName);
+    var newOldName = oldName.replace(/\.html$/, (!hasVersion && currentVersion ? '-' + currentVersion : '') + '-superseded.html');
     current.file.setName(newOldName);
     line += '; ' + oldName + ' renamed ' + newOldName;
-    if (!currentVersion) report.warnings.push(oldName + ' had no version recorded, so its new name has no version number.');
+    if (!hasVersion && !currentVersion) report.warnings.push(oldName + ' had no version recorded, so its new name has no version number.');
   }
   report.saved.push(line);
 }
@@ -130,9 +133,9 @@ function toDriveCopy_(text, page) {
   throw new Error('found ' + count + ' copies of the robots tag in ' + page.file + '; expected exactly one.');
 }
 
-/** The newest current (not superseded) copy, e.g. 20261101-homepage.html. */
+/** The newest current (not superseded) copy, e.g. 20261220-homepage-v1.28.html (or an older 20261101-homepage.html). */
 function newestCopy_(folder, stem) {
-  var pattern = new RegExp('^(\\d{8})-' + stem.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\.html$');
+  var pattern = new RegExp('^(\\d{8})-' + stem.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?:-v\\d+(?:\\.\\d+)*)?\\.html$');
   var files = folder.searchFiles('title contains "' + stem + '" and trashed = false');
   var best = null;
   while (files.hasNext()) {
