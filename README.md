@@ -36,7 +36,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Airway and blood vessel reconstruction | `/airway-reconstruction` | v1.1 | 20 Dec 2026 | `airway-reconstruction/index.html` | not yet saved to Drive (see "Patient guides") |
 | Day case thoracic surgery | `/day-case-thoracic-surgery` | v1.1 | 20 Dec 2026 | `day-case-thoracic-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
 | Single keyhole surgery | `/single-keyhole-surgery` | v1.0 | 20 Dec 2026 | `single-keyhole-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
-| Using AI for medical advice (article) | `/ai-for-medical-advice` | v1.0 | 20 Dec 2026 | `ai-for-medical-advice/index.html` | not yet saved to Drive (see "Patient guides") |
+| Using AI for medical advice (article) | `/ai-for-medical-advice` | v1.1 | 20 Dec 2026 | `ai-for-medical-advice/index.html` | not yet saved to Drive (see "Patient guides") |
 | Pericardial effusion | `/keyhole-surgery-for-pericardial-effusion` | v1.0 | 20 Dec 2026 | `keyhole-surgery-for-pericardial-effusion/index.html` | not yet saved to Drive (see "Patient guides") |
 | Lung cancer screening | `/lung-cancer-screening` | v1.0 | 20 Dec 2026 | `lung-cancer-screening/index.html` | not yet saved to Drive (see "Patient guides") |
 | Lung screening FAQs | `/lung-screening-faqs` | v1.0 | 20 Dec 2026 | `lung-screening-faqs/index.html` | not yet saved to Drive (see "Patient guides") |
@@ -60,6 +60,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **Using AI for medical advice v1.1, 20 Dec**: closing "send me a message" sentence removed. His rule: patient articles do not end with a contact invitation (condition pages and guides still do).
 - **Using AI for medical advice, v1.0, 20 Dec (new page, the first patient article)**: same address as the old site. Text copied from the Squarespace article, then edited and approved by Professor Lim in the Claude doc "Using AI for medical advice: article text". Articles use the patient-guide layout (his decision): breadcrumb group "Articles" (For patients section 05). The layout now takes optional `article: true`, `published`, `updated` (adds Article JSON-LD and og:type article) and `share_image` (a file in `assets/articles/` used as the social-media picture; without it the standard portrait is used). References: the old page's list had wrong authors for most entries (likely made up during AI-assisted drafting); corrected from PubMed, two uncited references removed. No header or share picture yet. When he has more articles, the For patients listing will need a sturdier design.
 - **Day case thoracic surgery v1.1, 20 Dec**: Caroline Van Oss's quote now uses exactly the same pull-quote style as Personalised care (his request), with her name in a small line below (new `pull-by` style in the patient-guide layout). Wording unchanged.
 - **Home v1.31, For patients v1.17, 20 Dec**: the Day case thoracic surgery card and homepage topic link renamed "Day case surgery" (his choice). The "Surgical techniques" heading, the page address and its title and SEO are unchanged.
