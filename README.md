@@ -16,13 +16,15 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 
 | Page | Address | Approved version | Approved on | File in this repository | Copy in Google Drive |
 |---|---|---|---|---|---|
-| Home | `/` | v1.31 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
+| Home | `/` | v1.32 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
 | For patients | `/for-patients` | v1.18 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
 | For professionals | `/for-professionals` | v1.14 | 20 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
-| virtual Grand Rounds | `/virtual-grand-rounds` | v1.25 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
-| About | `/about` | v1.27 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
+| virtual Grand Rounds | `/virtual-grand-rounds` | v1.26 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
+| About | `/about` | v1.28 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
 | Contact | `/contact-us` | v1.7 | 20 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
 | Personalised care | `/personalised-care` | v1.11 | 20 Dec 2026 | `personalised-care/index.html` | not yet saved to Drive (see "Patient guides") |
+| Your consultation | `/your-consultation` | v1.0 | 20 Dec 2026 | `your-consultation/index.html` | not yet saved to Drive (see "Patient guides") |
+| Your operation | `/your-operation` | v1.0 | 20 Dec 2026 | `your-operation/index.html` | not yet saved to Drive (see "Patient guides") |
 | Early lung cancer | `/early-lung-cancer` | v1.1 | 20 Dec 2026 | `early-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
 | How much lung to remove | `/how-much-lung-to-remove` | v1.2 | 20 Dec 2026 | `how-much-lung-to-remove/index.html` | not yet saved to Drive (see "Patient guides") |
 | Locally advanced lung cancer | `/locally-advanced-lung-cancer` | v1.1 | 20 Dec 2026 | `locally-advanced-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
@@ -32,7 +34,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Pneumothorax | `/pneumothorax` | v1.3 | 20 Dec 2026 | `pneumothorax/index.html` | not yet saved to Drive (see "Patient guides") |
 | Emphysema | `/emphysema` | v1.1 | 20 Dec 2026 | `emphysema/index.html` | not yet saved to Drive (see "Patient guides") |
 | Pleural effusion | `/pleural-effusion-surgery` | v1.1 | 20 Dec 2026 | `pleural-effusion-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
-| Mediastinal surgery | `/mediastinal-surgery` | v1.1 | 20 Dec 2026 | `mediastinal-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
+| Sub-xiphoid keyhole surgery for mediastinal masses | `/mediastinal-surgery` | v1.2 | 20 Dec 2026 | `mediastinal-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
 | Airway and blood vessel reconstruction | `/airway-reconstruction` | v1.2 | 20 Dec 2026 | `airway-reconstruction/index.html` | not yet saved to Drive (see "Patient guides") |
 | Day case thoracic surgery | `/day-case-thoracic-surgery` | v1.2 | 20 Dec 2026 | `day-case-thoracic-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
 | Single keyhole surgery | `/single-keyhole-surgery` | v1.1 | 20 Dec 2026 | `single-keyhole-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
@@ -51,8 +53,6 @@ These pages are built and can be seen on the test site, but Professor Lim has no
 
 | Page | Address | Draft version | Built on | File |
 |---|---|---|---|---|
-| Your consultation | `/your-consultation` | v0.36 | 20 Dec 2026 | `your-consultation/index.html` |
-| Your operation | `/your-operation` | v0.23 | 20 Dec 2026 | `your-operation/index.html` |
 | Your recovery (new page) | `/your-recovery` | v0.16 | 20 Dec 2026 | `your-recovery/index.html` |
 | Testimonials | `/testimonials` | v0.5 | 20 Dec 2026 | `testimonials/index.html` |
 | virtual Grand Rounds archive (new page) | `/grand-rounds-archive` | v0.7 | 20 Dec 2026 | `grand-rounds-archive/index.html` (talks in `_data/vgr-archive.yml`) |
@@ -61,6 +61,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **20 Dec 2026: Your consultation v1.0 and Your operation v1.0 approved** (signed off by Professor Lim as they stand; moved from the drafts table). **Sub-xiphoid keyhole surgery for mediastinal masses v1.2**: the Mediastinal surgery page retitled to match its card (address unchanged; SEO title "Sub-xiphoid Keyhole Surgery for Mediastinal Masses | Prof Lim"). **Home v1.32, virtual Grand Rounds v1.26, About v1.28**: quotes now use the Personalised care pull-quote style throughout (his choice): italic serif at 22px, 3px blue rule on the left, left-aligned, the name underneath in ordinary small text after a dash. Wording unchanged. The Testimonials page shows full letters and is unchanged.
 - **Your consultation v0.36, Personalised care v1.11, 20 Dec**: research links (in the text and the related-pages card) now go to the research section of For patients (`/for-patients#research`), since /participating-in-research was never built.
 - **For patients v1.18, 20 Dec**: section 06 "Taking part in research": the three cards no longer link anywhere (they pointed to /participating-in-research, which was never built). Each card now carries short advice in its own text, approved by Professor Lim in the Claude doc "For patients: Taking part in research". The cards no longer lift on hover, since they are not links.
 - **20 Dec 2026, every condition page and patient guide: "Last reviewed" line.** Professor Lim agreed the line used on the articles should go on all of them. Each page now has `updated: '2026-12-20'` in its front matter; the patient-guide layout prints "Last reviewed by Professor Eric Lim, <month year>" at the end of the text from it, and adds `lastReviewed` and `reviewedBy` to the MedicalWebPage JSON-LD (articles also keep Article `dateModified`). Change `updated` whenever a page is reviewed. Testimonials, which also uses this layout, has no `updated` and shows no line. New versions: advanced-lung-cancerstage-iv v1.1, airway-reconstruction v1.2, day-case-thoracic-surgery v1.2, early-lung-cancer v1.1, emphysema v1.1, how-much-lung-to-remove v1.2, keyhole-surgery-for-pericardial-effusion v1.1, locally-advanced-lung-cancer v1.1, lung-cancer-screening v1.1, lung-screening-faqs v1.1, mediastinal-surgery v1.1, nonsmoking-lung-cancer v1.1, personalised-care v1.10, pleural-effusion-surgery v1.1, pneumothorax v1.3, single-keyhole-surgery v1.1, small-cell-lung-cancer v1.1, your-consultation v0.35, your-operation v0.23, your-recovery v0.16.
