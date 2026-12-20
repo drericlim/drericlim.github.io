@@ -16,8 +16,8 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 
 | Page | Address | Approved version | Approved on | File in this repository | Copy in Google Drive |
 |---|---|---|---|---|---|
-| Home | `/` | v1.28 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
-| For patients | `/for-patients` | v1.14 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
+| Home | `/` | v1.29 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
+| For patients | `/for-patients` | v1.15 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
 | For professionals | `/for-professionals` | v1.14 | 20 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.25 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
 | About | `/about` | v1.27 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
@@ -33,7 +33,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Emphysema | `/emphysema` | v1.0 | 20 Dec 2026 | `emphysema/index.html` | not yet saved to Drive (see "Patient guides") |
 | Pleural effusion | `/pleural-effusion-surgery` | v1.0 | 20 Dec 2026 | `pleural-effusion-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
 | Mediastinal surgery | `/mediastinal-surgery` | v1.0 | 20 Dec 2026 | `mediastinal-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
-| Airway reconstruction | `/airway-reconstruction` | v1.0 | 20 Dec 2026 | `airway-reconstruction/index.html` | not yet saved to Drive (see "Patient guides") |
+| Airway and blood vessel reconstruction | `/airway-reconstruction` | v1.1 | 20 Dec 2026 | `airway-reconstruction/index.html` | not yet saved to Drive (see "Patient guides") |
 | Pericardial effusion | `/keyhole-surgery-for-pericardial-effusion` | v1.0 | 20 Dec 2026 | `keyhole-surgery-for-pericardial-effusion/index.html` | not yet saved to Drive (see "Patient guides") |
 | Lung cancer screening | `/lung-cancer-screening` | v1.0 | 20 Dec 2026 | `lung-cancer-screening/index.html` | not yet saved to Drive (see "Patient guides") |
 | Lung screening FAQs | `/lung-screening-faqs` | v1.0 | 20 Dec 2026 | `lung-screening-faqs/index.html` | not yet saved to Drive (see "Patient guides") |
@@ -58,6 +58,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **Airway and blood vessel reconstruction v1.1, Home v1.29, For patients v1.15, 20 Dec**: page retitled "Airway and blood vessel reconstruction" (his request, as it covers both); SEO title and line under the title changed to match; address unchanged (/airway-reconstruction). The homepage topic list and the For patients card now use the new name, and the card text mentions blood vessels.
 - **Airway reconstruction, v1.0, 20 Dec (new page)**: new address /airway-reconstruction (the old Squarespace page was /re-constructions-surgery; redirect it when the site moves). Professor Lim's own new text, edited and approved in the Claude doc "Airway reconstruction: patient page text". Group Surgical techniques. "In brief" added; two references (ENETS 2015, Sarraf 2008, which the old page's "Read more" linked to), checked against PubMed. SEO: new title and description. No header picture yet.
 - **Lung screening FAQs, v1.0, 20 Dec (new page)**: same address as the old site; a separate article from Lung cancer screening (his choice). Text copied from the Squarespace FAQs page, then edited and approved by Professor Lim in the Claude doc "Lung screening FAQs: patient page text". "In brief" added; trial results stated (NLST 20%, NELSON 24%); radiation dose now compared with about six months of UK natural background radiation (his edit; the chest X-ray comparison was dropped) and referenced to Larke 2011 (NLST average 1.4 mSv). Three references, checked against PubMed. SEO: new title and description. No header picture yet.
 - **Lung cancer screening, v1.0, 20 Dec (new page)**: same address as the old site; kept separate from Lung screening FAQs (his choice, as in the For patients design). Text copied from the Squarespace page, then edited and approved by Professor Lim in the Claude doc "Lung cancer screening: patient page text". Out-of-date material updated: Be Clear on Cancer and the BUPA Cromwell programme removed, NELSON added, UK targeted screening (lung health checks) added, eligibility updated (USPSTF 2021, NHS risk calculator), false alarms and overdiagnosis added; his new paragraph on screening never-smokers at higher risk (East Asian women over 40, family history of non-smoking lung cancer). Three references, checked against PubMed. SEO: new title and description. No header picture yet.
