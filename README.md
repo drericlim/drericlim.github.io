@@ -30,6 +30,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Small cell lung cancer | `/small-cell-lung-cancer` | v1.0 | 20 Dec 2026 | `small-cell-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
 | Lung cancer in non-smokers | `/nonsmoking-lung-cancer` | v1.0 | 20 Dec 2026 | `nonsmoking-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
 | Pneumothorax | `/pneumothorax` | v1.2 | 20 Dec 2026 | `pneumothorax/index.html` | not yet saved to Drive (see "Patient guides") |
+| Emphysema | `/emphysema` | v1.0 | 20 Dec 2026 | `emphysema/index.html` | not yet saved to Drive (see "Patient guides") |
 | Site map (planning document, not a web page) | none | agreed | 25 Oct 2026 | none | `20261025-sitemap.html` |
 | Logo (dark and light) | none | official | 27 Oct 2026 | `assets/icons/logo-on-dark.svg`, `assets/icons/logo-on-light.svg` | `20261027-logo-dark.svg`, `20261027-logo-light.svg` |
 | Page not built yet | any missing address | test page | 25 Oct 2026 | `404.html` | none |
@@ -51,6 +52,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **Emphysema, v1.0, 20 Dec (new page)**: the eighth and last patient condition page, same address as the old site. Text copied from the Squarespace page, then edited and approved by Professor Lim in the Claude doc "Emphysema: patient page text", each edit a separate suggestion. The old claim that surgery "prolongs life" corrected to the National Emphysema Treatment Trial finding (longer survival only with mainly upper-lobe emphysema and low exercise capacity). Added his 2020 re-analysis of the trial data with Professor Peter Diggle (benefit lasting over 5 years) and the UK CELEB trial of valves. Three references, checked against PubMed. SEO: new title and description. No header picture yet.
 - **Pneumothorax, v1.2, 20 Dec**: at his request, pleural abrasion explained (the lining of the chest wall gently roughened, usually with a small scouring pad, so it heals stuck to the lung, the lining left in place).
 - **Pneumothorax, v1.1, 20 Dec**: his correction: the recurrence sentence now says the risk "after abrasion" is about double that after pleurectomy (2 to 8%).
 - **Pneumothorax, v1.0, 20 Dec (new page)**: the seventh patient condition page, same address as the old site. Text copied from the Squarespace page, then edited and approved by Professor Lim in the Claude doc "Pneumothorax: patient page text", each edit a separate suggestion. The old page had no references; four added and checked against PubMed: BTS pleural guideline 2023 (he is a co-author), BTS 2010 (recurrence up to 54% within 4 years; the old "28 to 54%" could not be traced), his Lancet 2007 review (open 1% vs keyhole 4%), Bille 2012 (abrasion about double pleurectomy, not statistically significant). New headings, plain-English rewrite, typo fixes; new "My experience" (member of the BTS pleural guideline committee, his request); links to Single keyhole surgery and the message form. SEO: new title and description. No header picture yet.
