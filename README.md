@@ -17,7 +17,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Page | Address | Approved version | Approved on | File in this repository | Copy in Google Drive |
 |---|---|---|---|---|---|
 | Home | `/` | v1.28 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
-| For patients | `/for-patients` | v1.13 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
+| For patients | `/for-patients` | v1.14 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
 | For professionals | `/for-professionals` | v1.14 | 20 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.25 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
 | About | `/about` | v1.27 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
@@ -52,6 +52,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **For patients, v1.14, 20 Dec**: his wording: the surgical techniques heading now reads "Fewer incisions. Faster recovery." (was "Smaller incisions").
 - **Emphysema, v1.0, 20 Dec (new page)**: the eighth and last patient condition page, same address as the old site. Text copied from the Squarespace page, then edited and approved by Professor Lim in the Claude doc "Emphysema: patient page text", each edit a separate suggestion. The old claim that surgery "prolongs life" corrected to the National Emphysema Treatment Trial finding (longer survival only with mainly upper-lobe emphysema and low exercise capacity). Added his 2020 re-analysis of the trial data with Professor Peter Diggle (benefit lasting over 5 years) and the UK CELEB trial of valves. Three references, checked against PubMed. SEO: new title and description. No header picture yet.
 - **Pneumothorax, v1.2, 20 Dec**: at his request, pleural abrasion explained (the lining of the chest wall gently roughened, usually with a small scouring pad, so it heals stuck to the lung, the lining left in place).
 - **Pneumothorax, v1.1, 20 Dec**: his correction: the recurrence sentence now says the risk "after abrasion" is about double that after pleurectomy (2 to 8%).
