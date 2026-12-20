@@ -22,25 +22,25 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.25 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
 | About | `/about` | v1.27 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
 | Contact | `/contact-us` | v1.7 | 20 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
-| Personalised care | `/personalised-care` | v1.9 | 20 Dec 2026 | `personalised-care/index.html` | not yet saved to Drive (see "Patient guides") |
-| Early lung cancer | `/early-lung-cancer` | v1.0 | 20 Dec 2026 | `early-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
-| How much lung to remove | `/how-much-lung-to-remove` | v1.1 | 20 Dec 2026 | `how-much-lung-to-remove/index.html` | not yet saved to Drive (see "Patient guides") |
-| Locally advanced lung cancer | `/locally-advanced-lung-cancer` | v1.0 | 20 Dec 2026 | `locally-advanced-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
-| Advanced lung cancer (stage IV) | `/advanced-lung-cancerstage-iv` | v1.0 | 20 Dec 2026 | `advanced-lung-cancerstage-iv/index.html` | not yet saved to Drive (see "Patient guides") |
-| Small cell lung cancer | `/small-cell-lung-cancer` | v1.0 | 20 Dec 2026 | `small-cell-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
-| Lung cancer in non-smokers | `/nonsmoking-lung-cancer` | v1.0 | 20 Dec 2026 | `nonsmoking-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
-| Pneumothorax | `/pneumothorax` | v1.2 | 20 Dec 2026 | `pneumothorax/index.html` | not yet saved to Drive (see "Patient guides") |
-| Emphysema | `/emphysema` | v1.0 | 20 Dec 2026 | `emphysema/index.html` | not yet saved to Drive (see "Patient guides") |
-| Pleural effusion | `/pleural-effusion-surgery` | v1.0 | 20 Dec 2026 | `pleural-effusion-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
-| Mediastinal surgery | `/mediastinal-surgery` | v1.0 | 20 Dec 2026 | `mediastinal-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
-| Airway and blood vessel reconstruction | `/airway-reconstruction` | v1.1 | 20 Dec 2026 | `airway-reconstruction/index.html` | not yet saved to Drive (see "Patient guides") |
-| Day case thoracic surgery | `/day-case-thoracic-surgery` | v1.1 | 20 Dec 2026 | `day-case-thoracic-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
-| Single keyhole surgery | `/single-keyhole-surgery` | v1.0 | 20 Dec 2026 | `single-keyhole-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
-| Using AI for medical advice (article) | `/ai-for-medical-advice` | v1.1 | 20 Dec 2026 | `ai-for-medical-advice/index.html` | not yet saved to Drive (see "Patient guides") |
-| Why doctors cannot predict your prognosis (article) | `/why-doctors-cannot-predict-prognosis` | v1.0 | 20 Dec 2026 | `why-doctors-cannot-predict-prognosis/index.html` | not yet saved to Drive (see "Patient guides") |
-| Pericardial effusion | `/keyhole-surgery-for-pericardial-effusion` | v1.0 | 20 Dec 2026 | `keyhole-surgery-for-pericardial-effusion/index.html` | not yet saved to Drive (see "Patient guides") |
-| Lung cancer screening | `/lung-cancer-screening` | v1.0 | 20 Dec 2026 | `lung-cancer-screening/index.html` | not yet saved to Drive (see "Patient guides") |
-| Lung screening FAQs | `/lung-screening-faqs` | v1.0 | 20 Dec 2026 | `lung-screening-faqs/index.html` | not yet saved to Drive (see "Patient guides") |
+| Personalised care | `/personalised-care` | v1.10 | 20 Dec 2026 | `personalised-care/index.html` | not yet saved to Drive (see "Patient guides") |
+| Early lung cancer | `/early-lung-cancer` | v1.1 | 20 Dec 2026 | `early-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
+| How much lung to remove | `/how-much-lung-to-remove` | v1.2 | 20 Dec 2026 | `how-much-lung-to-remove/index.html` | not yet saved to Drive (see "Patient guides") |
+| Locally advanced lung cancer | `/locally-advanced-lung-cancer` | v1.1 | 20 Dec 2026 | `locally-advanced-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
+| Advanced lung cancer (stage IV) | `/advanced-lung-cancerstage-iv` | v1.1 | 20 Dec 2026 | `advanced-lung-cancerstage-iv/index.html` | not yet saved to Drive (see "Patient guides") |
+| Small cell lung cancer | `/small-cell-lung-cancer` | v1.1 | 20 Dec 2026 | `small-cell-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
+| Lung cancer in non-smokers | `/nonsmoking-lung-cancer` | v1.1 | 20 Dec 2026 | `nonsmoking-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
+| Pneumothorax | `/pneumothorax` | v1.3 | 20 Dec 2026 | `pneumothorax/index.html` | not yet saved to Drive (see "Patient guides") |
+| Emphysema | `/emphysema` | v1.1 | 20 Dec 2026 | `emphysema/index.html` | not yet saved to Drive (see "Patient guides") |
+| Pleural effusion | `/pleural-effusion-surgery` | v1.1 | 20 Dec 2026 | `pleural-effusion-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
+| Mediastinal surgery | `/mediastinal-surgery` | v1.1 | 20 Dec 2026 | `mediastinal-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
+| Airway and blood vessel reconstruction | `/airway-reconstruction` | v1.2 | 20 Dec 2026 | `airway-reconstruction/index.html` | not yet saved to Drive (see "Patient guides") |
+| Day case thoracic surgery | `/day-case-thoracic-surgery` | v1.2 | 20 Dec 2026 | `day-case-thoracic-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
+| Single keyhole surgery | `/single-keyhole-surgery` | v1.1 | 20 Dec 2026 | `single-keyhole-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
+| Using AI for medical advice (article) | `/ai-for-medical-advice` | v1.2 | 20 Dec 2026 | `ai-for-medical-advice/index.html` | not yet saved to Drive (see "Patient guides") |
+| Why doctors cannot predict your prognosis (article) | `/why-doctors-cannot-predict-prognosis` | v1.1 | 20 Dec 2026 | `why-doctors-cannot-predict-prognosis/index.html` | not yet saved to Drive (see "Patient guides") |
+| Pericardial effusion | `/keyhole-surgery-for-pericardial-effusion` | v1.1 | 20 Dec 2026 | `keyhole-surgery-for-pericardial-effusion/index.html` | not yet saved to Drive (see "Patient guides") |
+| Lung cancer screening | `/lung-cancer-screening` | v1.1 | 20 Dec 2026 | `lung-cancer-screening/index.html` | not yet saved to Drive (see "Patient guides") |
+| Lung screening FAQs | `/lung-screening-faqs` | v1.1 | 20 Dec 2026 | `lung-screening-faqs/index.html` | not yet saved to Drive (see "Patient guides") |
 | Site map (planning document, not a web page) | none | agreed | 25 Oct 2026 | none | `20261025-sitemap.html` |
 | Logo (dark and light) | none | official | 27 Oct 2026 | `assets/icons/logo-on-dark.svg`, `assets/icons/logo-on-light.svg` | `20261027-logo-dark.svg`, `20261027-logo-light.svg` |
 | Page not built yet | any missing address | test page | 25 Oct 2026 | `404.html` | none |
@@ -51,9 +51,9 @@ These pages are built and can be seen on the test site, but Professor Lim has no
 
 | Page | Address | Draft version | Built on | File |
 |---|---|---|---|---|
-| Your consultation | `/your-consultation` | v0.34 | 20 Dec 2026 | `your-consultation/index.html` |
-| Your operation | `/your-operation` | v0.22 | 20 Dec 2026 | `your-operation/index.html` |
-| Your recovery (new page) | `/your-recovery` | v0.15 | 20 Dec 2026 | `your-recovery/index.html` |
+| Your consultation | `/your-consultation` | v0.35 | 20 Dec 2026 | `your-consultation/index.html` |
+| Your operation | `/your-operation` | v0.23 | 20 Dec 2026 | `your-operation/index.html` |
+| Your recovery (new page) | `/your-recovery` | v0.16 | 20 Dec 2026 | `your-recovery/index.html` |
 | Testimonials | `/testimonials` | v0.5 | 20 Dec 2026 | `testimonials/index.html` |
 | virtual Grand Rounds archive (new page) | `/grand-rounds-archive` | v0.7 | 20 Dec 2026 | `grand-rounds-archive/index.html` (talks in `_data/vgr-archive.yml`) |
 
@@ -61,6 +61,8 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **20 Dec 2026, every condition page and patient guide: "Last reviewed" line.** Professor Lim agreed the line used on the articles should go on all of them. Each page now has `updated: '2026-12-20'` in its front matter; the patient-guide layout prints "Last reviewed by Professor Eric Lim, <month year>" at the end of the text from it, and adds `lastReviewed` and `reviewedBy` to the MedicalWebPage JSON-LD (articles also keep Article `dateModified`). Change `updated` whenever a page is reviewed. Testimonials, which also uses this layout, has no `updated` and shows no line. New versions: advanced-lung-cancerstage-iv v1.1, airway-reconstruction v1.2, day-case-thoracic-surgery v1.2, early-lung-cancer v1.1, emphysema v1.1, how-much-lung-to-remove v1.2, keyhole-surgery-for-pericardial-effusion v1.1, locally-advanced-lung-cancer v1.1, lung-cancer-screening v1.1, lung-screening-faqs v1.1, mediastinal-surgery v1.1, nonsmoking-lung-cancer v1.1, personalised-care v1.10, pleural-effusion-surgery v1.1, pneumothorax v1.3, single-keyhole-surgery v1.1, small-cell-lung-cancer v1.1, your-consultation v0.35, your-operation v0.23, your-recovery v0.16.
+- **20 Dec 2026, Using AI for medical advice v1.2 and Why doctors cannot predict your prognosis v1.1.** Professor Lim's rule: every patient article ends with "Last reviewed by Professor Eric Lim, <month year>". The patient-guide layout now prints this line for any page with `article: true`, taking the month from `updated` (the same date as the Article JSON-LD dateModified), so change `updated` whenever an article is reviewed. The AI article keeps "First published August 2025" and its AI-assistance note; the prognosis article's "Published December 2026" line is removed. Condition pages and guides are unchanged.
 - **20 Dec 2026, Why doctors cannot predict your prognosis v1.0 (new article).** Professor Lim's own text, approved in the Claude doc "Why doctors cannot predict your prognosis: article text": In brief, new subheadings, al-Megrahi dates checked (released August 2009, Sunday Times interview 4 July 2010, died May 2012), Christakis 2000 BMJ reference added, closing "What I do instead" section with no contact invitation (his rule for articles). Article front matter (published/updated) for the Article JSON-LD; no share picture yet. Date line reads "Published December 2026" until he gives the date he first wrote it.
 - **Using AI for medical advice v1.1, 20 Dec**: closing "send me a message" sentence removed. His rule: patient articles do not end with a contact invitation (condition pages and guides still do).
 - **Using AI for medical advice, v1.0, 20 Dec (new page, the first patient article)**: same address as the old site. Text copied from the Squarespace article, then edited and approved by Professor Lim in the Claude doc "Using AI for medical advice: article text". Articles use the patient-guide layout (his decision): breadcrumb group "Articles" (For patients section 05). The layout now takes optional `article: true`, `published`, `updated` (adds Article JSON-LD and og:type article) and `share_image` (a file in `assets/articles/` used as the social-media picture; without it the standard portrait is used). References: the old page's list had wrong authors for most entries (likely made up during AI-assisted drafting); corrected from PubMed, two uncited references removed. No header or share picture yet. When he has more articles, the For patients listing will need a sturdier design.

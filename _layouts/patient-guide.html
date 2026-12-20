@@ -30,7 +30,9 @@
       "name": {{ page.title | jsonify }},
       "description": {{ page.description | jsonify }},
       "inLanguage": "en-GB",
-      "audience": {"@type": "Patient"},
+      "audience": {"@type": "Patient"},{% if page.updated %}
+      "lastReviewed": {{ page.updated | jsonify }},
+      "reviewedBy": {"@id": "https://www.drericlim.com/#physician"},{% endif %}
       "author": {"@id": "https://www.drericlim.com/#physician"},
       "isPartOf": {"@id": "https://www.drericlim.com/#website"}
     },{% if page.article %}
@@ -125,6 +127,7 @@ h1,h2,h3{text-wrap:balance;}
 .prose ul.plain li::before{content:'';position:absolute;left:1px;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--blue);}
 .prose p.pull{border-left:3px solid var(--sky-mid);padding:4px 0 4px 24px;margin:30px 0;font-family:var(--serif);font-style:italic;font-size:1.375rem;line-height:1.45;color:var(--ink);}
 .prose p.pull-by{margin:-18px 0 30px 27px;font-size:.9375rem;color:var(--text-soft);}
+.prose p.reviewed{margin-top:24px;font-size:.9375rem;color:var(--text-soft);}
 .prose p.pull-by::before{content:"— ";}
 .prose p:not(.more) a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;}
 .prose p:not(.more) a:hover{color:var(--blue-deep);}
@@ -262,7 +265,8 @@ footer .base{border-top:1px solid rgba(255,255,255,.12);margin-top:50px;padding-
 {% for b in page.brief %}          <li>{{ b }}</li>
 {% endfor %}        </ul></div>
 {% endif %}{{ content }}
-{% if page.references %}        <div class="refs"><h2>References</h2><ol>
+{% if page.updated %}        <p class="reviewed">Last reviewed by Professor Eric Lim, {{ page.updated | date: "%B %Y" }}.</p>
+{% endif %}{% if page.references %}        <div class="refs"><h2>References</h2><ol>
 {% for r in page.references %}          <li>{{ r }}</li>
 {% endfor %}        </ol></div>
 {% endif %}{% if page.more_url %}        <p class="more"><a href="{{ page.more_url }}">{{ page.more_text }} →</a></p>
