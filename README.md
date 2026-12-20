@@ -16,7 +16,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 
 | Page | Address | Approved version | Approved on | File in this repository | Copy in Google Drive |
 |---|---|---|---|---|---|
-| Home | `/` | v1.33 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
+| Home | `/` | v1.34 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
 | For patients | `/for-patients` | v1.19 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
 | For professionals | `/for-professionals` | v1.15 | 20 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.27 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
@@ -61,6 +61,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **Home v1.34, 20 Dec**: "Your journey" steps link to their own pages (his request): Your consultation to `/your-consultation` and Your operation to `/your-operation` (both were `/for-patients#why`); Your decision to `/personalised-care` and Your recovery to `/your-recovery` (neither was linked). Wording unchanged.
 - **Footer on every page, 20 Dec 2026 (Home v1.33, For patients v1.19, For professionals v1.15, virtual Grand Rounds v1.27, About v1.29, Contact v1.8, virtual Grand Rounds archive (new page) v0.8; patient-guide layout)**: "What I do" now links to `/about` (was `/what-i-do`, a page that does not exist) and "My team" to `/about#team`, the team photos (was `/my-team`, also missing). Link targets only; wording unchanged. The patient guides and articles share the layout's footer, so their own version numbers were not changed for this link fix.
 - **20 Dec 2026: Your consultation v1.0 and Your operation v1.0 approved** (signed off by Professor Lim as they stand; moved from the drafts table). **Sub-xiphoid keyhole surgery for mediastinal masses v1.2**: the Mediastinal surgery page retitled to match its card (address unchanged; SEO title "Sub-xiphoid Keyhole Surgery for Mediastinal Masses | Prof Lim"). **Home v1.32, virtual Grand Rounds v1.26, About v1.28**: quotes now use the Personalised care pull-quote style throughout (his choice): italic serif at 22px, 3px blue rule on the left, left-aligned, the name underneath in ordinary small text after a dash. Wording unchanged. The Testimonials page shows full letters and is unchanged.
 - **Your consultation v0.36, Personalised care v1.11, 20 Dec**: research links (in the text and the related-pages card) now go to the research section of For patients (`/for-patients#research`), since /participating-in-research was never built.
