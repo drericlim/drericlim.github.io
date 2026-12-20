@@ -15,7 +15,8 @@
 <meta property="og:title" content="{{ page.title }} | Professor Eric Lim, Thoracic Surgeon">
 <meta property="og:description" content="{{ page.description }}">
 <meta property="og:url" content="https://www.drericlim.com{{ page.address }}">
-<meta property="og:image" content="https://www.drericlim.com/assets/images/eric-lim-portrait.jpg">
+<meta property="og:image" content="https://www.drericlim.com/assets/{% if page.share_image %}articles/{{ page.share_image }}{% else %}images/eric-lim-portrait.jpg{% endif %}">{% if page.article %}
+<meta property="og:type" content="article">{% endif %}
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -32,7 +33,18 @@
       "audience": {"@type": "Patient"},
       "author": {"@id": "https://www.drericlim.com/#physician"},
       "isPartOf": {"@id": "https://www.drericlim.com/#website"}
-    },
+    },{% if page.article %}
+    {
+      "@type": "Article",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "url": "https://www.drericlim.com{{ page.address }}",
+      "datePublished": {{ page.published | jsonify }},
+      "dateModified": {{ page.updated | jsonify }},
+      "author": {"@id": "https://www.drericlim.com/#physician"},
+      "image": "https://www.drericlim.com/assets/{% if page.share_image %}articles/{{ page.share_image }}{% else %}images/eric-lim-portrait.jpg{% endif %}",
+      "inLanguage": "en-GB"
+    },{% endif %}
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
