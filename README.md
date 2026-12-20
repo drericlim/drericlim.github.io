@@ -22,7 +22,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.25 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
 | About | `/about` | v1.27 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
 | Contact | `/contact-us` | v1.7 | 20 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
-| Personalised care | `/personalised-care` | v1.10 | 20 Dec 2026 | `personalised-care/index.html` | not yet saved to Drive (see "Patient guides") |
+| Personalised care | `/personalised-care` | v1.11 | 20 Dec 2026 | `personalised-care/index.html` | not yet saved to Drive (see "Patient guides") |
 | Early lung cancer | `/early-lung-cancer` | v1.1 | 20 Dec 2026 | `early-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
 | How much lung to remove | `/how-much-lung-to-remove` | v1.2 | 20 Dec 2026 | `how-much-lung-to-remove/index.html` | not yet saved to Drive (see "Patient guides") |
 | Locally advanced lung cancer | `/locally-advanced-lung-cancer` | v1.1 | 20 Dec 2026 | `locally-advanced-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
@@ -51,7 +51,7 @@ These pages are built and can be seen on the test site, but Professor Lim has no
 
 | Page | Address | Draft version | Built on | File |
 |---|---|---|---|---|
-| Your consultation | `/your-consultation` | v0.35 | 20 Dec 2026 | `your-consultation/index.html` |
+| Your consultation | `/your-consultation` | v0.36 | 20 Dec 2026 | `your-consultation/index.html` |
 | Your operation | `/your-operation` | v0.23 | 20 Dec 2026 | `your-operation/index.html` |
 | Your recovery (new page) | `/your-recovery` | v0.16 | 20 Dec 2026 | `your-recovery/index.html` |
 | Testimonials | `/testimonials` | v0.5 | 20 Dec 2026 | `testimonials/index.html` |
@@ -61,6 +61,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **Your consultation v0.36, Personalised care v1.11, 20 Dec**: research links (in the text and the related-pages card) now go to the research section of For patients (`/for-patients#research`), since /participating-in-research was never built.
 - **For patients v1.18, 20 Dec**: section 06 "Taking part in research": the three cards no longer link anywhere (they pointed to /participating-in-research, which was never built). Each card now carries short advice in its own text, approved by Professor Lim in the Claude doc "For patients: Taking part in research". The cards no longer lift on hover, since they are not links.
 - **20 Dec 2026, every condition page and patient guide: "Last reviewed" line.** Professor Lim agreed the line used on the articles should go on all of them. Each page now has `updated: '2026-12-20'` in its front matter; the patient-guide layout prints "Last reviewed by Professor Eric Lim, <month year>" at the end of the text from it, and adds `lastReviewed` and `reviewedBy` to the MedicalWebPage JSON-LD (articles also keep Article `dateModified`). Change `updated` whenever a page is reviewed. Testimonials, which also uses this layout, has no `updated` and shows no line. New versions: advanced-lung-cancerstage-iv v1.1, airway-reconstruction v1.2, day-case-thoracic-surgery v1.2, early-lung-cancer v1.1, emphysema v1.1, how-much-lung-to-remove v1.2, keyhole-surgery-for-pericardial-effusion v1.1, locally-advanced-lung-cancer v1.1, lung-cancer-screening v1.1, lung-screening-faqs v1.1, mediastinal-surgery v1.1, nonsmoking-lung-cancer v1.1, personalised-care v1.10, pleural-effusion-surgery v1.1, pneumothorax v1.3, single-keyhole-surgery v1.1, small-cell-lung-cancer v1.1, your-consultation v0.35, your-operation v0.23, your-recovery v0.16.
 - **20 Dec 2026, Using AI for medical advice v1.2 and Why doctors cannot predict your prognosis v1.1.** Professor Lim's rule: every patient article ends with "Last reviewed by Professor Eric Lim, <month year>". The patient-guide layout now prints this line for any page with `article: true`, taking the month from `updated` (the same date as the Article JSON-LD dateModified), so change `updated` whenever an article is reviewed. The AI article keeps "First published August 2025" and its AI-assistance note; the prognosis article's "Published December 2026" line is removed. Condition pages and guides are unchanged.
