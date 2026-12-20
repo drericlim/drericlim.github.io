@@ -261,7 +261,7 @@ Every patient information page uses the layout `_layouts/patient-guide.html`. To
 
 - `title`, `standfirst`, `group` and `group_anchor` (the section of For patients it belongs to: `why`, `techniques`, `screening`, `lung-cancer`, `conditions`) fill the header. `seo_title`, `description` and `address` are for search engines.
 - `picture` is a square file in `assets/articles/` (at least 800 by 800, subject in the middle); leave it out and the plain stone shows.
-- `brief` is the "In brief" list. `references`, `more_url` with `more_text`, and `related` are optional. In `references`, write Professor Lim's name as `<strong class="me">Lim E</strong>` so it shows bold and underlined, and put each reference in single quotes.
+- `brief` is the "In brief" list. `references`, `more_url` with `more_text`, and `related` are optional. In `references`, write Professor Lim's name as `<strong class="me">Lim E</strong>` so it shows bold and underlined, and put each reference in single quotes. **Reference style (uniform, 20 Dec 2026):** when he is first author, Lim E plus the next two authors, then et al; when he is a middle or last author, every author up to and including Lim E, then et al; when he is not an author, the first three authors, then et al (all, if three or fewer). Then the title, the journal in italics in its standard NLM abbreviation, and year;volume:pages. No links or DOIs. Check details against PubMed. The same paper must read identically on every page.
 - The text is plain HTML: `<h2 id="…">` for each heading (the "On this page" list is made from these) and `<p>` for paragraphs. For numbered steps, copy the `<ol class="steps">` pattern from `your-operation/index.html`.
 - Change `version` and the drafts table or register above with every change.
 
