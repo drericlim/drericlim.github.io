@@ -412,6 +412,7 @@ These sections of the guide will be added as each piece is built:
 - **Testimonials by email:** live on trial from 15 November 2026 for Professor Lim's own forwards (section 5); for Professor Lim's and Maria's forwards.
 - **Roles and committees, and Awards (About page):** these come from A3, Professor Lim's academic record, not from anything the team types. Only the entries he ticks "Show on website" in A3 appear. To correct one, change it in A3, then ask Claude: "Please update the website from A3."
 - **Publications (For professionals page):** the list also comes from A3. To add or correct a paper, change it in A3. The website updates itself from A3 on the 3rd of each month. To update it sooner, ask Claude: "Please update the website from A3."
+- **Further papers under VIOLET and MARS 2 (For professionals page):** these short lists are chosen by Professor Lim and do not come from A3. To add or remove a paper, ask Claude and give the paper's title or DOI.
 - **Thoracic Reflections:** shown as "Coming soon" until the first essays are ready. The full design for the section is saved in `docs/thoracic-reflections-section-v1.8.html`.
 - **Articles:** publishing a new article or video. (Patient guides are now covered in section 4.)
 - **Launch day:** moving the drericlim.com address to the new site. The steps, and how to undo them, are in `docs/launch-plan.md`.
