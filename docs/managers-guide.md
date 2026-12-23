@@ -395,7 +395,7 @@ The About page shows one film at a time beside the quote, taking turns weekly li
 
 These sections of the guide will be added as each piece is built:
 
-- **The contact form:** where enquiries arrive and how to reply.
+- **The contact form:** being connected (December 2026). Each enquiry will arrive as an email to Professor Lim and Maria, titled "Website enquiry" and the subject chosen. Press Reply to answer the person directly. The website keeps no copy, so the email is the only record. The form is sent by a small script on Professor Lim's IONOS account; if enquiries stop arriving, tell Claude.
 - **Privacy notice:** what the practice tells patients about their data.
 - **virtual Grand Rounds registration:** from 18 December 2026 every Register button on the virtual Grand Rounds page opens the series' Zoom Events registration page, set up in Professor Lim's Zoom account. Registration questions, reminder emails and branding are changed in Zoom, not on the website. If Zoom ever gives the series a new registration link, ask Claude: "Please change the vGR registration link to ...". (The programme and speaker photos update from the sheet: see section 5.)
 - **Testimonials by email:** live on trial from 15 November 2026 for Professor Lim's own forwards (section 5); for Professor Lim's and Maria's forwards.
@@ -452,6 +452,7 @@ Last updated 6 November 2026.
 | `CLAUDE.md` | Instructions Claude follows when the team asks it to make changes |
 | `tools/publications/build.py` | The script that writes the publications list into the For professionals page |
 | `docs/thoracic-reflections-section-v1.8.html` | The full Thoracic Reflections section, kept for when the series launches |
+| `tools/contact-form/` | The script that emails contact form enquiries, with setup steps (it runs on IONOS; the email addresses and password are kept there, not here) |
 | `tools/drive-backup/` | The nightly script that saves Drive copies of the approved pages (with setup steps) |
 
 ### In Google Drive

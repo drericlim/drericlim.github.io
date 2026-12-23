@@ -21,7 +21,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | For professionals | `/for-professionals` | v1.15 | 20 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.28 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
 | About | `/about` | v1.30 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
-| Contact | `/contact-us` | v1.8 | 20 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
+| Contact | `/contact-us` | v1.9 | 23 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
 | Personalised care | `/personalised-care` | v1.11 | 20 Dec 2026 | `personalised-care/index.html` | not yet saved to Drive (see "Patient guides") |
 | Your consultation | `/your-consultation` | v1.0 | 20 Dec 2026 | `your-consultation/index.html` | not yet saved to Drive (see "Patient guides") |
 | Your operation | `/your-operation` | v1.0 | 20 Dec 2026 | `your-operation/index.html` | not yet saved to Drive (see "Patient guides") |
@@ -61,6 +61,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **Contact v1.9, 23 Dec**: the form now really sends (before, it only showed the thank-you message). It posts to a script on Professor Lim's IONOS web space (`tools/contact-form/`), which emails the practice and keeps no copy. If sending fails, the page says so, keeps what was typed and gives the telephone number. The address of the script is still to be filled in, so until then the form shows that message. Wording and design otherwise unchanged. Formspark was rejected because its terms forbid health information.
 - **Home v1.35, virtual Grand Rounds v1.28, About v1.30, 20 Dec**: quotes returned to their previous style (centred rotating quotes with an upper-case name; About quote on the film band as before). Professor Lim meant the Personalised care pull-quote style for quotes inside article and guide pages only (such as Day case), not for testimonial sections.
 - **Home v1.34, 20 Dec**: "Your journey" steps link to their own pages (his request): Your consultation to `/your-consultation` and Your operation to `/your-operation` (both were `/for-patients#why`); Your decision to `/personalised-care` and Your recovery to `/your-recovery` (neither was linked). Wording unchanged.
 - **Footer on every page, 20 Dec 2026 (Home v1.33, For patients v1.19, For professionals v1.15, virtual Grand Rounds v1.27, About v1.29, Contact v1.8, virtual Grand Rounds archive (new page) v0.8; patient-guide layout)**: "What I do" now links to `/about` (was `/what-i-do`, a page that does not exist) and "My team" to `/about#team`, the team photos (was `/my-team`, also missing). Link targets only; wording unchanged. The patient guides and articles share the layout's footer, so their own version numbers were not changed for this link fix.
@@ -325,7 +326,7 @@ GitHub Pages builds these pages, so **after every push check that the build succ
 - **Patient guides**: Your recovery needs its two placeholder sections written; the four stand-in pictures need replacing; the other patient pages linked from For patients are still to be built on the same layout.
 
 - Every page carries `<meta name="robots" content="noindex, nofollow">` so search engines ignore the test site. At launch this changes back to `index, follow` on every page.
-- The contact form needs a form service connected before it can send messages, and a privacy notice page at `/privacy`.
+- The contact form needs its script set up on IONOS (steps in `tools/contact-form/README.md`), and a privacy notice page at `/privacy` (wording being agreed with Professor Lim).
 - Images: all now in `assets/` (see `assets/README.md`). Still to supply: team photos (4), official partner logos (Medtronic, AstraZeneca, Medela), speaker headshots, and ideally higher-resolution originals of the two portraits.
 - The hero video link is still to be added.
 - **Publications**: replace `_data/publications.json` with an export of A3's live master list (it currently holds a provisional copy of the 6 November import), run `python3 tools/publications/build.py`, and agree how it is kept up to date.
