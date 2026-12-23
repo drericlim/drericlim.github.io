@@ -29,5 +29,6 @@
   { "name": "Lung screening FAQs",                                "file": "lung-screening-faqs/index.html",                      "address": "/lung-screening-faqs",                      "drive": "patient-lung-screening-faqs" },
   { "name": "Your recovery",                                      "file": "your-recovery/index.html",                            "address": "/your-recovery",                            "drive": "patient-your-recovery" },
   { "name": "Testimonials",                                       "file": "testimonials/index.html",                             "address": "/testimonials",                             "drive": "testimonials" },
-  { "name": "virtual Grand Rounds archive",                       "file": "grand-rounds-archive/index.html",                     "address": "/grand-rounds-archive",                     "drive": "vgr-archive" }
+  { "name": "virtual Grand Rounds archive",                       "file": "grand-rounds-archive/index.html",                     "address": "/grand-rounds-archive",                     "drive": "vgr-archive" },
+  { "name": "Statistics module 1: Recording data", "file": "recording-data/index.html", "address": "/recording-data", "drive": "stats-recording-data" }
 ]

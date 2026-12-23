@@ -1,6 +1,6 @@
 ---
 layout: statistics-module
-version: v0.1
+version: v1.0
 module: 1
 level: Foundations
 title: Recording data
@@ -16,10 +16,10 @@ teaches: 'Recording clinical research data in a spreadsheet'
         <p>Give your Excel file a short name and put a date in reverse order (e.g. draindata 141003.xlsx). In this way your file will be ordered naturally in Windows chronologically (most recent file last).</p>
 
         <h2 id="how-to-set-up-your-spreadsheet">How to set up your spreadsheet</h2>
-        <p>Conventionally patients’ details are entered in rows (i.e. each patient is a new row). Enter all data into one sheet, do not separate pre-operative data into sheet 1 and post-operative data into sheet 2, instead put all data on one sheet and create a variable separating the timing (e.g. “post”=“0” or “1”).</p>
+        <p>Conventionally patients’ details are entered in rows (i.e. each patient is a new row). Enter all data into one sheet, do not separate pre-operative data into sheet 1 and post-operative data into sheet 2, instead put all data on one sheet and give each time point its own column (e.g. prehb and posthb).</p>
 
         <h2 id="how-to-name-your-columns">How to name your columns</h2>
-        <p>Give each column a short, unique name in lower-case and numbers without any spaces (e.g. prehb, posthb, cr1, cr2). This is because the statistical software that I use (R 3.0) is case and space sensitive (i.e. “pre-op haemoglobin” is not the same as “Pre op Haemoglobin”), and nothing is more tedious than typing out a long name.</p>
+        <p>Give each column a short, unique name in lower-case and numbers without any spaces (e.g. prehb, posthb, cr1, cr2). This is because the statistical software that I use, R, is case and space sensitive (i.e. “pre-op haemoglobin” is not the same as “Pre op Haemoglobin”), and nothing is more tedious than typing out a long name.</p>
 
         <h2 id="do-not-generate-group-names-for-columns">Do not generate group names for columns</h2>
         <p>Sometimes when researchers collect data, they have a heading at the top for pre-operative values of Hb, WCC, Plt and then a group heading for post-operative Hb, WCC, Plt, but when it comes to analyses, we can only have one header row, and then we have duplicates for Hb, Hb, WCC, WCC, Plt, Plt. You may notice that the rule of not using upper and lower case is also broken in this case.</p>
