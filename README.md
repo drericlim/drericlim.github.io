@@ -18,9 +18,9 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 |---|---|---|---|---|---|
 | Home | `/` | v1.36 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
 | For patients | `/for-patients` | v1.20 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
-| For professionals | `/for-professionals` | v1.20 | 23 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
+| For professionals | `/for-professionals` | v1.19 | 23 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.29 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
-| About | `/about` | v1.31 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
+| About | `/about` | v1.32 | 23 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
 | Contact | `/contact-us` | v1.11 | 23 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
 | Privacy notice | `/privacy` | v1.1 | 23 Dec 2026 | `privacy/index.html` | `YYYYMMDD-privacy.html`, saved nightly |
 | Personalised care | `/personalised-care` | v1.11 | 20 Dec 2026 | `personalised-care/index.html` | `YYYYMMDD-patient-personalised-care.html`, saved nightly |
@@ -69,7 +69,7 @@ The six statistics modules use one shared design, `_layouts/statistics-module.ht
 
 ### Amendment history
 
-- **For professionals v1.20, 23 Dec 2026**: the publications now come from A3's live master list (265 papers) instead of the provisional November copy (283). One paper is new; 18 left because Professor Lim had rejected them in A3 or kept them apart. `tools/a3-sync/` does the copying and gives the page its next version number.
+- **About v1.32, 23 Dec 2026**: Roles and committees and Awards now come from the entries Professor Lim ticked "Show on website" in A3 (15 roles, 5 awards), approved on mock-up v0.3. A3 is the master record: change entries there, never on the page (`tools/a3-sync/`).
 - **Predicting survival v1.0 (statistics module 6) and For professionals v1.19, 23 Dec 2026**: text approved by Professor Lim in its Claude doc, unchanged from v0.1; its summary on For professionals now matches the page. All six statistics modules are approved. The text is nearly the same as the patient article Why doctors cannot predict your prognosis; rewriting this module to teach survival curves and Cox regression has been offered.
 - **Statistics modules 2 to 5 v1.0 (Summarising data, Comparing a single outcome and variable, Comparing with multiple variables, Advanced statistical methods) and For professionals v1.18, 23 Dec 2026**: texts approved by Professor Lim in their Claude docs. The P value definition now says "if there were truly no difference between the groups"; the hazard ratio is described as comparing the rate of death between two groups at any given moment, not as a relative risk; the summary of module 5 on For professionals matches the page. Modules 2 and 4 are unchanged from v0.1.
 - **Recording data v1.0 (statistics module 1) and For professionals v1.17, 23 Dec 2026**: text approved by Professor Lim in the Claude doc "1. Recording data: statistics page text". Each time point now has its own column (was a separate timing variable), the R version number is removed, and the module's summary on For professionals now matches the page.
@@ -348,7 +348,7 @@ The six free statistics introductions use the layout `_layouts/statistics-module
 - Every page carries `<meta name="robots" content="noindex, nofollow">` so search engines ignore the test site. At launch this changes back to `index, follow` on every page.
 - Images: all now in `assets/` (see `assets/README.md`). Still to supply: team photos (4), official partner logos (Medtronic, AstraZeneca, Medela), speaker headshots, and ideally higher-resolution originals of the two portraits.
 - The hero video link is still to be added.
-- **Publications**: see `tools/a3-sync/README.md`. Still to do: start the monthly scheduled task that runs it (his choice, 23 Dec 2026).
+- **Publications**: once the six books and chapters are on A3's master list, run `tools/a3-sync/sync.py` to replace the provisional November copy, then start the monthly scheduled task (his choice, 23 Dec 2026). See `tools/a3-sync/README.md`.
 - **Trial pages**: a page each for VIOLET, MARS 2 and RAMON is proposed (question, at a glance, why it was needed, what we found, what it means, Professor Lim's reflections, papers from the trial, team and funding). Not yet built.
 - **Thoracic Reflections**: restore the full section from `docs/thoracic-reflections-section-v1.8.html` when the first essays are ready.
 - The `/testimonials` page is built (draft); it needs Professor Lim's approval and a header picture.
