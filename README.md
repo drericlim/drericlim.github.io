@@ -21,7 +21,8 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | For professionals | `/for-professionals` | v1.15 | 20 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.28 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
 | About | `/about` | v1.30 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
-| Contact | `/contact-us` | v1.9 | 23 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
+| Contact | `/contact-us` | v1.10 | 23 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
+| Privacy notice | `/privacy` | v1.0 | 23 Dec 2026 | `privacy/index.html` | `YYYYMMDD-privacy.html`, saved nightly |
 | Personalised care | `/personalised-care` | v1.11 | 20 Dec 2026 | `personalised-care/index.html` | not yet saved to Drive (see "Patient guides") |
 | Your consultation | `/your-consultation` | v1.0 | 20 Dec 2026 | `your-consultation/index.html` | not yet saved to Drive (see "Patient guides") |
 | Your operation | `/your-operation` | v1.0 | 20 Dec 2026 | `your-operation/index.html` | not yet saved to Drive (see "Patient guides") |
@@ -61,6 +62,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **Privacy notice v1.0 (new page) and Contact v1.10, 23 Dec**: the notice at `/privacy`, linked from the contact form, with the text approved by Professor Lim in the Claude doc "Privacy notice: page text". It names him personally as responsible for enquiries, with his ICO registration, and promises deletion after 12 months (emails) and one month (Formspark's copy). The "legal reasons" section has not had a legal check. The form's tick box now covers "anything I say about my health". Change the notice whenever the form service, the recipients or the site's outside services (fonts, films) change.
 - **Contact v1.9, 23 Dec**: the form now really sends (before, it only showed the thank-you message), through Formspark, chosen by Professor Lim. If sending fails, the page says so, keeps what was typed and gives the telephone number. The question "Have you already had a scan or a diagnosis?" is removed, with his agreement, because Formspark's terms do not allow health information; do not add health questions to this form. Other wording unchanged. The recipients' addresses are set in Formspark, never in this public repository.
 - **Home v1.35, virtual Grand Rounds v1.28, About v1.30, 20 Dec**: quotes returned to their previous style (centred rotating quotes with an upper-case name; About quote on the film band as before). Professor Lim meant the Personalised care pull-quote style for quotes inside article and guide pages only (such as Day case), not for testimonial sections.
 - **Home v1.34, 20 Dec**: "Your journey" steps link to their own pages (his request): Your consultation to `/your-consultation` and Your operation to `/your-operation` (both were `/for-patients#why`); Your decision to `/personalised-care` and Your recovery to `/your-recovery` (neither was linked). Wording unchanged.
@@ -326,7 +328,6 @@ GitHub Pages builds these pages, so **after every push check that the build succ
 - **Patient guides**: Your recovery needs its two placeholder sections written; the four stand-in pictures need replacing; the other patient pages linked from For patients are still to be built on the same layout.
 
 - Every page carries `<meta name="robots" content="noindex, nofollow">` so search engines ignore the test site. At launch this changes back to `index, follow` on every page.
-- The contact form (Formspark form `v3PaAuUzu`) needs a privacy notice page at `/privacy`, which it links to (wording being agreed with Professor Lim).
 - Images: all now in `assets/` (see `assets/README.md`). Still to supply: team photos (4), official partner logos (Medtronic, AstraZeneca, Medela), speaker headshots, and ideally higher-resolution originals of the two portraits.
 - The hero video link is still to be added.
 - **Publications**: replace `_data/publications.json` with an export of A3's live master list (it currently holds a provisional copy of the 6 November import), run `python3 tools/publications/build.py`, and agree how it is kept up to date.

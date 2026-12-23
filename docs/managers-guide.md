@@ -21,6 +21,7 @@
 | virtual Grand Rounds archive | `/grand-rounds-archive` | Every past lecture since 2021, to watch or listen to |
 | About | `/about` | Professor Lim's story, career, where he practises and the team |
 | Contact | `/contact-us` | The enquiry form, phone number and directions |
+| Privacy notice | `/privacy` | What happens to the details people send through the form |
 
 ---
 
@@ -395,8 +396,8 @@ The About page shows one film at a time beside the quote, taking turns weekly li
 
 These sections of the guide will be added as each piece is built:
 
-- **The contact form:** being connected (December 2026) through Formspark, a form service. Each enquiry will arrive as an email to Professor Lim and Maria, titled "Website enquiry" and the subject chosen. Press Reply to answer the person directly. Formspark also keeps a copy until someone deletes it in its dashboard, and holds suspected spam there for 30 days, so look there if a message seems to be missing. Formspark's terms do not allow health information to be collected, so please delete each message from its dashboard once it has been dealt with.
-- **Privacy notice:** what the practice tells patients about their data.
+- **The contact form:** connected on 23 December 2026 through Formspark, a form service. Each enquiry arrives as an email to Professor Lim and Maria, titled "Website enquiry" and the subject chosen. Press Reply to answer the person directly. Formspark also keeps a copy until someone deletes it in its dashboard, and holds suspected spam there for 30 days, so look there if a message seems to be missing. Formspark's terms do not allow health information to be collected, so please delete each message from its dashboard once it has been dealt with.
+- **Privacy notice** (`/privacy`, built 23 December 2026): it makes promises that the team must keep. Delete each message from the Formspark dashboard **within one month**, and delete enquiry emails from people who do not become patients **after 12 months**. If someone asks to see, correct or delete their details, reply within one month; acknowledge a complaint about privacy within 30 days.
 - **virtual Grand Rounds registration:** from 18 December 2026 every Register button on the virtual Grand Rounds page opens the series' Zoom Events registration page, set up in Professor Lim's Zoom account. Registration questions, reminder emails and branding are changed in Zoom, not on the website. If Zoom ever gives the series a new registration link, ask Claude: "Please change the vGR registration link to ...". (The programme and speaker photos update from the sheet: see section 5.)
 - **Testimonials by email:** live on trial from 15 November 2026 for Professor Lim's own forwards (section 5); for Professor Lim's and Maria's forwards.
 - **Publications (For professionals page):** the list of Professor Lim's papers comes from A3, his academic record, not from anything the team types. It is kept in `_data/publications.json` and written into the page by a small script (`tools/publications/build.py`). To add or correct a paper, change it in A3, then ask Claude: "Please update the publications on drericlim.com from A3." As of 15 November 2026 the list on the test site is a provisional copy; how A3 passes its list to the website is still being settled.

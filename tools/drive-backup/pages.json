@@ -4,5 +4,6 @@
   { "name": "For professionals",    "file": "for-professionals/index.html",    "drive": "hub-for-professionals" },
   { "name": "virtual Grand Rounds", "file": "virtual-grand-rounds/index.html", "drive": "hub-virtual-grand-rounds" },
   { "name": "About",                "file": "about/index.html",                "drive": "hub-about" },
-  { "name": "Contact",              "file": "contact-us/index.html",           "drive": "contact" }
+  { "name": "Contact",              "file": "contact-us/index.html",           "drive": "contact" },
+  { "name": "Privacy notice",       "file": "privacy/index.html",              "drive": "privacy" }
 ]
