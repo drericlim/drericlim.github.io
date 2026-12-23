@@ -392,6 +392,14 @@ The About page shows one film at a time beside the quote, taking turns weekly li
 - When a film finishes, the website puts the cover back automatically. In Vimeo, it's still worth setting each film's **End screen** to **Empty** (Share → Embed → End screen), so Vimeo never suggests other videos.
 - To change how often the film changes, edit the `about-film` line in `_data/photo-rotation.yml` (`weekly` or `daily`).
 
+### Films on the patient pages (added 23 December 2026)
+
+Seven patient pages show one of Professor Lim's Vimeo films under the "In brief" box: Early lung cancer, Locally advanced lung cancer, Advanced lung cancer (stage IV), Mediastinal surgery, Pneumothorax, Pleural effusion and Day case thoracic surgery. The films are in English with Arabic subtitles.
+
+- **To add, change or remove a film,** give Claude the Vimeo link and the name of the page.
+- The films are kept in Professor Lim's Vimeo account, so **that account must stay open** for them to play.
+- A new film must be allowed to play on the website: see the Vimeo setting described above.
+
 ---
 
 ## 7. Still to come before launch
@@ -427,7 +435,7 @@ Last updated 6 November 2026.
 | `assets/awards/` | About page, Awards list (small 80px squares) | `laingbuisson-innovation-in-care-2025.jpg` (award evening photo), `iaslc-ginsberg-award.jpg` (IASLC logo), `scts-research-prizes.jpg` (SCTS crest) | None |
 | `assets/team/` | About page, team list (circles). Originals and copies of the crops: Google Drive, Images > 2026 Team photos | `maria-leung.jpg`, `christopher-arumugam.jpg`, `paulo-de-sousa.jpg`, `abigail-palmares.jpg`, `sarah-booth.jpg` | 1 more team photo (Michael Evans) |
 | `assets/books/` | About page, books | `integrated-textbook-of-medicine-and-surgery.jpg`, `churchills-pocketbook-of-differential-diagnosis.jpg` | None |
-| `assets/films/` | About page, cover pictures for the three films | `vimeo-199325659.jpg`, `vimeo-199445739.jpg`, `vimeo-231725351.jpg` | None |
+| `assets/films/` | About page and patient pages, cover pictures for the films | `vimeo-199325659.jpg`, `vimeo-199445739.jpg`, `vimeo-231725351.jpg` | None |
 | `assets/partners/` | virtual Grand Rounds page, partner logos | `astrazeneca.svg`, `medtronic.svg` | Official Medtronic, AstraZeneca and Medela logos |
 | `assets/speakers/` | virtual Grand Rounds page, speaker headshots | none yet | Saved by the daily sync from the sheet's Photos tab (400 by 400, named after the speaker); `sources.csv` records which link each came from |
 | `assets/testimonials/` | Homepage quotes and the future testimonials page | `duilio-barbosa.jpg`, `erika-dwek.jpg`, `richard-warren.jpg`, `rachel-loye.jpg` | None |
