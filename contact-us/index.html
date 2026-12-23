@@ -132,12 +132,8 @@ legend,.f-lbl{display:block;font-weight:600;font-size:15px;color:var(--ink);marg
 .req{color:var(--blue);}
 .consult-only{display:flex;flex-direction:column;gap:18px;padding:22px;border-radius:6px;background:var(--porcelain);border:1px solid #E3E9F0;}
 .consult-only[hidden]{display:none;}
-.consult-only .f-lbl{margin-bottom:6px;}
 .fee-note{font-size:15px;line-height:1.65;color:var(--text);}
 .fee-note strong{color:var(--ink);}
-.radios{display:flex;flex-wrap:wrap;gap:8px 22px;}
-.radios label{display:flex;align-items:center;gap:8px;font-size:15px;cursor:pointer;}
-.radios input{width:18px;height:18px;accent-color:var(--blue);}
 .check{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;font-size:14.5px;color:var(--text-soft);line-height:1.55;cursor:pointer;}
 .check input{width:18px;height:18px;margin-top:2px;accent-color:var(--blue);}
 .check a{color:var(--blue);font-weight:600;border-bottom:1px solid currentColor;}
@@ -147,6 +143,10 @@ legend,.f-lbl{display:block;font-weight:600;font-size:15px;color:var(--ink);marg
 .submit button:hover{background:var(--blue-deep);}
 .submit button:focus-visible{outline:3px solid var(--sky);outline-offset:3px;}
 .submit .note{font-size:13.5px;color:var(--text-soft);}
+.submit button:disabled{opacity:.65;cursor:default;}
+.form-error{padding:16px 18px;border-radius:6px;background:#FFF8EC;border:1px solid #F0DDB8;font-size:15px;line-height:1.6;color:var(--text);}
+.form-error[hidden]{display:none;}
+.form-error a{color:var(--blue);font-weight:600;white-space:nowrap;}
 .thanks{padding:34px 32px;border-radius:6px;background:var(--porcelain);border:1px solid #E3E9F0;}
 .thanks h3{font-family:var(--serif);font-weight:400;font-size:28px;color:var(--ink);margin-bottom:10px;}
 .thanks p{font-size:16px;color:var(--text-soft);line-height:1.7;max-width:56ch;}
@@ -256,7 +256,7 @@ main section.film-band{padding:60px 0;}
     </div>
     <div class="contact-wrap">
       <div class="reveal" id="form-area">
-        <form class="form" action="https://FORM-SERVICE-ENDPOINT" method="post" novalidate>
+        <form class="form" action="https://submit-form.com/v3PaAuUzu" method="post" novalidate>
           <fieldset>
             <legend>What is your enquiry about? <span class="req" aria-hidden="true">*</span></legend>
             <ul class="opts" style="--ra:3">
@@ -286,14 +286,6 @@ main section.film-band{padding:60px 0;}
 
           <div class="consult-only" id="consult-only">
             <p class="fee-note"><strong>About fees.</strong> My private practice is for self-funding patients. I&#39;m not able to accept health insurance, so consultations and any treatment are paid for directly. Maria will be happy to explain the fees before you book.</p>
-            <div>
-              <p class="f-lbl" id="scan-lbl">Have you already had a scan or a diagnosis?</p>
-              <div class="radios" role="radiogroup" aria-labelledby="scan-lbl">
-                <label><input type="radio" name="scans" value="yes"> Yes</label>
-                <label><input type="radio" name="scans" value="no"> No</label>
-                <label><input type="radio" name="scans" value="unsure"> Not sure</label>
-              </div>
-            </div>
           </div>
 
           <div class="field">
@@ -302,10 +294,11 @@ main section.film-band{padding:60px 0;}
             <textarea id="f-msg" name="message" aria-describedby="msg-hint" required></textarea>
           </div>
 
-          <div class="hp" aria-hidden="true"><label for="f-web">Leave this empty</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+          <div class="hp" aria-hidden="true"><label for="f-web">Leave this empty</label><input id="f-web" name="_honeypot" tabindex="-1" autocomplete="off"></div>
 
           <label class="check"><input type="checkbox" name="consent" required><span>I agree to Professor Lim's team using these details to reply to my enquiry, as described in the <a href="/privacy">privacy notice</a>. <span class="req" aria-hidden="true">*</span></span></label>
 
+          <p class="form-error" id="form-error" role="alert" tabindex="-1" hidden>Sorry, your message could not be sent. What you typed is still here, so please try again, or call us on <a href="tel:+442073528121">+44 (0) 207 352 8121</a>.</p>
           <div class="submit">
             <button type="submit">Send message</button>
             <span class="note"><span class="req">*</span> Required</span>
@@ -409,22 +402,36 @@ main section.film-band{padding:60px 0;}
 
 <script>
 (function(){
-  // Show the consultation questions only when that option is chosen
+  // Show the note about fees only when that option is chosen
   var box = document.getElementById('consult-only');
   function sync(){ var c = document.querySelector('input[name="topic"]:checked'); box.hidden = !(c && c.value === 'consult'); }
   document.querySelectorAll('input[name="topic"]').forEach(function(r){ r.addEventListener('change', sync); });
   sync();
-  // Mock-up only: show the thank-you message instead of sending
+  // Send the message without leaving the page; if it fails, keep what was typed and say so
   var form = document.querySelector('.form');
+  var button = form.querySelector('button[type="submit"]');
+  var error = document.getElementById('form-error');
   form.addEventListener('submit', function(e){
     e.preventDefault();
+    if (button.disabled) return;
     if (!form.checkValidity()) { form.reportValidity(); return; }
+    var data = Object.fromEntries(new FormData(form));
+    var chosen = form.querySelector('input[name="topic"]:checked').closest('.opt').querySelector('.opt-t').textContent;
+    data.topic = chosen;
+    data._email = {subject: 'Website enquiry: ' + chosen};
+    error.hidden = true; button.disabled = true; button.textContent = 'Sending…';
+    fetch(form.action, {method:'POST', body:JSON.stringify(data), headers:{'Content-Type':'application/json', Accept:'application/json'}})
+      .then(function(r){ if (!r.ok) throw new Error(r.status); thank(); })
+      .catch(function(){ error.hidden = false; button.disabled = false; button.textContent = 'Send message'; error.focus(); });
+  });
+  function thank(){
     var name = document.getElementById('f-first').value.trim();
     var area = document.getElementById('form-area');
-    area.innerHTML = '<div class="thanks" role="status" tabindex="-1"><h3>Thank you' + (name ? ', ' + name.replace(/[<>&"]/g, '') : '') + '.</h3>' +
+    area.innerHTML = '<div class="thanks" role="status" tabindex="-1"><h3></h3>' +
       '<p>Your message has reached Maria and the team. We will reply by email or phone. If anything changes in the meantime, you can call us on +44 (0) 207 352 8121.</p></div>';
+    area.querySelector('h3').textContent = 'Thank you' + (name ? ', ' + name : '') + '.';
     area.querySelector('.thanks').focus();
-  });
+  }
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!reduce && 'IntersectionObserver' in window) {
     document.documentElement.classList.add('js-reveal');
