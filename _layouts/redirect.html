@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% unless site.launched %}<meta name="robots" content="noindex, nofollow">
+{% endunless %}<title>This page has moved | Professor Eric Lim</title>
+<link rel="canonical" href="https://www.drericlim.com{{ page.to | split: '#' | first }}">
+<meta http-equiv="refresh" content="0; url={{ page.to }}">
+</head>
+<body>
+<p>This page has moved. <a href="{{ page.to }}">Continue to the new page</a>.</p>
+</body>
+</html>

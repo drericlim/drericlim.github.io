@@ -1,0 +1,6 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% assign all = site.html_pages | sort: "url" %}{% for p in all %}{% if p.layout == "redirect" or p.url == "/404.html" %}{% continue %}{% endif %}  <url><loc>https://www.drericlim.com{{ p.url }}</loc>{% if p.updated %}<lastmod>{{ p.updated | date: "%Y-%m-%d" }}</lastmod>{% endif %}</url>
+{% endfor %}</urlset>

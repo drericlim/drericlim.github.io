@@ -1,0 +1,7 @@
+---
+---
+User-agent: *
+Allow: /
+{% if site.launched %}
+Sitemap: https://www.drericlim.com/sitemap.xml
+{% endif %}

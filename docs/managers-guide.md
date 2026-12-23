@@ -1,6 +1,6 @@
 # drericlim.com: guide for the practice team
 
-*A living guide. It grows as the new website is built, and will be presented to the practice managers when the site is complete. Last updated 1 November 2026.*
+*A living guide. It grows as the new website is built, and will be presented to the practice managers when the site is complete. Last updated 23 December 2026.*
 
 ---
 
@@ -8,7 +8,8 @@
 
 - The new drericlim.com is being built to replace the current Squarespace site. Squarespace stays live until the new site is finished and approved.
 - While it is being built, the new site can be seen at **https://drericlim.github.io/**. It is hidden from Google until launch.
-- At launch, the drericlim.com address will be moved to the new site.
+- At launch, the drericlim.com address will be moved to the new site. Old links and bookmarks will still work: addresses from the Squarespace site that have changed lead to the matching new page by themselves.
+- **After launch, do not cancel Squarespace straight away.** It is the way back if something goes wrong. The launch plan says when it is safe.
 
 ### The main pages
 
@@ -405,7 +406,7 @@ These sections of the guide will be added as each piece is built:
 - **Publications (For professionals page):** the list also comes from A3. To add or correct a paper, change it in A3. The website updates itself from A3 on the 3rd of each month. To update it sooner, ask Claude: "Please update the website from A3."
 - **Thoracic Reflections:** shown as "Coming soon" until the first essays are ready. The full design for the section is saved in `docs/thoracic-reflections-section-v1.8.html`.
 - **Articles:** publishing a new article or video. (Patient guides are now covered in section 4.)
-- **Launch day:** moving the drericlim.com address to the new site.
+- **Launch day:** moving the drericlim.com address to the new site. The steps, and how to undo them, are in `docs/launch-plan.md`.
 
 ---
 
