@@ -70,6 +70,8 @@ def cite(p, n):
     loc = e(str(p.get("year") or ""))
     if p.get("volume"): loc += ";" + e(str(p["volume"])) + ("(%s)" % e(str(p["issue"])) if p.get("issue") else "")
     if p.get("pages"): loc += ":" + e(str(p["pages"]))
+    if p.get("type") in ("Book", "Book chapter"):   # Vancouver style: Publisher; year. p. 1-10
+        loc = "; ".join(e(str(x)) for x in (p.get("publisher"), p.get("year")) if x) + (". p. " + e(str(p["pages"])) if p.get("pages") else "")
     jn = '<span class="jn">%s.</span> ' % e(strip_dot(p["journal"])) if p.get("journal") else ""
     c = cat_of(p)
     meta = ['<span class="ty">%s</span>' % e("Book chapter" if p.get("type") == "Book chapter" else dict((k, s) for k, _, s in CATS)[c])]

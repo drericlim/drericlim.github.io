@@ -1,3 +1,6 @@
+---
+# Built by GitHub Pages: the virtual Grand Rounds button takes its year from _data/vgr-programme.csv
+---
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -937,7 +940,7 @@ main section.film-band{padding:60px 0;}
       <div class="reveal">
         <p style="color:rgba(255,255,255,.75);font-size:16px;line-height:1.7;margin-bottom:26px;max-width:52ch;">Free international teaching sessions spanning thoracic surgery, oncology, respiratory medicine and related specialties. Running since 2021, with leading faculty, live discussion and a complete archive of past programmes.</p>
         <div class="vgr-links">
-          <a href="/virtual-grand-rounds#programme" class="btn-light">View the 2026 programme</a>
+          <a href="/virtual-grand-rounds#programme" class="btn-light">View the {{ site.data['vgr-programme'][0].Date | split: '/' | last }} programme</a>
           <a href="/grand-rounds-archive" class="sub">Browse the archive</a>
         </div>
       </div>

@@ -2,6 +2,7 @@
  * virtual Grand Rounds programme: daily copy from Professor Lim's sheet to the website.
  *
  * Runs in Professor Lim's Google account (Apps Script), every day between 5pm and 6pm UK time.
+ * On 1 January it moves to the new year's tab, and the website's year follows.
  * It reads the main tab of the vGR programme sheet and the Photos tab, keeps only what the
  * website shows (date, title, first speaker, institution, photo link; never email addresses),
  * and only names a speaker once the Status column (J) says "Confirmed": until then the talk is
@@ -12,7 +13,10 @@
  * Setup and testing: tools/vgr-sync/README.md. Master copy: this file in GitHub.
  */
 var SHEET_ID = '1E8TL6qWcpl7RqUT46GPLmxMvM08R-h863AVdJJajmJM';
-// The programme tab: the one named with the latest year (e.g. "2027"); if none is, the first tab.
+// The programme tab: the tab named with this year (e.g. "2027"), so the website moves to next
+// year's programme on 1 January even if its tab was started earlier. Before then (December 2026,
+// when the site launches with 2027) it uses the next year's tab; if no tab is named with a year
+// of this year or later, the latest one, or else the first tab.
 var PHOTOS_TAB = 'Photos';
 var REPO = 'drericlim/drericlim.github.io';
 var PATH = '_data/vgr-programme.csv';
@@ -46,8 +50,10 @@ function syncVgrProgramme() {
 function buildCsv_() {
   var ss = SpreadsheetApp.openById(SHEET_ID);
   var years = ss.getSheets().filter(function (s) { return /^\d{4}$/.test(s.getName().trim()); });
-  years.sort(function (a, b) { return Number(b.getName()) - Number(a.getName()); });
-  var main = years[0] || ss.getSheets()[0];
+  years.sort(function (a, b) { return Number(a.getName()) - Number(b.getName()); });
+  var thisYear = Number(Utilities.formatDate(new Date(), 'Europe/London', 'yyyy'));
+  var main = years.filter(function (s) { return Number(s.getName()) >= thisYear; })[0]
+    || years[years.length - 1] || ss.getSheets()[0];
   var values = main.getDataRange().getValues();
   var shown = main.getDataRange().getDisplayValues();
   var head = values[0].map(function (h) { return String(h).trim().toLowerCase(); });
