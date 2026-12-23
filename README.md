@@ -16,13 +16,13 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 
 | Page | Address | Approved version | Approved on | File in this repository | Copy in Google Drive |
 |---|---|---|---|---|---|
-| Home | `/` | v1.35 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
-| For patients | `/for-patients` | v1.19 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
-| For professionals | `/for-professionals` | v1.15 | 20 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
-| virtual Grand Rounds | `/virtual-grand-rounds` | v1.28 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
-| About | `/about` | v1.30 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
-| Contact | `/contact-us` | v1.10 | 23 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
-| Privacy notice | `/privacy` | v1.0 | 23 Dec 2026 | `privacy/index.html` | `YYYYMMDD-privacy.html`, saved nightly |
+| Home | `/` | v1.36 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
+| For patients | `/for-patients` | v1.20 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
+| For professionals | `/for-professionals` | v1.16 | 20 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
+| virtual Grand Rounds | `/virtual-grand-rounds` | v1.29 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
+| About | `/about` | v1.31 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
+| Contact | `/contact-us` | v1.11 | 23 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
+| Privacy notice | `/privacy` | v1.1 | 23 Dec 2026 | `privacy/index.html` | `YYYYMMDD-privacy.html`, saved nightly |
 | Personalised care | `/personalised-care` | v1.11 | 20 Dec 2026 | `personalised-care/index.html` | not yet saved to Drive (see "Patient guides") |
 | Your consultation | `/your-consultation` | v1.0 | 20 Dec 2026 | `your-consultation/index.html` | not yet saved to Drive (see "Patient guides") |
 | Your operation | `/your-operation` | v1.0 | 20 Dec 2026 | `your-operation/index.html` | not yet saved to Drive (see "Patient guides") |
@@ -44,6 +44,9 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Pericardial effusion | `/keyhole-surgery-for-pericardial-effusion` | v1.1 | 20 Dec 2026 | `keyhole-surgery-for-pericardial-effusion/index.html` | not yet saved to Drive (see "Patient guides") |
 | Lung cancer screening | `/lung-cancer-screening` | v1.1 | 20 Dec 2026 | `lung-cancer-screening/index.html` | not yet saved to Drive (see "Patient guides") |
 | Lung screening FAQs | `/lung-screening-faqs` | v1.1 | 20 Dec 2026 | `lung-screening-faqs/index.html` | not yet saved to Drive (see "Patient guides") |
+| Your recovery | `/your-recovery` | v1.0 | 23 Dec 2026 | `your-recovery/index.html` | saved nightly once the backup covers it |
+| Testimonials | `/testimonials` | v1.0 | 23 Dec 2026 | `testimonials/index.html` | saved nightly once the backup covers it |
+| virtual Grand Rounds archive | `/grand-rounds-archive` | v1.0 | 23 Dec 2026 | `grand-rounds-archive/index.html` (talks in `_data/vgr-archive.yml`) | saved nightly once the backup covers it |
 | Site map (planning document, not a web page) | none | agreed | 25 Oct 2026 | none | `20261025-sitemap.html` |
 | Logo (dark and light) | none | official | 27 Oct 2026 | `assets/icons/logo-on-dark.svg`, `assets/icons/logo-on-light.svg` | `20261027-logo-dark.svg`, `20261027-logo-light.svg` |
 | Page not built yet | any missing address | test page | 25 Oct 2026 | `404.html` | none |
@@ -54,14 +57,13 @@ These pages are built and can be seen on the test site, but Professor Lim has no
 
 | Page | Address | Draft version | Built on | File |
 |---|---|---|---|---|
-| Your recovery (new page) | `/your-recovery` | v0.16 | 20 Dec 2026 | `your-recovery/index.html` |
-| Testimonials | `/testimonials` | v0.5 | 20 Dec 2026 | `testimonials/index.html` |
-| virtual Grand Rounds archive (new page) | `/grand-rounds-archive` | v0.8 | 20 Dec 2026 | `grand-rounds-archive/index.html` (talks in `_data/vgr-archive.yml`) |
+| (none at present: every page built so far is approved) | | | | |
 
 These four, and the approved Personalised care page, use one shared design, `_layouts/patient-guide.html` (see "Patient guides" below).
 
 ### Amendment history
 
+- **23 Dec 2026: Your recovery, Testimonials and virtual Grand Rounds archive approved as v1.0** (Professor Lim). **Footer on every page (Home v1.36, For patients v1.20, For professionals v1.16, virtual Grand Rounds v1.29, About v1.31, Contact v1.11, Privacy notice v1.1; patient-guide layout)**: the "In the press" link is hidden, since /in-the-press is not built (his decision: on hold, kept on the to-do list), and so is the About page's "All press coverage" button, which went to the same missing page; "Privacy" (to `/privacy`) added after the copyright line.
 - **Privacy notice v1.0 (new page) and Contact v1.10, 23 Dec**: the notice at `/privacy`, linked from the contact form, with the text approved by Professor Lim in the Claude doc "Privacy notice: page text". It names him personally as responsible for enquiries, with his ICO registration, and promises deletion after 12 months (emails) and one month (Formspark's copy). The "legal reasons" section has not had a legal check. The form's tick box now covers "anything I say about my health". Change the notice whenever the form service, the recipients or the site's outside services (fonts, films) change.
 - **Contact v1.9, 23 Dec**: the form now really sends (before, it only showed the thank-you message), through Formspark, chosen by Professor Lim. If sending fails, the page says so, keeps what was typed and gives the telephone number. The question "Have you already had a scan or a diagnosis?" is removed, with his agreement, because Formspark's terms do not allow health information; do not add health questions to this form. Other wording unchanged. The recipients' addresses are set in Formspark, never in this public repository.
 - **Home v1.35, virtual Grand Rounds v1.28, About v1.30, 20 Dec**: quotes returned to their previous style (centred rotating quotes with an upper-case name; About quote on the film band as before). Professor Lim meant the Personalised care pull-quote style for quotes inside article and guide pages only (such as Day case), not for testimonial sections.
