@@ -18,7 +18,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 |---|---|---|---|---|---|
 | Home | `/` | v1.36 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
 | For patients | `/for-patients` | v1.20 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
-| For professionals | `/for-professionals` | v1.19 | 23 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
+| For professionals | `/for-professionals` | v1.20 | 23 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.29 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
 | About | `/about` | v1.32 | 23 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
 | Contact | `/contact-us` | v1.11 | 23 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
@@ -46,7 +46,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Lung screening FAQs | `/lung-screening-faqs` | v1.1 | 20 Dec 2026 | `lung-screening-faqs/index.html` | `YYYYMMDD-patient-lung-screening-faqs.html`, saved nightly |
 | Your recovery | `/your-recovery` | v1.0 | 23 Dec 2026 | `your-recovery/index.html` | `YYYYMMDD-patient-your-recovery.html`, saved nightly |
 | Testimonials | `/testimonials` | v1.0 | 23 Dec 2026 | `testimonials/index.html` | `YYYYMMDD-testimonials.html`, saved nightly |
-| virtual Grand Rounds archive | `/grand-rounds-archive` | v1.0 | 23 Dec 2026 | `grand-rounds-archive/index.html` (talks in `_data/vgr-archive.yml`) | `YYYYMMDD-vgr-archive.html`, saved nightly |
+| virtual Grand Rounds archive | `/grand-rounds-archive` | v1.1 | 23 Dec 2026 | `grand-rounds-archive/index.html` (talks in `_data/vgr-archive.yml`) | `YYYYMMDD-vgr-archive.html`, saved nightly |
 | Statistics module 1: Recording data | `/recording-data` | v1.0 | 23 Dec 2026 | `recording-data/index.html` | `YYYYMMDD-stats-recording-data.html`, saved nightly |
 | Statistics module 2: Summarising data | `/summarising-data` | v1.0 | 23 Dec 2026 | `summarising-data/index.html` | `YYYYMMDD-stats-summarising-data.html`, saved nightly |
 | Statistics module 3: Comparing a single outcome and variable | `/comparing-single-outcome-and-variable` | v1.0 | 23 Dec 2026 | `comparing-single-outcome-and-variable/index.html` | `YYYYMMDD-stats-comparing-single-outcome-and-variable.html`, saved nightly |
@@ -69,6 +69,7 @@ The six statistics modules use one shared design, `_layouts/statistics-module.ht
 
 ### Amendment history
 
+- **For professionals v1.20 and virtual Grand Rounds archive v1.1, 23 Dec 2026**: the virtual Grand Rounds button now reads "View the 2027 programme" (was 2026), and it and the archive's "Back to virtual Grand Rounds and the 2027 programme" link take the year from `_data/vgr-programme.csv`, so they change with the programme (Professor Lim asked for this to update by itself each year). For professionals now starts with front matter so that GitHub Pages fills in the year. `Code.gs` now reads the tab named with the current year (next year's before the 2027 launch), so the website moves to a new year's tab on 1 January rather than as soon as the tab is created. Since 18 Dec, speakers are named only when the sheet's Status column starts with "Confirmed"; the managers' guide now says so.
 - **About v1.32, 23 Dec 2026**: Roles and committees and Awards now come from the entries Professor Lim ticked "Show on website" in A3 (15 roles, 5 awards), approved on mock-up v0.3. A3 is the master record: change entries there, never on the page (`tools/a3-sync/`).
 - **Predicting survival v1.0 (statistics module 6) and For professionals v1.19, 23 Dec 2026**: text approved by Professor Lim in its Claude doc, unchanged from v0.1; its summary on For professionals now matches the page. All six statistics modules are approved. The text is nearly the same as the patient article Why doctors cannot predict your prognosis; rewriting this module to teach survival curves and Cox regression has been offered.
 - **Statistics modules 2 to 5 v1.0 (Summarising data, Comparing a single outcome and variable, Comparing with multiple variables, Advanced statistical methods) and For professionals v1.18, 23 Dec 2026**: texts approved by Professor Lim in their Claude docs. The P value definition now says "if there were truly no difference between the groups"; the hazard ratio is described as comparing the rate of death between two groups at any given moment, not as a relative risk; the summary of module 5 on For professionals matches the page. Modules 2 and 4 are unchanged from v0.1.

@@ -434,7 +434,7 @@ main section.a-year{padding:0;}
 </section>{% endfor %}
 <dialog class="a-player" id="a-player" aria-label="Recording player"><div class="ap-top"><p class="ap-t"></p><button type="button" class="ap-x">Close</button></div><div class="ap-frame"></div><p class="ap-out"><a href="#" target="_blank" rel="noopener"></a></p></dialog>
 <p class="a-empty" id="a-none" hidden>No lectures match your search. Try a shorter word, such as a speaker's surname.</p>
-<p class="a-back"><a href="/virtual-grand-rounds">Back to virtual Grand Rounds and the 2027 programme</a></p>
+<p class="a-back"><a href="/virtual-grand-rounds">Back to virtual Grand Rounds and the {{ site.data['vgr-programme'][0].Date | split: '/' | last }} programme</a></p>
 </main>
 
 <footer>
