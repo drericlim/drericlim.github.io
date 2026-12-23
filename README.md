@@ -20,7 +20,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | For patients | `/for-patients` | v1.20 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
 | For professionals | `/for-professionals` | v1.17 | 23 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.29 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
-| About | `/about` | v1.32 | 23 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
+| About | `/about` | v1.31 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
 | Contact | `/contact-us` | v1.11 | 23 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
 | Privacy notice | `/privacy` | v1.1 | 23 Dec 2026 | `privacy/index.html` | `YYYYMMDD-privacy.html`, saved nightly |
 | Personalised care | `/personalised-care` | v1.11 | 20 Dec 2026 | `personalised-care/index.html` | `YYYYMMDD-patient-personalised-care.html`, saved nightly |
@@ -68,7 +68,7 @@ The six statistics modules use one shared design, `_layouts/statistics-module.ht
 
 ### Amendment history
 
-- **For professionals v1.17 and About v1.32, 23 Dec 2026**: the publications now come from A3's live master list (265 papers) instead of the provisional November copy (283). One paper is new; 18 left because Professor Lim had rejected them in A3 or kept them apart. `tools/a3-sync/` does the copying and gives pages their next version number. About looks the same: its Awards list is ready to be filled from A3 with the entries he ticks "Show on website".
+- **For professionals v1.17, 23 Dec 2026**: the publications now come from A3's live master list (265 papers) instead of the provisional November copy (283). One paper is new; 18 left because Professor Lim had rejected them in A3 or kept them apart. `tools/a3-sync/` does the copying and gives the page its next version number.
 - **Statistics modules v0.1 (six new pages), 23 Dec 2026**: the six introductions linked from For professionals, section 04, built at Professor Lim's request from the text of the matching Squarespace pages, at the same addresses. Spelling and grammar slips corrected; otherwise the wording is his. The standfirsts, SEO titles and descriptions are new. The two histograms on Summarising data are redrawn in the site's colours, with bar heights measured from his original plots. Predicting survival has the same text as his article Why doctors cannot predict your prognosis, so it uses the corrected wording, dates and reference he approved there on 20 Dec. Every page links to statisticscourse.com beside the text and in the blue course band. No "Last reviewed" line until he has reviewed them.
 - **Nightly Drive copies extended to every approved page (23 Dec 2026)**: `tools/drive-backup/pages.json` now lists all 31 approved pages, each with its address, and `Code.gs` saves each page as the test site serves it, so layout-based pages (guides, condition pages, articles, Testimonials) are saved whole. Professor Lim needs to paste the new `Code.gs` into his Apps Script project once (steps 3 and 4 of `tools/drive-backup/README.md`). Tested with Google's services simulated: first run saves all 31, a second run finds all unchanged, and a changed page with no version bump is saved with a warning.
 - **23 Dec 2026: Your recovery, Testimonials and virtual Grand Rounds archive approved as v1.0** (Professor Lim). **Footer on every page (Home v1.36, For patients v1.20, For professionals v1.16, virtual Grand Rounds v1.29, About v1.31, Contact v1.11, Privacy notice v1.1; patient-guide layout)**: the "In the press" link is hidden, since /in-the-press is not built (his decision: on hold, kept on the to-do list), and so is the About page's "All press coverage" button, which went to the same missing page; "Privacy" (to `/privacy`) added after the copyright line.
@@ -344,7 +344,7 @@ The six free statistics introductions use the layout `_layouts/statistics-module
 - Every page carries `<meta name="robots" content="noindex, nofollow">` so search engines ignore the test site. At launch this changes back to `index, follow` on every page.
 - Images: all now in `assets/` (see `assets/README.md`). Still to supply: team photos (4), official partner logos (Medtronic, AstraZeneca, Medela), speaker headshots, and ideally higher-resolution originals of the two portraits.
 - The hero video link is still to be added.
-- **Publications and awards**: see `tools/a3-sync/README.md`. Still to do: start the scheduled task that runs it, and the "Show on website" tick box in A3.
+- **Publications**: see `tools/a3-sync/README.md`. Still to do: start the scheduled task that runs it.
 - **Trial pages**: a page each for VIOLET, MARS 2 and RAMON is proposed (question, at a glance, why it was needed, what we found, what it means, Professor Lim's reflections, papers from the trial, team and funding). Not yet built.
 - **Thoracic Reflections**: restore the full section from `docs/thoracic-reflections-section-v1.8.html` when the first essays are ready.
 - The `/testimonials` page is built (draft); it needs Professor Lim's approval and a header picture.
