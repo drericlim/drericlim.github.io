@@ -67,7 +67,7 @@ Once both are set up, most updates can be made simply by asking Claude in plain 
 
 The patient information pages (Single keyhole surgery, Personalised care, Your consultation, Your operation, Your recovery, and the others as they are built) all share one design, so they look and work the same way. Each has:
 
-- a round picture at the top, different for every page;
+- a round graphic at the top, different for every page and all in one paper-cut style, so visitors recognise each page (ask Claude to draw one for a new page);
 - an **In brief** box with the main points;
 - an **On this page** list, made automatically from the headings;
 - the text, with numbered steps on Your consultation, Your operation and Your recovery;
@@ -313,7 +313,7 @@ Every picture on the website is kept in GitHub, in the **`assets`** folder, with
 | `assets/partners/` | Partner and sponsor logos for the virtual Grand Rounds page | `medtronic.svg` |
 | `assets/speakers/` | virtual Grand Rounds speaker headshots | `jane-smith.jpg` |
 | `assets/testimonials/` | Photos patients sent with their testimonials | `jane-smith.jpg` |
-| `assets/articles/` | Pictures for patient guides, articles and Thoracic Reflections | `day-case-thoracic-surgery-ward.jpg` |
+| `assets/articles/` | Patient pages (the round graphic at the top of each page), articles and Thoracic Reflections | `your-recovery-stone.svg` and one for each of the other 22 patient pages, all in the layered paper style Professor Lim approved on 23 December 2026 | A graphic in the same style for each new page. Ask Claude to draw it, and show it to Professor Lim before it goes on the site |
 | `assets/figures/` | Charts from Professor Lim's published papers, shown on patient pages with a credit in the caption | `violet-single-vs-multiport-pain.png` |
 
 Each folder contains a short note listing what is in it, what is still needed, and the recommended size. GitHub shows that note below the list of files.
