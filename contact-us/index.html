@@ -132,12 +132,8 @@ legend,.f-lbl{display:block;font-weight:600;font-size:15px;color:var(--ink);marg
 .req{color:var(--blue);}
 .consult-only{display:flex;flex-direction:column;gap:18px;padding:22px;border-radius:6px;background:var(--porcelain);border:1px solid #E3E9F0;}
 .consult-only[hidden]{display:none;}
-.consult-only .f-lbl{margin-bottom:6px;}
 .fee-note{font-size:15px;line-height:1.65;color:var(--text);}
 .fee-note strong{color:var(--ink);}
-.radios{display:flex;flex-wrap:wrap;gap:8px 22px;}
-.radios label{display:flex;align-items:center;gap:8px;font-size:15px;cursor:pointer;}
-.radios input{width:18px;height:18px;accent-color:var(--blue);}
 .check{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;font-size:14.5px;color:var(--text-soft);line-height:1.55;cursor:pointer;}
 .check input{width:18px;height:18px;margin-top:2px;accent-color:var(--blue);}
 .check a{color:var(--blue);font-weight:600;border-bottom:1px solid currentColor;}
@@ -290,14 +286,6 @@ main section.film-band{padding:60px 0;}
 
           <div class="consult-only" id="consult-only">
             <p class="fee-note"><strong>About fees.</strong> My private practice is for self-funding patients. I&#39;m not able to accept health insurance, so consultations and any treatment are paid for directly. Maria will be happy to explain the fees before you book.</p>
-            <div>
-              <p class="f-lbl" id="scan-lbl">Have you already had a scan or a diagnosis?</p>
-              <div class="radios" role="radiogroup" aria-labelledby="scan-lbl">
-                <label><input type="radio" name="scans" value="yes"> Yes</label>
-                <label><input type="radio" name="scans" value="no"> No</label>
-                <label><input type="radio" name="scans" value="unsure"> Not sure</label>
-              </div>
-            </div>
           </div>
 
           <div class="field">
@@ -414,7 +402,7 @@ main section.film-band{padding:60px 0;}
 
 <script>
 (function(){
-  // Show the consultation questions only when that option is chosen
+  // Show the note about fees only when that option is chosen
   var box = document.getElementById('consult-only');
   function sync(){ var c = document.querySelector('input[name="topic"]:checked'); box.hidden = !(c && c.value === 'consult'); }
   document.querySelectorAll('input[name="topic"]').forEach(function(r){ r.addEventListener('change', sync); });
@@ -430,7 +418,6 @@ main section.film-band{padding:60px 0;}
     var data = Object.fromEntries(new FormData(form));
     var chosen = form.querySelector('input[name="topic"]:checked').closest('.opt').querySelector('.opt-t').textContent;
     data.topic = chosen;
-    if (box.hidden) delete data.scans;
     data._email = {subject: 'Website enquiry: ' + chosen};
     error.hidden = true; button.disabled = true; button.textContent = 'Sending…';
     fetch(form.action, {method:'POST', body:JSON.stringify(data), headers:{'Content-Type':'application/json', Accept:'application/json'}})
