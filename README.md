@@ -23,30 +23,30 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | About | `/about` | v1.31 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
 | Contact | `/contact-us` | v1.11 | 23 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
 | Privacy notice | `/privacy` | v1.1 | 23 Dec 2026 | `privacy/index.html` | `YYYYMMDD-privacy.html`, saved nightly |
-| Personalised care | `/personalised-care` | v1.11 | 20 Dec 2026 | `personalised-care/index.html` | not yet saved to Drive (see "Patient guides") |
-| Your consultation | `/your-consultation` | v1.0 | 20 Dec 2026 | `your-consultation/index.html` | not yet saved to Drive (see "Patient guides") |
-| Your operation | `/your-operation` | v1.0 | 20 Dec 2026 | `your-operation/index.html` | not yet saved to Drive (see "Patient guides") |
-| Early lung cancer | `/early-lung-cancer` | v1.1 | 20 Dec 2026 | `early-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
-| How much lung to remove | `/how-much-lung-to-remove` | v1.2 | 20 Dec 2026 | `how-much-lung-to-remove/index.html` | not yet saved to Drive (see "Patient guides") |
-| Locally advanced lung cancer | `/locally-advanced-lung-cancer` | v1.1 | 20 Dec 2026 | `locally-advanced-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
-| Advanced lung cancer (stage IV) | `/advanced-lung-cancerstage-iv` | v1.1 | 20 Dec 2026 | `advanced-lung-cancerstage-iv/index.html` | not yet saved to Drive (see "Patient guides") |
-| Small cell lung cancer | `/small-cell-lung-cancer` | v1.1 | 20 Dec 2026 | `small-cell-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
-| Lung cancer in non-smokers | `/nonsmoking-lung-cancer` | v1.1 | 20 Dec 2026 | `nonsmoking-lung-cancer/index.html` | not yet saved to Drive (see "Patient guides") |
-| Pneumothorax | `/pneumothorax` | v1.3 | 20 Dec 2026 | `pneumothorax/index.html` | not yet saved to Drive (see "Patient guides") |
-| Emphysema | `/emphysema` | v1.1 | 20 Dec 2026 | `emphysema/index.html` | not yet saved to Drive (see "Patient guides") |
-| Pleural effusion | `/pleural-effusion-surgery` | v1.1 | 20 Dec 2026 | `pleural-effusion-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
-| Sub-xiphoid keyhole surgery for mediastinal masses | `/mediastinal-surgery` | v1.2 | 20 Dec 2026 | `mediastinal-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
-| Airway and blood vessel reconstruction | `/airway-reconstruction` | v1.2 | 20 Dec 2026 | `airway-reconstruction/index.html` | not yet saved to Drive (see "Patient guides") |
-| Day case thoracic surgery | `/day-case-thoracic-surgery` | v1.2 | 20 Dec 2026 | `day-case-thoracic-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
-| Single keyhole surgery | `/single-keyhole-surgery` | v1.1 | 20 Dec 2026 | `single-keyhole-surgery/index.html` | not yet saved to Drive (see "Patient guides") |
-| Using AI for medical advice (article) | `/ai-for-medical-advice` | v1.2 | 20 Dec 2026 | `ai-for-medical-advice/index.html` | not yet saved to Drive (see "Patient guides") |
-| Why doctors cannot predict your prognosis (article) | `/why-doctors-cannot-predict-prognosis` | v1.1 | 20 Dec 2026 | `why-doctors-cannot-predict-prognosis/index.html` | not yet saved to Drive (see "Patient guides") |
-| Pericardial effusion | `/keyhole-surgery-for-pericardial-effusion` | v1.1 | 20 Dec 2026 | `keyhole-surgery-for-pericardial-effusion/index.html` | not yet saved to Drive (see "Patient guides") |
-| Lung cancer screening | `/lung-cancer-screening` | v1.1 | 20 Dec 2026 | `lung-cancer-screening/index.html` | not yet saved to Drive (see "Patient guides") |
-| Lung screening FAQs | `/lung-screening-faqs` | v1.1 | 20 Dec 2026 | `lung-screening-faqs/index.html` | not yet saved to Drive (see "Patient guides") |
-| Your recovery | `/your-recovery` | v1.0 | 23 Dec 2026 | `your-recovery/index.html` | saved nightly once the backup covers it |
-| Testimonials | `/testimonials` | v1.0 | 23 Dec 2026 | `testimonials/index.html` | saved nightly once the backup covers it |
-| virtual Grand Rounds archive | `/grand-rounds-archive` | v1.0 | 23 Dec 2026 | `grand-rounds-archive/index.html` (talks in `_data/vgr-archive.yml`) | saved nightly once the backup covers it |
+| Personalised care | `/personalised-care` | v1.11 | 20 Dec 2026 | `personalised-care/index.html` | `YYYYMMDD-patient-personalised-care.html`, saved nightly |
+| Your consultation | `/your-consultation` | v1.0 | 20 Dec 2026 | `your-consultation/index.html` | `YYYYMMDD-patient-your-consultation.html`, saved nightly |
+| Your operation | `/your-operation` | v1.0 | 20 Dec 2026 | `your-operation/index.html` | `YYYYMMDD-patient-your-operation.html`, saved nightly |
+| Early lung cancer | `/early-lung-cancer` | v1.1 | 20 Dec 2026 | `early-lung-cancer/index.html` | `YYYYMMDD-patient-early-lung-cancer.html`, saved nightly |
+| How much lung to remove | `/how-much-lung-to-remove` | v1.2 | 20 Dec 2026 | `how-much-lung-to-remove/index.html` | `YYYYMMDD-patient-how-much-lung-to-remove.html`, saved nightly |
+| Locally advanced lung cancer | `/locally-advanced-lung-cancer` | v1.1 | 20 Dec 2026 | `locally-advanced-lung-cancer/index.html` | `YYYYMMDD-patient-locally-advanced-lung-cancer.html`, saved nightly |
+| Advanced lung cancer (stage IV) | `/advanced-lung-cancerstage-iv` | v1.1 | 20 Dec 2026 | `advanced-lung-cancerstage-iv/index.html` | `YYYYMMDD-patient-advanced-lung-cancerstage-iv.html`, saved nightly |
+| Small cell lung cancer | `/small-cell-lung-cancer` | v1.1 | 20 Dec 2026 | `small-cell-lung-cancer/index.html` | `YYYYMMDD-patient-small-cell-lung-cancer.html`, saved nightly |
+| Lung cancer in non-smokers | `/nonsmoking-lung-cancer` | v1.1 | 20 Dec 2026 | `nonsmoking-lung-cancer/index.html` | `YYYYMMDD-patient-nonsmoking-lung-cancer.html`, saved nightly |
+| Pneumothorax | `/pneumothorax` | v1.3 | 20 Dec 2026 | `pneumothorax/index.html` | `YYYYMMDD-patient-pneumothorax.html`, saved nightly |
+| Emphysema | `/emphysema` | v1.1 | 20 Dec 2026 | `emphysema/index.html` | `YYYYMMDD-patient-emphysema.html`, saved nightly |
+| Pleural effusion | `/pleural-effusion-surgery` | v1.1 | 20 Dec 2026 | `pleural-effusion-surgery/index.html` | `YYYYMMDD-patient-pleural-effusion-surgery.html`, saved nightly |
+| Sub-xiphoid keyhole surgery for mediastinal masses | `/mediastinal-surgery` | v1.2 | 20 Dec 2026 | `mediastinal-surgery/index.html` | `YYYYMMDD-patient-mediastinal-surgery.html`, saved nightly |
+| Airway and blood vessel reconstruction | `/airway-reconstruction` | v1.2 | 20 Dec 2026 | `airway-reconstruction/index.html` | `YYYYMMDD-patient-airway-reconstruction.html`, saved nightly |
+| Day case thoracic surgery | `/day-case-thoracic-surgery` | v1.2 | 20 Dec 2026 | `day-case-thoracic-surgery/index.html` | `YYYYMMDD-patient-day-case-thoracic-surgery.html`, saved nightly |
+| Single keyhole surgery | `/single-keyhole-surgery` | v1.1 | 20 Dec 2026 | `single-keyhole-surgery/index.html` | `YYYYMMDD-patient-single-keyhole-surgery.html`, saved nightly |
+| Using AI for medical advice (article) | `/ai-for-medical-advice` | v1.2 | 20 Dec 2026 | `ai-for-medical-advice/index.html` | `YYYYMMDD-article-ai-for-medical-advice.html`, saved nightly |
+| Why doctors cannot predict your prognosis (article) | `/why-doctors-cannot-predict-prognosis` | v1.1 | 20 Dec 2026 | `why-doctors-cannot-predict-prognosis/index.html` | `YYYYMMDD-article-why-doctors-cannot-predict-prognosis.html`, saved nightly |
+| Pericardial effusion | `/keyhole-surgery-for-pericardial-effusion` | v1.1 | 20 Dec 2026 | `keyhole-surgery-for-pericardial-effusion/index.html` | `YYYYMMDD-patient-keyhole-surgery-for-pericardial-effusion.html`, saved nightly |
+| Lung cancer screening | `/lung-cancer-screening` | v1.1 | 20 Dec 2026 | `lung-cancer-screening/index.html` | `YYYYMMDD-patient-lung-cancer-screening.html`, saved nightly |
+| Lung screening FAQs | `/lung-screening-faqs` | v1.1 | 20 Dec 2026 | `lung-screening-faqs/index.html` | `YYYYMMDD-patient-lung-screening-faqs.html`, saved nightly |
+| Your recovery | `/your-recovery` | v1.0 | 23 Dec 2026 | `your-recovery/index.html` | `YYYYMMDD-patient-your-recovery.html`, saved nightly |
+| Testimonials | `/testimonials` | v1.0 | 23 Dec 2026 | `testimonials/index.html` | `YYYYMMDD-testimonials.html`, saved nightly |
+| virtual Grand Rounds archive | `/grand-rounds-archive` | v1.0 | 23 Dec 2026 | `grand-rounds-archive/index.html` (talks in `_data/vgr-archive.yml`) | `YYYYMMDD-vgr-archive.html`, saved nightly |
 | Site map (planning document, not a web page) | none | agreed | 25 Oct 2026 | none | `20261025-sitemap.html` |
 | Logo (dark and light) | none | official | 27 Oct 2026 | `assets/icons/logo-on-dark.svg`, `assets/icons/logo-on-light.svg` | `20261027-logo-dark.svg`, `20261027-logo-light.svg` |
 | Page not built yet | any missing address | test page | 25 Oct 2026 | `404.html` | none |
@@ -63,6 +63,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **Nightly Drive copies extended to every approved page (23 Dec 2026)**: `tools/drive-backup/pages.json` now lists all 31 approved pages, each with its address, and `Code.gs` saves each page as the test site serves it, so layout-based pages (guides, condition pages, articles, Testimonials) are saved whole. Professor Lim needs to paste the new `Code.gs` into his Apps Script project once (steps 3 and 4 of `tools/drive-backup/README.md`). Tested with Google's services simulated: first run saves all 31, a second run finds all unchanged, and a changed page with no version bump is saved with a warning.
 - **23 Dec 2026: Your recovery, Testimonials and virtual Grand Rounds archive approved as v1.0** (Professor Lim). **Footer on every page (Home v1.36, For patients v1.20, For professionals v1.16, virtual Grand Rounds v1.29, About v1.31, Contact v1.11, Privacy notice v1.1; patient-guide layout)**: the "In the press" link is hidden, since /in-the-press is not built (his decision: on hold, kept on the to-do list), and so is the About page's "All press coverage" button, which went to the same missing page; "Privacy" (to `/privacy`) added after the copyright line.
 - **Privacy notice v1.0 (new page) and Contact v1.10, 23 Dec**: the notice at `/privacy`, linked from the contact form, with the text approved by Professor Lim in the Claude doc "Privacy notice: page text". It names him personally as responsible for enquiries, with his ICO registration, and promises deletion after 12 months (emails) and one month (Formspark's copy). The "legal reasons" section has not had a legal check. The form's tick box now covers "anything I say about my health". Change the notice whenever the form service, the recipients or the site's outside services (fonts, films) change.
 - **Contact v1.9, 23 Dec**: the form now really sends (before, it only showed the thank-you message), through Formspark, chosen by Professor Lim. If sending fails, the page says so, keeps what was typed and gives the telephone number. The question "Have you already had a scan or a diagnosis?" is removed, with his agreement, because Formspark's terms do not allow health information; do not add health questions to this form. Other wording unchanged. The recipients' addresses are set in Formspark, never in this public repository.

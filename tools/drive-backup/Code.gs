@@ -6,11 +6,14 @@
  * tools/drive-backup/pages.json it:
  *   1. reads the page's approved version from the version register in README.md
  *      (drafts, v0.x, are never saved);
- *   2. fetches the page from GitHub at the latest commit and swaps the robots tag
- *      from "noindex, nofollow" to "index, follow";
+ *   2. fetches the page as the test site serves it (built by GitHub Pages, so
+ *      pages that use a shared layout, such as the patient guides, come out
+ *      whole) and swaps the robots tag from "noindex, nofollow" to
+ *      "index, follow". A page listed without an address is read from GitHub
+ *      as it stands in the repository instead;
  *   3. if the result differs from the newest Drive copy, saves it as
  *      YYYYMMDD-<name>-v<version>.html (date and version in the name, his request
- *      of 20 Dec 2026), checks its size (repository file minus 4 bytes), and only
+ *      of 20 Dec 2026), checks its size (fetched page minus 4 bytes), and only
  *      then renames the old copy <old name>-superseded.html.
  *      A second change on the same day updates that day's copy instead.
  * It emails Professor Lim only when something was saved or went wrong.
@@ -23,6 +26,7 @@
 var CONFIG = {
   repo: 'drericlim/drericlim.github.io',
   branch: 'main',
+  siteUrl: 'https://drericlim.github.io', // where the built pages are served; change to https://www.drericlim.com after launch if wanted
   folderId: '1d-suhHutQ2Nndfd-cHDlm_kAuBiztmFl',
   pagesFile: 'tools/drive-backup/pages.json',
   registerFile: 'README.md',
@@ -78,7 +82,7 @@ function savePage_(page, versions, folder, sha, today, report) {
     return;
   }
 
-  var source = fetchFile_(sha, page.file);
+  var source = page.address ? fetchPage_(page.address, sha) : fetchFile_(sha, page.file);
   var text = toDriveCopy_(source.text, page);
   var bytes = byteLength_(text);
   var expected = source.text.indexOf(ROBOTS_REPO) >= 0 ? source.bytes - 4 : source.bytes;
@@ -91,11 +95,14 @@ function savePage_(page, versions, folder, sha, today, report) {
   }
 
   var currentVersion = current ? versionOf_(current.file) : '';
-  if (current && currentVersion === version) {
+  // Copies saved before 23 Dec 2026 were the repository source, not the built page,
+  // so the first built copy of a page is expected to differ: no warning for that.
+  var currentBuilt = current && /built page/.test(current.file.getDescription() || '');
+  if (current && currentVersion === version && (currentBuilt || !page.address)) {
     report.warnings.push(page.name + ' changed in GitHub but the register still says ' + version +
       '. Saved anyway; check the version number in README.md.');
   }
-  var description = version + ' (GitHub ' + sha.substring(0, 7) + ')';
+  var description = version + ' (GitHub ' + sha.substring(0, 7) + (page.address ? ', built page' : '') + ')';
 
   if (current && current.date === today) {
     // A second change today: update today's copy rather than superseding it.
@@ -200,6 +207,15 @@ function fetchFile_(sha, path) {
   var url = 'https://raw.githubusercontent.com/' + CONFIG.repo + '/' + sha + '/' + path;
   var r = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
   if (r.getResponseCode() !== 200) throw new Error('could not fetch ' + path + ' from GitHub (' + r.getResponseCode() + ').');
+  var blob = r.getBlob();
+  return { text: blob.getDataAsString('UTF-8'), bytes: blob.getBytes().length };
+}
+
+/** A page as the site serves it, e.g. fetchPage_('/early-lung-cancer'). */
+function fetchPage_(address, sha) {
+  var url = CONFIG.siteUrl + address + (address.indexOf('?') < 0 ? '?' : '&') + 'c=' + sha.substring(0, 7);
+  var r = UrlFetchApp.fetch(url, { muteHttpExceptions: true, followRedirects: true });
+  if (r.getResponseCode() !== 200) throw new Error('could not fetch ' + url + ' (' + r.getResponseCode() + ').');
   var blob = r.getBlob();
   return { text: blob.getDataAsString('UTF-8'), bytes: blob.getBytes().length };
 }

@@ -7,8 +7,8 @@ Every night between 11pm and midnight (UK time), a small script in Professor Lim
 For each page listed in `pages.json`:
 
 1. It looks up the page's approved version in the **Version register** in `README.md`. Drafts (v0.x) are never saved.
-2. It fetches the page from GitHub at the latest commit and changes the search-engine setting from `noindex, nofollow` to `index, follow`.
-3. If that differs from the newest Drive copy, it saves `YYYYMMDD-<name>-v<version>.html` (for example `20261220-hub-about-v1.27.html`; from 20 Dec 2026 every copy's name carries its date and version, at Professor Lim's request) and checks that its size is exactly the repository file's size minus 4 bytes. Only then does it rename the old copy, for example `20261220-hub-about-v1.27-superseded.html` (older copies saved without a version, such as `20261101-hub-about.html`, become `20261101-hub-about-v1.13-superseded.html`). If the size is wrong, it deletes the new copy and leaves the old one as it was.
+2. It fetches the page as the test site serves it (`https://drericlim.github.io` plus the page's address), so pages built from a shared layout, such as the patient guides and articles, are saved whole, with their header and footer. It then changes the search-engine setting from `noindex, nofollow` to `index, follow`. (Until 23 Dec 2026 it saved the repository source instead, which could not work for layout pages; the first copy of each page after that date is the built page, and no warning is given for that one-off change.)
+3. If that differs from the newest Drive copy, it saves `YYYYMMDD-<name>-v<version>.html` (for example `20261220-hub-about-v1.27.html`; from 20 Dec 2026 every copy's name carries its date and version, at Professor Lim's request) and checks that its size is exactly the fetched page's size minus 4 bytes. Only then does it rename the old copy, for example `20261220-hub-about-v1.27-superseded.html` (older copies saved without a version, such as `20261101-hub-about.html`, become `20261101-hub-about-v1.13-superseded.html`). If the size is wrong, it deletes the new copy and leaves the old one as it was.
 4. If a page changes twice in one day, that day's copy is updated rather than superseded.
 5. It writes the version (and the GitHub commit) into each copy's Drive **description**. That is how it knows which version number to put in the name when the copy is superseded.
 
@@ -19,10 +19,10 @@ It emails Professor Lim only when something was saved or something went wrong. I
 | File | What it is |
 |---|---|
 | `Code.gs` | The script. This is the master copy; the copy in Google Apps Script is pasted from here. |
-| `pages.json` | The pages to save, and the name each has in Drive. The script reads this file from GitHub every night, so adding a page here needs no change to the script. |
+| `pages.json` | Every approved page (31 on 23 Dec 2026): its file, its address on the site, and the name it has in Drive (hubs keep their old names; patient pages are `patient-<address>`, articles `article-<address>`). The script reads this file from GitHub every night, so adding a page here needs no change to the script. |
 | `appsscript.json` | Optional settings file for the Apps Script project (UK time zone and the permissions it uses). |
 
-To add a page once it is approved (for example Publications), add a line to `pages.json` with its file and Drive name, and make sure its row is in the README version register.
+To add a page once it is approved, add a line to `pages.json` with its file, address and Drive name, and make sure its row is in the README version register.
 
 ## Setting it up (once, about five minutes)
 
