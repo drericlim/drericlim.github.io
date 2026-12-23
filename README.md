@@ -18,7 +18,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 |---|---|---|---|---|---|
 | Home | `/` | v1.36 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
 | For patients | `/for-patients` | v1.20 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
-| For professionals | `/for-professionals` | v1.18 | 23 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
+| For professionals | `/for-professionals` | v1.19 | 23 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.29 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
 | About | `/about` | v1.31 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
 | Contact | `/contact-us` | v1.11 | 23 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
@@ -52,6 +52,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Statistics module 3: Comparing a single outcome and variable | `/comparing-single-outcome-and-variable` | v1.0 | 23 Dec 2026 | `comparing-single-outcome-and-variable/index.html` | `YYYYMMDD-stats-comparing-single-outcome-and-variable.html`, saved nightly |
 | Statistics module 4: Comparing with multiple variables | `/comparing-with-multiple-variables` | v1.0 | 23 Dec 2026 | `comparing-with-multiple-variables/index.html` | `YYYYMMDD-stats-comparing-with-multiple-variables.html`, saved nightly |
 | Statistics module 5: Advanced statistical methods | `/advanced-statistical-methods` | v1.0 | 23 Dec 2026 | `advanced-statistical-methods/index.html` | `YYYYMMDD-stats-advanced-statistical-methods.html`, saved nightly |
+| Statistics module 6: Predicting survival | `/predicting-survival` | v1.0 | 23 Dec 2026 | `predicting-survival/index.html` | `YYYYMMDD-stats-predicting-survival.html`, saved nightly |
 | Site map (planning document, not a web page) | none | agreed | 25 Oct 2026 | none | `20261025-sitemap.html` |
 | Logo (dark and light) | none | official | 27 Oct 2026 | `assets/icons/logo-on-dark.svg`, `assets/icons/logo-on-light.svg` | `20261027-logo-dark.svg`, `20261027-logo-light.svg` |
 | Page not built yet | any missing address | test page | 25 Oct 2026 | `404.html` | none |
@@ -62,12 +63,13 @@ These pages are built and can be seen on the test site, but Professor Lim has no
 
 | Page | Address | Draft version | Built on | File |
 |---|---|---|---|---|
-| Statistics module 6: Predicting survival | `/predicting-survival` | v0.1 | 23 Dec 2026 | `predicting-survival/index.html` |
+| (none at present: every page built so far is approved) | | | | |
 
 The six statistics modules use one shared design, `_layouts/statistics-module.html` (see "Statistics modules" below). The patient guides use `_layouts/patient-guide.html` (see "Patient guides" below).
 
 ### Amendment history
 
+- **Predicting survival v1.0 (statistics module 6) and For professionals v1.19, 23 Dec 2026**: text approved by Professor Lim in its Claude doc, unchanged from v0.1; its summary on For professionals now matches the page. All six statistics modules are approved. The text is nearly the same as the patient article Why doctors cannot predict your prognosis; rewriting this module to teach survival curves and Cox regression has been offered.
 - **Statistics modules 2 to 5 v1.0 (Summarising data, Comparing a single outcome and variable, Comparing with multiple variables, Advanced statistical methods) and For professionals v1.18, 23 Dec 2026**: texts approved by Professor Lim in their Claude docs. The P value definition now says "if there were truly no difference between the groups"; the hazard ratio is described as comparing the rate of death between two groups at any given moment, not as a relative risk; the summary of module 5 on For professionals matches the page. Modules 2 and 4 are unchanged from v0.1.
 - **Recording data v1.0 (statistics module 1) and For professionals v1.17, 23 Dec 2026**: text approved by Professor Lim in the Claude doc "1. Recording data: statistics page text". Each time point now has its own column (was a separate timing variable), the R version number is removed, and the module's summary on For professionals now matches the page.
 - **Statistics modules v0.1 (six new pages), 23 Dec 2026**: the six introductions linked from For professionals, section 04, built at Professor Lim's request from the text of the matching Squarespace pages, at the same addresses. Spelling and grammar slips corrected; otherwise the wording is his. The standfirsts, SEO titles and descriptions are new. The two histograms on Summarising data are redrawn in the site's colours, with bar heights measured from his original plots. Predicting survival has the same text as his article Why doctors cannot predict your prognosis, so it uses the corrected wording, dates and reference he approved there on 20 Dec. Every page links to statisticscourse.com beside the text and in the blue course band. No "Last reviewed" line until he has reviewed them.

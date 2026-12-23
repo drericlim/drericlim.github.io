@@ -34,5 +34,6 @@
   { "name": "Statistics module 2: Summarising data", "file": "summarising-data/index.html", "address": "/summarising-data", "drive": "stats-summarising-data" },
   { "name": "Statistics module 3: Comparing a single outcome and variable", "file": "comparing-single-outcome-and-variable/index.html", "address": "/comparing-single-outcome-and-variable", "drive": "stats-comparing-single-outcome-and-variable" },
   { "name": "Statistics module 4: Comparing with multiple variables", "file": "comparing-with-multiple-variables/index.html", "address": "/comparing-with-multiple-variables", "drive": "stats-comparing-with-multiple-variables" },
-  { "name": "Statistics module 5: Advanced statistical methods", "file": "advanced-statistical-methods/index.html", "address": "/advanced-statistical-methods", "drive": "stats-advanced-statistical-methods" }
+  { "name": "Statistics module 5: Advanced statistical methods", "file": "advanced-statistical-methods/index.html", "address": "/advanced-statistical-methods", "drive": "stats-advanced-statistical-methods" },
+  { "name": "Statistics module 6: Predicting survival", "file": "predicting-survival/index.html", "address": "/predicting-survival", "drive": "stats-predicting-survival" }
 ]
