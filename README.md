@@ -326,7 +326,7 @@ GitHub Pages builds these pages, so **after every push check that the build succ
 - **Patient guides**: Your recovery needs its two placeholder sections written; the four stand-in pictures need replacing; the other patient pages linked from For patients are still to be built on the same layout.
 
 - Every page carries `<meta name="robots" content="noindex, nofollow">` so search engines ignore the test site. At launch this changes back to `index, follow` on every page.
-- The contact form needs its Formspark form ID in `contact-us/index.html` (in place of `FORM-ID`), and a privacy notice page at `/privacy` (wording being agreed with Professor Lim).
+- The contact form (Formspark form `v3PaAuUzu`) needs a privacy notice page at `/privacy`, which it links to (wording being agreed with Professor Lim).
 - Images: all now in `assets/` (see `assets/README.md`). Still to supply: team photos (4), official partner logos (Medtronic, AstraZeneca, Medela), speaker headshots, and ideally higher-resolution originals of the two portraits.
 - The hero video link is still to be added.
 - **Publications**: replace `_data/publications.json` with an export of A3's live master list (it currently holds a provisional copy of the 6 November import), run `python3 tools/publications/build.py`, and agree how it is kept up to date.
