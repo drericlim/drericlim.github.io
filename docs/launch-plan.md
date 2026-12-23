@@ -12,10 +12,10 @@ For whoever carries out the launch, including any Claude session. **Nothing here
 | A | `@` (drericlim.com) | `198.185.159.144` (Squarespace) | 3600 |
 | CNAME | `www` | `ext-cust.squarespace.com` | 3600 |
 
-- **Email records, never to be changed:** MX `mx00.ionos.co.uk` and `mx01.ionos.co.uk`; the TXT record starting `v=spf1`; CNAMEs `_dmarc`, `autodiscover`, `s1-ionos._domainkey`, `s2-ionos._domainkey`. Leave `_domainconnect` too. Do not change the nameservers.
+- **Email records, never to be changed:** MX `mx00.ionos.co.uk` and `mx01.ionos.co.uk`; the TXT record starting `v=spf1`; CNAMEs `_dmarc`, `autodiscover`, `s1-ionos._domainkey`, `s2-ionos._domainkey`, `s42582890._domainkey`; TXT `mailjet._domainkey` and `mailjet._d225bcc2`. Leave the `ftp` A record, `_domainconnect`, the TXT `_github-pages-challenge-drericlim` and the CNAME to `verify.squarespace.com` (needed for an undo) too. Do not change the nameservers.
 - There are no AAAA or CAA records on the domain.
 
-## A day or more before
+## A day or more before (steps 1 and 2 done 23 December 2026)
 
 1. Lower the TTL of the two website records above to 5 minutes (values unchanged), so that the change, and any undo, take effect quickly.
 2. Verify the domain with GitHub: owner of the `drericlim` account or organisation, Settings, Pages, Add a domain, `drericlim.com`. Add the TXT record it shows (host `_github-pages-challenge-drericlim`) at IONOS. This stops anyone else claiming the address.
@@ -36,7 +36,7 @@ For whoever carries out the launch, including any Claude session. **Nothing here
 - `https://www.drericlim.com/` and `https://drericlim.com/` both open the new site, with a padlock.
 - Old addresses: `/re-constructions-surgery`, `/grand-rounds-2023`, `/my-personal-assistant`, `/what-i-do`.
 - `/sitemap.xml` and `/robots.txt` open; a page's source says `index, follow`.
-- A test message from the contact form arrives. An About page film and an archive lecture play.
+- A test message from the contact form arrives. Every film plays on `www.drericlim.com`: About, an archive lecture, and each patient page that has one (the patient films cannot play on the test address).
 - An email sent to an address at drericlim.com, and a reply from it, both arrive.
 - Submit `https://www.drericlim.com/sitemap.xml` in Google Search Console.
 - The nightly Drive script needs no change: the test address forwards to the new one and it accepts `index, follow`.
