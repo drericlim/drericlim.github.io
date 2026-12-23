@@ -18,9 +18,9 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 |---|---|---|---|---|---|
 | Home | `/` | v1.36 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
 | For patients | `/for-patients` | v1.20 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
-| For professionals | `/for-professionals` | v1.16 | 20 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
+| For professionals | `/for-professionals` | v1.17 | 23 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.29 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
-| About | `/about` | v1.31 | 20 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
+| About | `/about` | v1.32 | 23 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
 | Contact | `/contact-us` | v1.11 | 23 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
 | Privacy notice | `/privacy` | v1.1 | 23 Dec 2026 | `privacy/index.html` | `YYYYMMDD-privacy.html`, saved nightly |
 | Personalised care | `/personalised-care` | v1.11 | 20 Dec 2026 | `personalised-care/index.html` | `YYYYMMDD-patient-personalised-care.html`, saved nightly |
@@ -63,6 +63,7 @@ These four, and the approved Personalised care page, use one shared design, `_la
 
 ### Amendment history
 
+- **For professionals v1.17 and About v1.32, 23 Dec 2026**: the publications now come from A3's live master list (265 papers) instead of the provisional November copy (283). One paper is new; 18 left because Professor Lim had rejected them in A3 or kept them apart. `tools/a3-sync/` does the copying and gives pages their next version number. About looks the same: its Awards list is ready to be filled from A3 with the entries he ticks "Show on website".
 - **Nightly Drive copies extended to every approved page (23 Dec 2026)**: `tools/drive-backup/pages.json` now lists all 31 approved pages, each with its address, and `Code.gs` saves each page as the test site serves it, so layout-based pages (guides, condition pages, articles, Testimonials) are saved whole. Professor Lim needs to paste the new `Code.gs` into his Apps Script project once (steps 3 and 4 of `tools/drive-backup/README.md`). Tested with Google's services simulated: first run saves all 31, a second run finds all unchanged, and a changed page with no version bump is saved with a warning.
 - **23 Dec 2026: Your recovery, Testimonials and virtual Grand Rounds archive approved as v1.0** (Professor Lim). **Footer on every page (Home v1.36, For patients v1.20, For professionals v1.16, virtual Grand Rounds v1.29, About v1.31, Contact v1.11, Privacy notice v1.1; patient-guide layout)**: the "In the press" link is hidden, since /in-the-press is not built (his decision: on hold, kept on the to-do list), and so is the About page's "All press coverage" button, which went to the same missing page; "Privacy" (to `/privacy`) added after the copyright line.
 - **Privacy notice v1.0 (new page) and Contact v1.10, 23 Dec**: the notice at `/privacy`, linked from the contact form, with the text approved by Professor Lim in the Claude doc "Privacy notice: page text". It names him personally as responsible for enquiries, with his ICO registration, and promises deletion after 12 months (emails) and one month (Formspark's copy). The "legal reasons" section has not had a legal check. The form's tick box now covers "anything I say about my health". Change the notice whenever the form service, the recipients or the site's outside services (fonts, films) change.
@@ -333,7 +334,7 @@ GitHub Pages builds these pages, so **after every push check that the build succ
 - Every page carries `<meta name="robots" content="noindex, nofollow">` so search engines ignore the test site. At launch this changes back to `index, follow` on every page.
 - Images: all now in `assets/` (see `assets/README.md`). Still to supply: team photos (4), official partner logos (Medtronic, AstraZeneca, Medela), speaker headshots, and ideally higher-resolution originals of the two portraits.
 - The hero video link is still to be added.
-- **Publications**: replace `_data/publications.json` with an export of A3's live master list (it currently holds a provisional copy of the 6 November import), run `python3 tools/publications/build.py`, and agree how it is kept up to date.
+- **Publications and awards**: see `tools/a3-sync/README.md`. Still to do: start the scheduled task that runs it, and the "Show on website" tick box in A3.
 - **Trial pages**: a page each for VIOLET, MARS 2 and RAMON is proposed (question, at a glance, why it was needed, what we found, what it means, Professor Lim's reflections, papers from the trial, team and funding). Not yet built.
 - **Thoracic Reflections**: restore the full section from `docs/thoracic-reflections-section-v1.8.html` when the first essays are ready.
 - The `/testimonials` page is built (draft); it needs Professor Lim's approval and a header picture.
