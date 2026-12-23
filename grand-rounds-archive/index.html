@@ -11,13 +11,13 @@
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <title>virtual Grand Rounds Archive: Every Lecture Since 2021 | Professor Eric Lim</title>
 <meta name="description" content="Watch or listen again to every virtual Grand Rounds lecture since 2021: free 30-minute talks on thoracic surgery, oncology and respiratory medicine from leading centres worldwide.">
-<link rel="canonical" href="https://www.drericlim.com/grand-rounds-archive">
-<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.drericlim.com/grand-rounds-archive/">
+<meta name="robots" content="{% if site.launched %}index, follow{% else %}noindex, nofollow{% endif %}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Professor Eric Lim">
 <meta property="og:title" content="virtual Grand Rounds archive | Every lecture since 2021">
 <meta property="og:description" content="Watch or listen again to free thoracic lectures from leading centres worldwide.">
-<meta property="og:url" content="https://www.drericlim.com/grand-rounds-archive">
+<meta property="og:url" content="https://www.drericlim.com/grand-rounds-archive/">
 <meta property="og:image" content="https://www.drericlim.com/assets/images/eric-lim-portrait.jpg">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
@@ -27,32 +27,32 @@
   "@graph": [
     {
       "@type": "CollectionPage",
-      "@id": "https://www.drericlim.com/grand-rounds-archive#webpage",
-      "url": "https://www.drericlim.com/grand-rounds-archive",
+      "@id": "https://www.drericlim.com/grand-rounds-archive/#webpage",
+      "url": "https://www.drericlim.com/grand-rounds-archive/",
       "name": "virtual Grand Rounds archive",
       "description": "Recordings of every virtual Grand Rounds lecture since 2021: thoracic surgery, oncology and respiratory medicine from leading centres worldwide.",
       "inLanguage": "en-GB",
       "isPartOf": {"@id": "https://www.drericlim.com/#website"},
       "author": {"@id": "https://www.drericlim.com/#physician"},
-      "about": {"@id": "https://www.drericlim.com/virtual-grand-rounds#series"},
-      "breadcrumb": {"@id": "https://www.drericlim.com/grand-rounds-archive#breadcrumb"},
-      "mainEntity": {"@id": "https://www.drericlim.com/grand-rounds-archive#recordings"}
+      "about": {"@id": "https://www.drericlim.com/virtual-grand-rounds/#series"},
+      "breadcrumb": {"@id": "https://www.drericlim.com/grand-rounds-archive/#breadcrumb"},
+      "mainEntity": {"@id": "https://www.drericlim.com/grand-rounds-archive/#recordings"}
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.drericlim.com/grand-rounds-archive#breadcrumb",
+      "@id": "https://www.drericlim.com/grand-rounds-archive/#breadcrumb",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.drericlim.com/"},
-        {"@type": "ListItem", "position": 2, "name": "virtual Grand Rounds", "item": "https://www.drericlim.com/virtual-grand-rounds"},
-        {"@type": "ListItem", "position": 3, "name": "Archive", "item": "https://www.drericlim.com/grand-rounds-archive"}
+        {"@type": "ListItem", "position": 2, "name": "virtual Grand Rounds", "item": "https://www.drericlim.com/virtual-grand-rounds/"},
+        {"@type": "ListItem", "position": 3, "name": "Archive", "item": "https://www.drericlim.com/grand-rounds-archive/"}
       ]
     },
     {
       "@type": "ItemList",
-      "@id": "https://www.drericlim.com/grand-rounds-archive#recordings",
+      "@id": "https://www.drericlim.com/grand-rounds-archive/#recordings",
       "name": "virtual Grand Rounds recordings",
       "itemListElement": [{% assign i = 0 %}{% for y in site.data.vgr-archive %}{% for t in y.talks %}{% if t.vimeo %}{% assign i = i | plus: 1 %}{% capture ds %}{{ t.title }}: a virtual Grand Rounds lecture by {{ t.speaker }}, {{ t.institution }}.{% endcapture %}{% if i > 1 %},{% endif %}
-        {"@type": "ListItem", "position": {{ i }}, "item": {"@type": "VideoObject", "name": {{ t.title | jsonify }}, "description": {{ ds | jsonify }}, "uploadDate": "{{ t.date }}T08:30:00+00:00", "url": "https://vimeo.com/{{ t.vimeo }}", "embedUrl": "https://player.vimeo.com/video/{{ t.vimeo }}", "thumbnailUrl": "https://www.drericlim.com/assets/images/eric-lim-portrait.jpg", "inLanguage": "en", "isPartOf": {"@id": "https://www.drericlim.com/virtual-grand-rounds#series"}}}{% endif %}{% endfor %}{% endfor %}
+        {"@type": "ListItem", "position": {{ i }}, "item": {"@type": "VideoObject", "name": {{ t.title | jsonify }}, "description": {{ ds | jsonify }}, "uploadDate": "{{ t.date }}T08:30:00+00:00", "url": "https://vimeo.com/{{ t.vimeo }}", "embedUrl": "https://player.vimeo.com/video/{{ t.vimeo }}", "thumbnailUrl": "https://www.drericlim.com/assets/images/eric-lim-portrait.jpg", "inLanguage": "en", "isPartOf": {"@id": "https://www.drericlim.com/virtual-grand-rounds/#series"}}}{% endif %}{% endfor %}{% endfor %}
       ]
     }
   ]
