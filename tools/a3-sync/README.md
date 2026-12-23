@@ -12,7 +12,7 @@ A3 is a private Claude artifact and cannot send anything to GitHub itself. A Cla
 
 1. Read the collections `publications`, `positions` and `honours` of artifact `e347eac8-b0b5-4674-a424-0f545cba31ff` with the artifact database tool `db_list` (`limit` 1000, `as_file` true; follow `nextCursor` until empty). The result is saved as a file. **Read no other collection**, and never commit the saved files: they hold private notes, and this repository is public.
 2. Run `python3 tools/a3-sync/sync.py --publications FILE --positions FILE --honours FILE` from the repository root, on an up-to-date `main`.
-3. The script keeps only the fields the website shows, writes `_data/publications.json`, rebuilds the For professionals page, and gives it its next version number in the register. If nothing changed in A3, no file changes and there is nothing to commit.
+3. The script keeps only the fields the website shows, writes the files in `_data/`, rebuilds the For professionals and About pages, and gives a changed page its next version number in the register. If nothing changed in A3, no file changes and there is nothing to commit.
 4. Commit and push, then check that the GitHub Pages build succeeded.
 
 If A3 returns a list more than 5% shorter than the website's, the script stops and changes nothing. Use `--allow-shorter` only when Professor Lim has confirmed that the papers were meant to go.

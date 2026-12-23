@@ -6460,6 +6460,7 @@
     "Lim EKS",
     "Goldstraw PG"
    ],
+   "journal": "In: Spencer's Pathology of the Lung",
    "year": 2013,
    "pages": "1004-1014",
    "doi": "10.1017/cbo9781139018760.028",
@@ -6470,6 +6471,7 @@
    ],
    "citations": 1,
    "date": "2013-01-08",
+   "publisher": "Cambridge University Press",
    "my_index": 0
   },
   {
@@ -6548,6 +6550,7 @@
     "Lim EKS",
     "Sadri A"
    ],
+   "journal": "In: Kirk's General Surgical Operations",
    "year": 2013,
    "pages": "434-446",
    "doi": "10.1016/b978-0-7020-4481-6.00027-3",
@@ -6555,6 +6558,7 @@
    "topics": [],
    "citations": 0,
    "date": "2013-01-01",
+   "publisher": "Elsevier",
    "my_index": 0
   },
   {
@@ -6765,6 +6769,7 @@
    "authors": [
     "Lim EKS"
    ],
+   "journal": "In: Sarcoidosis",
    "year": 2012,
    "pages": "431-432",
    "doi": "10.1201/b13322-55",
@@ -6772,6 +6777,7 @@
    "topics": [],
    "citations": 0,
    "date": "2012-02-24",
+   "publisher": "CRC Press",
    "my_index": 0
   },
   {
@@ -7753,6 +7759,7 @@
     "Wallwork JL",
     "Poole-Wilson PA"
    ],
+   "journal": "In: Medicine & Surgery: An Integrated Textbook",
    "year": 2007,
    "pages": "1-97",
    "doi": "10.1016/b978-0-443-07260-4.50009-8",
@@ -7762,6 +7769,7 @@
    ],
    "citations": 0,
    "date": "2007-01-01",
+   "publisher": "Elsevier Churchill Livingstone",
    "my_index": 0
   },
   {
@@ -7772,6 +7780,7 @@
     "Polkey MI",
     "Goldstraw PG"
    ],
+   "journal": "In: Medicine & Surgery: An Integrated Textbook",
    "year": 2007,
    "pages": "99-174",
    "doi": "10.1016/b978-0-443-07260-4.50010-4",
@@ -7781,6 +7790,7 @@
    ],
    "citations": 0,
    "date": "2007-01-01",
+   "publisher": "Elsevier Churchill Livingstone",
    "my_index": 0
   },
   {
@@ -7861,6 +7871,7 @@
    "topics": [],
    "citations": 6,
    "date": "2007-01-01",
+   "publisher": "Elsevier Churchill Livingstone",
    "my_index": 0
   },
   {
@@ -9174,6 +9185,7 @@
    ],
    "citations": 1,
    "date": "2000-12-20",
+   "publisher": "Churchill Livingstone",
    "my_index": 1
   }
  ]
