@@ -17,6 +17,7 @@
 | Home | `/` | First impression for patients, referrers and clinicians |
 | For patients | `/for-patients` | Guides, articles and videos about conditions, operations and recovery |
 | For professionals | `/for-professionals` | Research, statistics teaching and the Thoracic Reflections articles |
+| Statistics introductions | `/recording-data` and five others | Six short free introductions to statistics, reached from section 04 of For professionals; each one points readers to statisticscourse.com |
 | virtual Grand Rounds | `/virtual-grand-rounds` | The teaching programme, upcoming talks and archive |
 | virtual Grand Rounds archive | `/grand-rounds-archive` | Every past lecture since 2021, to watch or listen to |
 | About | `/about` | Professor Lim's story, career, where he practises and the team |

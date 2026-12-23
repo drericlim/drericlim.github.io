@@ -57,13 +57,19 @@ These pages are built and can be seen on the test site, but Professor Lim has no
 
 | Page | Address | Draft version | Built on | File |
 |---|---|---|---|---|
-| (none at present: every page built so far is approved) | | | | |
+| Statistics module 1: Recording data | `/recording-data` | v0.1 | 23 Dec 2026 | `recording-data/index.html` |
+| Statistics module 2: Summarising data | `/summarising-data` | v0.1 | 23 Dec 2026 | `summarising-data/index.html` |
+| Statistics module 3: Comparing a single outcome and variable | `/comparing-single-outcome-and-variable` | v0.1 | 23 Dec 2026 | `comparing-single-outcome-and-variable/index.html` |
+| Statistics module 4: Comparing with multiple variables | `/comparing-with-multiple-variables` | v0.1 | 23 Dec 2026 | `comparing-with-multiple-variables/index.html` |
+| Statistics module 5: Advanced statistical methods | `/advanced-statistical-methods` | v0.1 | 23 Dec 2026 | `advanced-statistical-methods/index.html` |
+| Statistics module 6: Predicting survival | `/predicting-survival` | v0.1 | 23 Dec 2026 | `predicting-survival/index.html` |
 
-These four, and the approved Personalised care page, use one shared design, `_layouts/patient-guide.html` (see "Patient guides" below).
+The six statistics modules use one shared design, `_layouts/statistics-module.html` (see "Statistics modules" below). The patient guides use `_layouts/patient-guide.html` (see "Patient guides" below).
 
 ### Amendment history
 
 - **For professionals v1.17 and About v1.32, 23 Dec 2026**: the publications now come from A3's live master list (265 papers) instead of the provisional November copy (283). One paper is new; 18 left because Professor Lim had rejected them in A3 or kept them apart. `tools/a3-sync/` does the copying and gives pages their next version number. About looks the same: its Awards list is ready to be filled from A3 with the entries he ticks "Show on website".
+- **Statistics modules v0.1 (six new pages), 23 Dec 2026**: the six introductions linked from For professionals, section 04, built at Professor Lim's request from the text of the matching Squarespace pages, at the same addresses. Spelling and grammar slips corrected; otherwise the wording is his. The standfirsts, SEO titles and descriptions are new. The two histograms on Summarising data are redrawn in the site's colours, with bar heights measured from his original plots. Predicting survival has the same text as his article Why doctors cannot predict your prognosis, so it uses the corrected wording, dates and reference he approved there on 20 Dec. Every page links to statisticscourse.com beside the text and in the blue course band. No "Last reviewed" line until he has reviewed them.
 - **Nightly Drive copies extended to every approved page (23 Dec 2026)**: `tools/drive-backup/pages.json` now lists all 31 approved pages, each with its address, and `Code.gs` saves each page as the test site serves it, so layout-based pages (guides, condition pages, articles, Testimonials) are saved whole. Professor Lim needs to paste the new `Code.gs` into his Apps Script project once (steps 3 and 4 of `tools/drive-backup/README.md`). Tested with Google's services simulated: first run saves all 31, a second run finds all unchanged, and a changed page with no version bump is saved with a warning.
 - **23 Dec 2026: Your recovery, Testimonials and virtual Grand Rounds archive approved as v1.0** (Professor Lim). **Footer on every page (Home v1.36, For patients v1.20, For professionals v1.16, virtual Grand Rounds v1.29, About v1.31, Contact v1.11, Privacy notice v1.1; patient-guide layout)**: the "In the press" link is hidden, since /in-the-press is not built (his decision: on hold, kept on the to-do list), and so is the About page's "All press coverage" button, which went to the same missing page; "Privacy" (to `/privacy`) added after the copyright line.
 - **Privacy notice v1.0 (new page) and Contact v1.10, 23 Dec**: the notice at `/privacy`, linked from the contact form, with the text approved by Professor Lim in the Claude doc "Privacy notice: page text". It names him personally as responsible for enquiries, with his ICO registration, and promises deletion after 12 months (emails) and one month (Formspark's copy). The "legal reasons" section has not had a legal check. The form's tick box now covers "anything I say about my health". Change the notice whenever the form service, the recipients or the site's outside services (fonts, films) change.
@@ -326,6 +332,10 @@ Every patient information page uses the layout `_layouts/patient-guide.html`. To
 GitHub Pages builds these pages, so **after every push check that the build succeeded**; a mistake between the `---` lines stops the whole site from updating.
 
 **Drive copies of approved guides: not working yet.** The nightly script (`tools/drive-backup/Code.gs`) expects each page file to contain the robots tag and to be a complete page. A guide's file holds only its details and text; the robots tag and the design are in the layout. So approved guides are **not** added to `tools/drive-backup/pages.json` for now (adding one would make the nightly run report an error). To include them, the script needs a small update (accept a page whose robots tag is in its layout, and save the layout file as well), which Professor Lim then has to paste into his Apps Script project. Until then GitHub's own history is the record of every version of a guide.
+
+## Statistics modules
+
+The six free statistics introductions use the layout `_layouts/statistics-module.html`: the forest-plot header, the same text sizes as the patient guides, the course band and the list of all six modules. Each page file holds its details (`module`, `level`, `title`, `seo_title`, `description`, `address`, `standfirst`, `teaches`, optional `references`) and its text. The names, addresses and order in the list at the foot of each page come from `_data/statistics-modules.yml`; the same list is written by hand on For professionals, section 04. Change `version` and the register with every change.
 
 ## Before launch
 
