@@ -1,0 +1,19 @@
+# The six free statistics introductions, in order. Used by _layouts/statistics-module.html.
+- name: Recording data
+  url: /recording-data
+  level: Foundations
+- name: Summarising data
+  url: /summarising-data
+  level: Foundations
+- name: Comparing a single outcome and variable
+  url: /comparing-single-outcome-and-variable
+  level: Core methods
+- name: Comparing with multiple variables
+  url: /comparing-with-multiple-variables
+  level: Core methods
+- name: Advanced statistical methods
+  url: /advanced-statistical-methods
+  level: Advanced
+- name: Predicting survival
+  url: /predicting-survival
+  level: Advanced
