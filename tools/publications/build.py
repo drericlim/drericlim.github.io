@@ -70,15 +70,18 @@ def cite(p, n):
     loc = e(str(p.get("year") or ""))
     if p.get("volume"): loc += ";" + e(str(p["volume"])) + ("(%s)" % e(str(p["issue"])) if p.get("issue") else "")
     if p.get("pages"): loc += ":" + e(str(p["pages"]))
+    if p.get("type") in ("Book", "Book chapter"):   # Vancouver style: Publisher; year. p. 1-10
+        loc = "; ".join(e(str(x)) for x in (p.get("publisher"), p.get("year")) if x) + (". p. " + e(str(p["pages"])) if p.get("pages") else "")
+    jn = '<span class="jn">%s.</span> ' % e(strip_dot(p["journal"])) if p.get("journal") else ""
     c = cat_of(p)
-    meta = ['<span class="ty">%s</span>' % e(dict((k, s) for k, _, s in CATS)[c])]
+    meta = ['<span class="ty">%s</span>' % e("Book chapter" if p.get("type") == "Book chapter" else dict((k, s) for k, _, s in CATS)[c])]
     if doi: meta.append('<a href="https://doi.org/%s" target="_blank" rel="noopener">DOI</a>' % e(doi))
     if pmid: meta.append('<a href="https://pubmed.ncbi.nlm.nih.gov/%s/" target="_blank" rel="noopener">PubMed</a>' % e(str(pmid)))
     cc = ('<span class="cc" hidden> · Cited %d</span>' % int(p["citations"])) if p.get("citations") is not None else ""
     au = authors(p)
-    return ('<li class="cite" data-cat="%s" data-topics="%s" data-year="%s" data-cites="%d"><span class="no">%d.</span><span>%s%s. <span class="jn">%s.</span> %s.'
+    return ('<li class="cite" data-cat="%s" data-topics="%s" data-year="%s" data-cites="%d"><span class="no">%d.</span><span>%s%s. %s%s.'
             '<span class="meta">%s</span></span></li>') % (e(c), e(" ".join(p.get("topics") or [])), e(str(p.get("year") or "")), int(p.get("citations") or 0), n,
-            (au + ". ") if au else "", ti, e(strip_dot(p.get("journal"))), loc, " · ".join(meta) + cc)
+            (au + ". ") if au else "", ti, jn, loc, " · ".join(meta) + cc)
 
 def main():
     pubs = json.loads(DATA.read_text(encoding="utf-8"))["publications"]

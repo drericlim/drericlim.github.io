@@ -76,6 +76,9 @@ def publications(rows):
              "pages": d.get("pages"), "doi": d.get("doi"), "pmid": d.get("pmid"), "pmcid": d.get("pmcid"),
              "type": kind, "topics": d.get("topics") or [], "citations": d.get("citation_count"),
              "date": d.get("date_pub")}
+        if kind in ("Book", "Book chapter"):   # A3's journal field holds only a platform name, such as "Elsevier eBooks"
+            p["journal"] = "In: " + d["book_title"] if d.get("book_title") else None
+            p["publisher"] = d.get("publisher")
         if isinstance(d.get("my_index"), int) and d["my_index"] >= 0:
             p["my_index"] = d["my_index"]
         out.append({k: v for k, v in p.items() if v not in (None, "")})

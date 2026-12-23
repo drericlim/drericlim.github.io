@@ -18,7 +18,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 |---|---|---|---|---|---|
 | Home | `/` | v1.36 | 20 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
 | For patients | `/for-patients` | v1.20 | 20 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
-| For professionals | `/for-professionals` | v1.20 | 23 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
+| For professionals | `/for-professionals` | v1.21 | 23 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
 | virtual Grand Rounds | `/virtual-grand-rounds` | v1.29 | 20 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
 | About | `/about` | v1.32 | 23 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
 | Contact | `/contact-us` | v1.11 | 23 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
@@ -69,6 +69,7 @@ The six statistics modules use one shared design, `_layouts/statistics-module.ht
 
 ### Amendment history
 
+- **For professionals v1.21, 23 Dec 2026**: the publications now come from A3's live master list (271) instead of the provisional November copy (283). One paper is new; the others left because Professor Lim had rejected them in A3 or kept them apart. His six books and chapters stay, now filed as such in A3. From here on, a scheduled task updates publications, roles and awards from A3 once a month (his choice), or on request.
 - **For professionals v1.20 and virtual Grand Rounds archive v1.1, 23 Dec 2026**: the virtual Grand Rounds button now reads "View the 2027 programme" (was 2026), and it and the archive's "Back to virtual Grand Rounds and the 2027 programme" link take the year from `_data/vgr-programme.csv`, so they change with the programme (Professor Lim asked for this to update by itself each year). For professionals now starts with front matter so that GitHub Pages fills in the year. `Code.gs` now reads the tab named with the current year (next year's before the 2027 launch), so the website moves to a new year's tab on 1 January rather than as soon as the tab is created. Since 18 Dec, speakers are named only when the sheet's Status column starts with "Confirmed"; the managers' guide now says so.
 - **About v1.32, 23 Dec 2026**: Roles and committees and Awards now come from the entries Professor Lim ticked "Show on website" in A3 (15 roles, 5 awards), approved on mock-up v0.3. A3 is the master record: change entries there, never on the page (`tools/a3-sync/`).
 - **Predicting survival v1.0 (statistics module 6) and For professionals v1.19, 23 Dec 2026**: text approved by Professor Lim in its Claude doc, unchanged from v0.1; its summary on For professionals now matches the page. All six statistics modules are approved. The text is nearly the same as the patient article Why doctors cannot predict your prognosis; rewriting this module to teach survival curves and Cox regression has been offered.
@@ -349,7 +350,6 @@ The six free statistics introductions use the layout `_layouts/statistics-module
 - Every page carries `<meta name="robots" content="noindex, nofollow">` so search engines ignore the test site. At launch this changes back to `index, follow` on every page.
 - Images: all now in `assets/` (see `assets/README.md`). Still to supply: team photos (4), official partner logos (Medtronic, AstraZeneca, Medela), speaker headshots, and ideally higher-resolution originals of the two portraits.
 - The hero video link is still to be added.
-- **Publications**: once the six books and chapters are on A3's master list, run `tools/a3-sync/sync.py` to replace the provisional November copy, then start the monthly scheduled task (his choice, 23 Dec 2026). See `tools/a3-sync/README.md`.
 - **Trial pages**: a page each for VIOLET, MARS 2 and RAMON is proposed (question, at a glance, why it was needed, what we found, what it means, Professor Lim's reflections, papers from the trial, team and funding). Not yet built.
 - **Thoracic Reflections**: restore the full section from `docs/thoracic-reflections-section-v1.8.html` when the first essays are ready.
 - The `/testimonials` page is built (draft); it needs Professor Lim's approval and a header picture.
