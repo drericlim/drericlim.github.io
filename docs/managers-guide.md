@@ -68,7 +68,7 @@ Once both are set up, most updates can be made simply by asking Claude in plain 
 
 The patient information pages (Single keyhole surgery, Personalised care, Your consultation, Your operation, Your recovery, and the others as they are built) all share one design, so they look and work the same way. Each has:
 
-- a round graphic at the top, different for every page and all in one paper-cut style, so visitors recognise each page (ask Claude to draw one for a new page);
+- a round graphic at the top, different for every page and all in one paper-cut style, so visitors recognise each page, with any lungs taken from the logo (ask Claude to draw one for a new page);
 - an **In brief** box with the main points;
 - an **On this page** list, made automatically from the headings;
 - the text, with numbered steps on Your consultation, Your operation and Your recovery;
