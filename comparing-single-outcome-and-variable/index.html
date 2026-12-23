@@ -1,6 +1,6 @@
 ---
 layout: statistics-module
-version: v0.1
+version: v1.0
 module: 3
 level: Core methods
 title: Comparing a single outcome and variable
@@ -15,7 +15,7 @@ teaches: 'Choosing a statistical test and interpreting P values'
 
         <h2 id="how-is-it-done">How is it done?</h2>
         <p>Like summary measures, statistical tests used to compare outcomes are based on calculations that make assumptions on the data distributions. Therefore it is important that the correct test is applied to the corresponding data distributions. In general, when comparing two different and independent outcomes, a t-test is used to compare normally distributed continuous data, the Mann-Whitney or a Wilcoxon rank sum test is used to compare continuous non-normally distributed data and the Chi-square test (or Fisher’s exact test if the numbers are very small) is used to compare categorical data.</p>
-        <p>The statistical test generates a P value, for example 0.05, which correctly interpreted means that if the test was done (over and over) many times, the likelihood of observing the difference (or more extreme value) due to chance is 5%.</p>
+        <p>The statistical test generates a P value, for example 0.05, which correctly interpreted means that if there were truly no difference between the groups and the test was done (over and over) many times, the likelihood of observing the difference (or more extreme value) due to chance is 5%.</p>
 
         <h2 id="what-is-the-relevance">What is the relevance?</h2>
         <p>It is important to use the correct test for each distribution, for example if a Chi-square test is used when the observed (more correctly predicted) values are very low (e.g. 1/25) then the chances of achieving a statistically significant result is (incorrectly) easier.</p>
