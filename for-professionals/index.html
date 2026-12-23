@@ -338,6 +338,17 @@ main section.film-band{padding:60px 0;}
 .trial-card .links a,.pub-figures .ext a,.cite .meta a{color:var(--blue);}
 .trial-card .links a::after,.pub-figures .ext a::after,.cite .meta a::after{content:" ↗";}
 .trial-card .links a:hover,.pub-figures .ext a:hover,.cite .meta a:hover{text-decoration:underline;text-underline-offset:3px;}
+.trial-card .links{margin-top:0;}
+/* Further papers at the foot of each trial card */
+.trial-more{border-top:1px solid #D3DCE7;padding-top:16px;}
+.trial-more h4{font-size:14.5px;font-weight:600;color:var(--ink);margin-bottom:6px;}
+.trial-more ul{list-style:none;}
+.trial-more li{padding:10px 0;font-size:15px;line-height:1.4;}
+.trial-more a{color:var(--blue);font-weight:600;}
+.trial-more a::after{content:"\00a0↗";}
+.trial-more a:hover{text-decoration:underline;text-underline-offset:3px;}
+.trial-more p{font-size:14.5px;line-height:1.5;margin-top:3px;text-wrap:pretty;}
+.trial-more span{display:block;font-size:13.5px;color:var(--text-soft);margin-top:2px;}
 @media(max-width:900px){.trials,.trial-cards{grid-template-columns:1fr;}}
 /* Publications: by year, with a row to pick the category */
 .pub-figures{list-style:none;display:flex;gap:22px 48px;flex-wrap:wrap;margin:-8px 0 26px;}
@@ -479,6 +490,15 @@ main section.film-band{padding:60px 0;}
           <dl><div><dt>Design</dt><dd>Multicentre randomised trial, UK</dd></div><div><dt>Participants</dt><dd>503</dd></div><div><dt>Funder</dt><dd>NIHR Health Technology Assessment</dd></div><div><dt>Published</dt><dd>NEJM Evidence, 2022</dd></div></dl>
           <p class="finding">Keyhole surgery gave a better recovery of physical function at five weeks (median score 73 against 67 after open surgery). Serious adverse events after discharge occurred in 30.7% against 37.8%, and at one year there was no difference in progression-free or overall survival.</p>
           <p class="links"><a href="https://doi.org/10.1056/EVIDoa2100016" target="_blank" rel="noopener">Read the paper</a></p>
+          <div class="trial-more">
+            <h4>Further papers</h4>
+            <ul>
+              <li><a href="https://doi.org/10.1016/S0140-6736(26)00031-0" target="_blank" rel="noopener">Keyhole lobectomy and survival</a><p>Across three randomised trials, keyhole lobectomy reduced the risk of death by 21% compared with open surgery.</p><span>Lancet, 2026</span></li>
+              <li><a href="https://doi.org/10.3310/THBQ1793" target="_blank" rel="noopener">The full trial report, with cost-effectiveness</a><p>Less prolonged pain, fewer complications in hospital, and highly likely to be cost-effective for the NHS.</p><span>Health Technology Assessment, 2022</span></li>
+              <li><a href="https://doi.org/10.1016/j.xjon.2024.02.025" target="_blank" rel="noopener">One port or several?</a><p>No consistent difference in hospital. After discharge, less pain and better function with one port (a non-randomised comparison).</p><span>JTCVS Open, 2024</span></li>
+              <li><a href="https://doi.org/10.1016/j.lungcan.2024.108070" target="_blank" rel="noopener">Is a biopsy needed before surgery?</a><p>About half had a confirmed diagnosis before surgery, and 3.6% had an inappropriate resection.</p><span>Lung Cancer, 2025</span></li>
+            </ul>
+          </div>
         </article>
         <article class="trial-card">
           <p class="status">Published 2024</p>
@@ -488,6 +508,14 @@ main section.film-band{padding:60px 0;}
           <dl><div><dt>Design</dt><dd>Phase 3 multicentre randomised trial, 26 UK hospitals</dd></div><div><dt>Participants</dt><dd>335</dd></div><div><dt>Funder</dt><dd>NIHR Health Technology Assessment; Cancer Research UK</dd></div><div><dt>Published</dt><dd>Lancet Respiratory Medicine, 2024</dd></div></dl>
           <p class="finding">Surgery with chemotherapy was associated with worse survival to two years than chemotherapy alone (median 19.3 against 24.8 months), and with more serious adverse events.</p>
           <p class="links"><a href="https://doi.org/10.1016/S2213-2600(24)00119-X" target="_blank" rel="noopener">Read the paper</a></p>
+          <div class="trial-more">
+            <h4>Further papers</h4>
+            <ul>
+              <li><a href="https://doi.org/10.1016/j.jtho.2024.12.014" target="_blank" rel="noopener">The debate: what MARS 2 means for surgery</a><p>Experts who agree with the trial’s interpretation, and experts who do not, set out their arguments.</p><span>Journal of Thoracic Oncology, 2025</span></li>
+              <li><a href="https://doi.org/10.1136/bmjopen-2023-079108" target="_blank" rel="noopener">How a difficult trial recruited to target</a><p>The barriers to recruiting, and the training and feedback that helped to overcome them.</p><span>BMJ Open, 2024</span></li>
+              <li><a href="https://doi.org/10.1186/s13063-024-08656-y" target="_blank" rel="noopener">How clinicians’ words shape the decision to take part</a><p>Recorded consultations and patient interviews from MARS 2 and two other UK trials.</p><span>Trials, 2024</span></li>
+            </ul>
+          </div>
         </article>
         <article class="trial-card">
           <p class="status">Closed</p>
