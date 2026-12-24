@@ -418,6 +418,18 @@ main section.film-band{padding:60px 0;}
 .contents ol.four{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,auto);}
 @media(max-width:860px){.pf{grid-template-columns:1fr;gap:28px;}}
 @media(max-width:560px){.contents ol.four{grid-template-columns:1fr;grid-template-rows:none;}}
+/* Film covers: a frame from the film above a navy bar, as on the patient pages */
+.pf .film-play{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;padding:0;background:none;text-align:left;}
+.pf .film-play img{display:block;width:100%;height:auto;flex:none;}
+.film-bar{flex:1;display:flex;align-items:center;gap:16px;padding:0 22px;}
+.film-bar i{flex:none;width:50px;height:50px;border-radius:50%;background:#fff;display:grid;place-items:center;transition:transform .2s;}
+.film-play:hover .film-bar i{transform:scale(1.06);}
+.film-bar i::after{content:'';border-left:15px solid var(--ink);border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px;}
+.pf .film-play .film-t{font-size:22px;line-height:1.2;text-shadow:none;}
+.film-t small{display:block;margin-top:4px;font-family:var(--sans);font-size:14px;line-height:1.35;color:var(--sky-light);}
+.film-len{margin-left:auto;font-size:14px;color:var(--sky-light);white-space:nowrap;}
+@media(max-width:560px){.film-bar{gap:12px;padding:0 14px;}.film-bar i{width:38px;height:38px;}.film-bar i::after{border-left-width:12px;border-top-width:7px;border-bottom-width:7px;margin-left:3px;}.pf .film-play .film-t{font-size:18px;}.film-t small{font-size:12.5px;margin-top:2px;}.film-len{display:none;}}
+@media(prefers-reduced-motion:reduce){.film-bar i{transition:none;}}
 </style>
 </head>
 <body>
@@ -522,14 +534,14 @@ main section.film-band{padding:60px 0;}
       <li><a class="pr" href="https://www.medpagetoday.com/meetingcoverage/iaslc/53476" target="_blank" rel="noopener"><span class="pr-meta">MedPage Today · 2015</span><span class="pr-title">Lung cancer on the rise in nonsmokers, but why?</span><span class="sr-only"> (opens in a new tab)</span></a></li>
     </ul><p class="press-note">Several of the 2017 reports blamed pollution. What I said was that pollution is unlikely to be the main cause: it would affect men and women alike, and we see this cancer much more often in women.</p></div></section>
 
-<section id="blood-test" class="press-dark" aria-labelledby="blood-test-t"><div class="container"><div class="section-head"><p class="eyebrow"><a href="#top" class="mark-link" aria-label="Back to top of page" title="Back to top"><svg class="mark" aria-hidden="true"><use href="#suture-dark"/></svg></a><span class="num">03</span>Blood test</p><h2 id="blood-test-t">A blood test for cancer</h2><p>These reports from 2015 describe our early research on a blood test for cancer. It was a study, not a test that replaces a biopsy for every patient.</p></div><div class="pf"><figure><div class="film-frame"><button type="button" class="film-play" data-yt="rBC950_8SGo"><span class="play"></span><span class="film-t">Blood test to detect cancer</span></button></div><figcaption>BBC News London · 2015</figcaption></figure><ul class="press-list one" style="--ra:2">
+<section id="blood-test" class="press-dark" aria-labelledby="blood-test-t"><div class="container"><div class="section-head"><p class="eyebrow"><a href="#top" class="mark-link" aria-label="Back to top of page" title="Back to top"><svg class="mark" aria-hidden="true"><use href="#suture-dark"/></svg></a><span class="num">03</span>Blood test</p><h2 id="blood-test-t">A blood test for cancer</h2><p>These reports from 2015 describe our early research on a blood test for cancer. It was a study, not a test that replaces a biopsy for every patient.</p></div><div class="pf"><figure><div class="film-frame"><button type="button" class="film-play" data-yt="rBC950_8SGo" data-title="BBC News London: Blood test to detect cancer, 2015"><img src="/assets/films/youtube-rBC950_8SGo.jpg" alt="" width="1280" height="500"><span class="film-bar"><i aria-hidden="true"></i><span class="film-t">BBC News London<small>Blood test to detect cancer, 2015</small></span><span class="film-len">20 sec</span></span></button></div></figure><ul class="press-list one" style="--ra:2">
       <li><a class="pr" href="https://www.itv.com/news/2015-09-10/blood-test-could-change-way-cancer-is-diagnosed/" target="_blank" rel="noopener"><span class="pr-meta">ITV News · 2015</span><span class="pr-title">Blood test could change way cancer is diagnosed</span><span class="sr-only"> (opens in a new tab)</span></a></li>
       <li><a class="pr" href="https://www.telegraph.co.uk/news/health/news/11854602/Simple-blood-test-could-one-day-diagnose-all-cancers.html" target="_blank" rel="noopener"><span class="pr-meta">The Telegraph · 2015</span><span class="pr-title">Simple blood test could one day diagnose all cancers</span><span class="sr-only"> (opens in a new tab)</span></a></li>
       <li><a class="pr" href="https://www.mirror.co.uk/news/health/cancer-blood-test-could-speed-6414938" target="_blank" rel="noopener"><span class="pr-meta">The Mirror · 2015</span><span class="pr-title">Cancer blood test could speed up diagnosis and see patients begin treatment sooner</span><span class="sr-only"> (opens in a new tab)</span></a></li>
       <li><a class="pr" href="https://www.imperial.ac.uk/news/167538/pioneering-blood-test-detect-cancer-developed/" target="_blank" rel="noopener"><span class="pr-meta">Imperial College London · 2015</span><span class="pr-title">Pioneering blood test to detect cancer developed by Imperial researcher</span><span class="sr-only"> (opens in a new tab)</span></a></li>
     </ul></div></div></section>
 
-<section id="interviews" class="alt press-light" aria-labelledby="interviews-t"><div class="container"><div class="section-head"><p class="eyebrow"><a href="#top" class="mark-link" aria-label="Back to top of page" title="Back to top"><svg class="mark" aria-hidden="true"><use href="#suture-light"/></svg></a><span class="num">04</span>Interviews</p><h2 id="interviews-t">Interviews and talks</h2><p>Conversations with colleagues about surgery and research.</p></div><div class="pf"><figure><div class="film-frame"><button type="button" class="film-play" data-yt="Fuml4nfvmTA"><span class="play"></span><span class="film-t">The evidence for VATS lobectomy</span></button></div><figcaption>CTSNet · 2016</figcaption></figure><ul class="press-list one" style="--ra:2">
+<section id="interviews" class="alt press-light" aria-labelledby="interviews-t"><div class="container"><div class="section-head"><p class="eyebrow"><a href="#top" class="mark-link" aria-label="Back to top of page" title="Back to top"><svg class="mark" aria-hidden="true"><use href="#suture-light"/></svg></a><span class="num">04</span>Interviews</p><h2 id="interviews-t">Interviews and talks</h2><p>Conversations with colleagues about surgery and research.</p></div><div class="pf"><figure><div class="film-frame"><button type="button" class="film-play" data-yt="Fuml4nfvmTA" data-title="CTSNet: The evidence for VATS lobectomy, 2016"><img src="/assets/films/youtube-Fuml4nfvmTA.jpg" alt="" width="1280" height="500"><span class="film-bar"><i aria-hidden="true"></i><span class="film-t">CTSNet<small>The evidence for VATS lobectomy, 2016</small></span><span class="film-len">20 min</span></span></button></div></figure><ul class="press-list one" style="--ra:2">
       <li><a class="pr" href="https://www.vjoncology.com/video/y30fxjwrovc-the-role-of-surgery-in-the-immuno-oncology-era/" target="_blank" rel="noopener"><span class="pr-meta">VJOncology · 2019</span><span class="pr-title">The role of surgery in the immuno-oncology era</span><span class="sr-only"> (opens in a new tab)</span></a></li>
       <li><a class="pr" href="https://thoracics.org/2016/10/15/act-differently-or-watch-thoracic-surgery-will-die/" target="_blank" rel="noopener"><span class="pr-meta">Thoracics.org · 2016</span><span class="pr-title">Act differently or watch thoracic surgery die</span><span class="sr-only"> (opens in a new tab)</span></a></li>
       <li><a class="pr" href="https://www.targetedonc.com/view/eric-lim-diagnosis-of-lung-cancer-non-smoker-patients" target="_blank" rel="noopener"><span class="pr-meta">Targeted Oncology · 2016</span><span class="pr-title">Dr. Eric Lim on the diagnosis of lung cancer in non-smoker patients</span><span class="sr-only"> (opens in a new tab)</span></a></li>
@@ -589,7 +601,7 @@ document.querySelectorAll('.film-play').forEach(function(b){
   b.addEventListener('click',function(){
     var f=document.createElement('iframe');
     f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';
-    f.title=b.querySelector('.film-t').textContent;
+    f.title=b.dataset.title;
     f.allow='autoplay; fullscreen; picture-in-picture'; f.allowFullscreen=true;
     f.referrerPolicy='strict-origin-when-cross-origin';
     b.replaceWith(f); f.focus();
