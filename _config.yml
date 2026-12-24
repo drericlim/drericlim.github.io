@@ -3,7 +3,7 @@
 # THE LAUNCH SWITCH. false: every page tells search engines to stay away (test site).
 # true: Google may list the site, and robots.txt points to the sitemap.
 # Change it only on launch day, when Professor Lim has said go (docs/launch-plan.md).
-launched: false
+launched: true
 
 # Keep internal notes out of the published site.
 exclude:
