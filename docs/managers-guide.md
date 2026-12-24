@@ -439,7 +439,7 @@ Last updated 6 November 2026.
 | `assets/awards/` | About page, Awards list (small 80px squares) | `laingbuisson-innovation-in-care-2025.jpg` (award evening photo), `iaslc-ginsberg-award.jpg` (IASLC logo), `scts-research-prizes.jpg` (SCTS crest) | None |
 | `assets/team/` | About page, team list (circles). Originals and copies of the crops: Google Drive, Images > 2026 Team photos | `maria-leung.jpg`, `christopher-arumugam.jpg`, `paulo-de-sousa.jpg`, `abigail-palmares.jpg`, `sarah-booth.jpg` | 1 more team photo (Michael Evans) |
 | `assets/books/` | About page, books | `integrated-textbook-of-medicine-and-surgery.jpg`, `churchills-pocketbook-of-differential-diagnosis.jpg` | None |
-| `assets/films/` | About page and patient pages, cover pictures for the films | `vimeo-199325659.jpg`, `vimeo-199445739.jpg`, `vimeo-231725351.jpg` | None |
+| `assets/films/` | About page, patient pages and In the press, cover pictures for the films | `vimeo-199325659.jpg`, `vimeo-199445739.jpg`, `vimeo-231725351.jpg` | None |
 | `assets/partners/` | virtual Grand Rounds page, partner logos | `astrazeneca.svg`, `medtronic.svg` | Official Medtronic, AstraZeneca and Medela logos |
 | `assets/speakers/` | virtual Grand Rounds page, speaker headshots | none yet | Saved by the daily sync from the sheet's Photos tab (400 by 400, named after the speaker); `sources.csv` records which link each came from |
 | `assets/testimonials/` | Homepage quotes and the future testimonials page | `duilio-barbosa.jpg`, `erika-dwek.jpg`, `richard-warren.jpg`, `rachel-loye.jpg` | None |
