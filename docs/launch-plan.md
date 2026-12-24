@@ -35,7 +35,7 @@
 
 ## Checks after launch
 
-Done on 24 December 2026, except the test message, the email test and Google Search Console, which need Professor Lim.
+Done on 24 December 2026, including a test message through the contact form, which Professor Lim confirmed works. Still to do, by him: the email test and Google Search Console.
 
 - `https://www.drericlim.com/` and `https://drericlim.com/` both open the new site, with a padlock.
 - Old addresses: `/re-constructions-surgery`, `/grand-rounds-2023`, `/my-personal-assistant`, `/what-i-do`.
