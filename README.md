@@ -16,43 +16,44 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 
 | Page | Address | Approved version | Approved on | File in this repository | Copy in Google Drive |
 |---|---|---|---|---|---|
-| Home | `/` | v1.38 | 23 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
-| For patients | `/for-patients` | v1.22 | 23 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
-| For professionals | `/for-professionals` | v1.24 | 23 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
-| virtual Grand Rounds | `/virtual-grand-rounds` | v1.31 | 23 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
-| About | `/about` | v1.34 | 23 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
-| Contact | `/contact-us` | v1.13 | 23 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
-| Privacy notice | `/privacy` | v1.3 | 23 Dec 2026 | `privacy/index.html` | `YYYYMMDD-privacy.html`, saved nightly |
-| Personalised care | `/personalised-care` | v1.14 | 23 Dec 2026 | `personalised-care/index.html` | `YYYYMMDD-patient-personalised-care.html`, saved nightly |
-| Your consultation | `/your-consultation` | v1.3 | 23 Dec 2026 | `your-consultation/index.html` | `YYYYMMDD-patient-your-consultation.html`, saved nightly |
-| Your operation | `/your-operation` | v1.3 | 23 Dec 2026 | `your-operation/index.html` | `YYYYMMDD-patient-your-operation.html`, saved nightly |
-| Early lung cancer | `/early-lung-cancer` | v1.7 | 23 Dec 2026 | `early-lung-cancer/index.html` | `YYYYMMDD-patient-early-lung-cancer.html`, saved nightly |
-| How much lung to remove | `/how-much-lung-to-remove` | v1.6 | 23 Dec 2026 | `how-much-lung-to-remove/index.html` | `YYYYMMDD-patient-how-much-lung-to-remove.html`, saved nightly |
-| Locally advanced lung cancer | `/locally-advanced-lung-cancer` | v1.6 | 23 Dec 2026 | `locally-advanced-lung-cancer/index.html` | `YYYYMMDD-patient-locally-advanced-lung-cancer.html`, saved nightly |
-| Advanced lung cancer (stage IV) | `/advanced-lung-cancerstage-iv` | v1.6 | 23 Dec 2026 | `advanced-lung-cancerstage-iv/index.html` | `YYYYMMDD-patient-advanced-lung-cancerstage-iv.html`, saved nightly |
-| Small cell lung cancer | `/small-cell-lung-cancer` | v1.4 | 23 Dec 2026 | `small-cell-lung-cancer/index.html` | `YYYYMMDD-patient-small-cell-lung-cancer.html`, saved nightly |
-| Lung cancer in non-smokers | `/nonsmoking-lung-cancer` | v1.4 | 23 Dec 2026 | `nonsmoking-lung-cancer/index.html` | `YYYYMMDD-patient-nonsmoking-lung-cancer.html`, saved nightly |
-| Pneumothorax | `/pneumothorax` | v1.8 | 23 Dec 2026 | `pneumothorax/index.html` | `YYYYMMDD-patient-pneumothorax.html`, saved nightly |
-| Emphysema | `/emphysema` | v1.4 | 23 Dec 2026 | `emphysema/index.html` | `YYYYMMDD-patient-emphysema.html`, saved nightly |
-| Pleural effusion | `/pleural-effusion-surgery` | v1.6 | 23 Dec 2026 | `pleural-effusion-surgery/index.html` | `YYYYMMDD-patient-pleural-effusion-surgery.html`, saved nightly |
-| Sub-xiphoid keyhole surgery for mediastinal masses | `/mediastinal-surgery` | v1.6 | 23 Dec 2026 | `mediastinal-surgery/index.html` | `YYYYMMDD-patient-mediastinal-surgery.html`, saved nightly |
-| Airway and blood vessel reconstruction | `/airway-reconstruction` | v1.5 | 23 Dec 2026 | `airway-reconstruction/index.html` | `YYYYMMDD-patient-airway-reconstruction.html`, saved nightly |
-| Day case thoracic surgery | `/day-case-thoracic-surgery` | v1.6 | 23 Dec 2026 | `day-case-thoracic-surgery/index.html` | `YYYYMMDD-patient-day-case-thoracic-surgery.html`, saved nightly |
-| Single keyhole surgery | `/single-keyhole-surgery` | v1.5 | 23 Dec 2026 | `single-keyhole-surgery/index.html` | `YYYYMMDD-patient-single-keyhole-surgery.html`, saved nightly |
-| Using AI for medical advice (article) | `/ai-for-medical-advice` | v1.5 | 23 Dec 2026 | `ai-for-medical-advice/index.html` | `YYYYMMDD-article-ai-for-medical-advice.html`, saved nightly |
-| Why doctors cannot predict your prognosis (article) | `/why-doctors-cannot-predict-prognosis` | v1.4 | 23 Dec 2026 | `why-doctors-cannot-predict-prognosis/index.html` | `YYYYMMDD-article-why-doctors-cannot-predict-prognosis.html`, saved nightly |
-| Pericardial effusion | `/keyhole-surgery-for-pericardial-effusion` | v1.4 | 23 Dec 2026 | `keyhole-surgery-for-pericardial-effusion/index.html` | `YYYYMMDD-patient-keyhole-surgery-for-pericardial-effusion.html`, saved nightly |
-| Lung cancer screening | `/lung-cancer-screening` | v1.4 | 23 Dec 2026 | `lung-cancer-screening/index.html` | `YYYYMMDD-patient-lung-cancer-screening.html`, saved nightly |
-| Lung screening FAQs | `/lung-screening-faqs` | v1.4 | 23 Dec 2026 | `lung-screening-faqs/index.html` | `YYYYMMDD-patient-lung-screening-faqs.html`, saved nightly |
-| Your recovery | `/your-recovery` | v1.3 | 23 Dec 2026 | `your-recovery/index.html` | `YYYYMMDD-patient-your-recovery.html`, saved nightly |
-| Testimonials | `/testimonials` | v1.3 | 23 Dec 2026 | `testimonials/index.html` | `YYYYMMDD-testimonials.html`, saved nightly |
-| virtual Grand Rounds archive | `/grand-rounds-archive` | v1.3 | 23 Dec 2026 | `grand-rounds-archive/index.html` (talks in `_data/vgr-archive.yml`) | `YYYYMMDD-vgr-archive.html`, saved nightly |
-| Statistics module 1: Recording data | `/recording-data` | v1.2 | 23 Dec 2026 | `recording-data/index.html` | `YYYYMMDD-stats-recording-data.html`, saved nightly |
-| Statistics module 2: Summarising data | `/summarising-data` | v1.2 | 23 Dec 2026 | `summarising-data/index.html` | `YYYYMMDD-stats-summarising-data.html`, saved nightly |
-| Statistics module 3: Comparing a single outcome and variable | `/comparing-single-outcome-and-variable` | v1.2 | 23 Dec 2026 | `comparing-single-outcome-and-variable/index.html` | `YYYYMMDD-stats-comparing-single-outcome-and-variable.html`, saved nightly |
-| Statistics module 4: Comparing with multiple variables | `/comparing-with-multiple-variables` | v1.2 | 23 Dec 2026 | `comparing-with-multiple-variables/index.html` | `YYYYMMDD-stats-comparing-with-multiple-variables.html`, saved nightly |
-| Statistics module 5: Advanced statistical methods | `/advanced-statistical-methods` | v1.2 | 23 Dec 2026 | `advanced-statistical-methods/index.html` | `YYYYMMDD-stats-advanced-statistical-methods.html`, saved nightly |
-| Statistics module 6: Predicting survival | `/predicting-survival` | v1.2 | 23 Dec 2026 | `predicting-survival/index.html` | `YYYYMMDD-stats-predicting-survival.html`, saved nightly |
+| Home | `/` | v1.39 | 24 Dec 2026 | `index.html` | `YYYYMMDD-homepage.html`, saved nightly |
+| For patients | `/for-patients` | v1.23 | 24 Dec 2026 | `for-patients/index.html` | `YYYYMMDD-hub-for-patients.html`, saved nightly |
+| For professionals | `/for-professionals` | v1.25 | 24 Dec 2026 | `for-professionals/index.html` | `YYYYMMDD-hub-for-professionals.html`, saved nightly |
+| virtual Grand Rounds | `/virtual-grand-rounds` | v1.32 | 24 Dec 2026 | `virtual-grand-rounds/index.html` | `YYYYMMDD-hub-virtual-grand-rounds.html`, saved nightly |
+| About | `/about` | v1.35 | 24 Dec 2026 | `about/index.html` | `YYYYMMDD-hub-about.html`, saved nightly |
+| In the press | `/in-the-press` | v1.0 | 24 Dec 2026 | `in-the-press/index.html` | `YYYYMMDD-in-the-press.html`, saved nightly |
+| Contact | `/contact-us` | v1.14 | 24 Dec 2026 | `contact-us/index.html` | `YYYYMMDD-contact.html`, saved nightly |
+| Privacy notice | `/privacy` | v1.4 | 24 Dec 2026 | `privacy/index.html` | `YYYYMMDD-privacy.html`, saved nightly |
+| Personalised care | `/personalised-care` | v1.15 | 24 Dec 2026 | `personalised-care/index.html` | `YYYYMMDD-patient-personalised-care.html`, saved nightly |
+| Your consultation | `/your-consultation` | v1.4 | 24 Dec 2026 | `your-consultation/index.html` | `YYYYMMDD-patient-your-consultation.html`, saved nightly |
+| Your operation | `/your-operation` | v1.4 | 24 Dec 2026 | `your-operation/index.html` | `YYYYMMDD-patient-your-operation.html`, saved nightly |
+| Early lung cancer | `/early-lung-cancer` | v1.8 | 24 Dec 2026 | `early-lung-cancer/index.html` | `YYYYMMDD-patient-early-lung-cancer.html`, saved nightly |
+| How much lung to remove | `/how-much-lung-to-remove` | v1.7 | 24 Dec 2026 | `how-much-lung-to-remove/index.html` | `YYYYMMDD-patient-how-much-lung-to-remove.html`, saved nightly |
+| Locally advanced lung cancer | `/locally-advanced-lung-cancer` | v1.7 | 24 Dec 2026 | `locally-advanced-lung-cancer/index.html` | `YYYYMMDD-patient-locally-advanced-lung-cancer.html`, saved nightly |
+| Advanced lung cancer (stage IV) | `/advanced-lung-cancerstage-iv` | v1.7 | 24 Dec 2026 | `advanced-lung-cancerstage-iv/index.html` | `YYYYMMDD-patient-advanced-lung-cancerstage-iv.html`, saved nightly |
+| Small cell lung cancer | `/small-cell-lung-cancer` | v1.5 | 24 Dec 2026 | `small-cell-lung-cancer/index.html` | `YYYYMMDD-patient-small-cell-lung-cancer.html`, saved nightly |
+| Lung cancer in non-smokers | `/nonsmoking-lung-cancer` | v1.5 | 24 Dec 2026 | `nonsmoking-lung-cancer/index.html` | `YYYYMMDD-patient-nonsmoking-lung-cancer.html`, saved nightly |
+| Pneumothorax | `/pneumothorax` | v1.9 | 24 Dec 2026 | `pneumothorax/index.html` | `YYYYMMDD-patient-pneumothorax.html`, saved nightly |
+| Emphysema | `/emphysema` | v1.5 | 24 Dec 2026 | `emphysema/index.html` | `YYYYMMDD-patient-emphysema.html`, saved nightly |
+| Pleural effusion | `/pleural-effusion-surgery` | v1.7 | 24 Dec 2026 | `pleural-effusion-surgery/index.html` | `YYYYMMDD-patient-pleural-effusion-surgery.html`, saved nightly |
+| Sub-xiphoid keyhole surgery for mediastinal masses | `/mediastinal-surgery` | v1.7 | 24 Dec 2026 | `mediastinal-surgery/index.html` | `YYYYMMDD-patient-mediastinal-surgery.html`, saved nightly |
+| Airway and blood vessel reconstruction | `/airway-reconstruction` | v1.6 | 24 Dec 2026 | `airway-reconstruction/index.html` | `YYYYMMDD-patient-airway-reconstruction.html`, saved nightly |
+| Day case thoracic surgery | `/day-case-thoracic-surgery` | v1.7 | 24 Dec 2026 | `day-case-thoracic-surgery/index.html` | `YYYYMMDD-patient-day-case-thoracic-surgery.html`, saved nightly |
+| Single keyhole surgery | `/single-keyhole-surgery` | v1.6 | 24 Dec 2026 | `single-keyhole-surgery/index.html` | `YYYYMMDD-patient-single-keyhole-surgery.html`, saved nightly |
+| Using AI for medical advice (article) | `/ai-for-medical-advice` | v1.6 | 24 Dec 2026 | `ai-for-medical-advice/index.html` | `YYYYMMDD-article-ai-for-medical-advice.html`, saved nightly |
+| Why doctors cannot predict your prognosis (article) | `/why-doctors-cannot-predict-prognosis` | v1.5 | 24 Dec 2026 | `why-doctors-cannot-predict-prognosis/index.html` | `YYYYMMDD-article-why-doctors-cannot-predict-prognosis.html`, saved nightly |
+| Pericardial effusion | `/keyhole-surgery-for-pericardial-effusion` | v1.5 | 24 Dec 2026 | `keyhole-surgery-for-pericardial-effusion/index.html` | `YYYYMMDD-patient-keyhole-surgery-for-pericardial-effusion.html`, saved nightly |
+| Lung cancer screening | `/lung-cancer-screening` | v1.5 | 24 Dec 2026 | `lung-cancer-screening/index.html` | `YYYYMMDD-patient-lung-cancer-screening.html`, saved nightly |
+| Lung screening FAQs | `/lung-screening-faqs` | v1.5 | 24 Dec 2026 | `lung-screening-faqs/index.html` | `YYYYMMDD-patient-lung-screening-faqs.html`, saved nightly |
+| Your recovery | `/your-recovery` | v1.4 | 24 Dec 2026 | `your-recovery/index.html` | `YYYYMMDD-patient-your-recovery.html`, saved nightly |
+| Testimonials | `/testimonials` | v1.4 | 24 Dec 2026 | `testimonials/index.html` | `YYYYMMDD-testimonials.html`, saved nightly |
+| virtual Grand Rounds archive | `/grand-rounds-archive` | v1.4 | 24 Dec 2026 | `grand-rounds-archive/index.html` (talks in `_data/vgr-archive.yml`) | `YYYYMMDD-vgr-archive.html`, saved nightly |
+| Statistics module 1: Recording data | `/recording-data` | v1.3 | 24 Dec 2026 | `recording-data/index.html` | `YYYYMMDD-stats-recording-data.html`, saved nightly |
+| Statistics module 2: Summarising data | `/summarising-data` | v1.3 | 24 Dec 2026 | `summarising-data/index.html` | `YYYYMMDD-stats-summarising-data.html`, saved nightly |
+| Statistics module 3: Comparing a single outcome and variable | `/comparing-single-outcome-and-variable` | v1.3 | 24 Dec 2026 | `comparing-single-outcome-and-variable/index.html` | `YYYYMMDD-stats-comparing-single-outcome-and-variable.html`, saved nightly |
+| Statistics module 4: Comparing with multiple variables | `/comparing-with-multiple-variables` | v1.3 | 24 Dec 2026 | `comparing-with-multiple-variables/index.html` | `YYYYMMDD-stats-comparing-with-multiple-variables.html`, saved nightly |
+| Statistics module 5: Advanced statistical methods | `/advanced-statistical-methods` | v1.3 | 24 Dec 2026 | `advanced-statistical-methods/index.html` | `YYYYMMDD-stats-advanced-statistical-methods.html`, saved nightly |
+| Statistics module 6: Predicting survival | `/predicting-survival` | v1.3 | 24 Dec 2026 | `predicting-survival/index.html` | `YYYYMMDD-stats-predicting-survival.html`, saved nightly |
 | Site map (planning document, not a web page) | none | agreed | 25 Oct 2026 | none | `20261025-sitemap.html` |
 | Logo (dark and light) | none | official | 27 Oct 2026 | `assets/icons/logo-on-dark.svg`, `assets/icons/logo-on-light.svg` | `20261027-logo-dark.svg`, `20261027-logo-light.svg` |
 | Page not found | any missing address | v0.1 (draft) | 23 Dec 2026 | `404.html` | none |
@@ -69,6 +70,7 @@ The six statistics modules use one shared design, `_layouts/statistics-module.ht
 
 ### Amendment history
 
+- **In the press v1.0 (new page), 24 Dec 2026**: the press page, approved by Professor Lim ("nice, please build", "and publish") on mock-up v0.1 and the Claude doc "In the press: page text". Coverage from his old Squarespace page, grouped into four topics, with dead links and repeats left out, plus newer items (2024 to 2026 hospital news, Healio, Targeted Oncology). Two films play from YouTube, only when play is pressed; the Privacy notice now says so. He chose not to keep the two BBC radio recordings from the old page. The redirect from `/in-the-press` to About is removed. The "In the press" link is back in the footer of every page and the "All press coverage" button is back on About, so every page has a new version: home v1.39, for-patients v1.23, for-professionals v1.25, virtual-grand-rounds v1.32, about v1.35, contact-us v1.14, privacy v1.4, personalised-care v1.15, your-consultation v1.4, your-operation v1.4, early-lung-cancer v1.8, how-much-lung-to-remove v1.7, locally-advanced-lung-cancer v1.7, advanced-lung-cancerstage-iv v1.7, small-cell-lung-cancer v1.5, nonsmoking-lung-cancer v1.5, pneumothorax v1.9, emphysema v1.5, pleural-effusion-surgery v1.7, mediastinal-surgery v1.7, airway-reconstruction v1.6, day-case-thoracic-surgery v1.7, single-keyhole-surgery v1.6, ai-for-medical-advice v1.6, why-doctors-cannot-predict-prognosis v1.5, keyhole-surgery-for-pericardial-effusion v1.5, lung-cancer-screening v1.5, lung-screening-faqs v1.5, your-recovery v1.4, testimonials v1.4, grand-rounds-archive v1.4, recording-data v1.3, summarising-data v1.3, comparing-single-outcome-and-variable v1.3, comparing-with-multiple-variables v1.3, advanced-statistical-methods v1.3, predicting-survival v1.3.
 - **Launch, 24 Dec 2026**: Professor Lim gave the go-ahead at 11am ("Yes, I'm ready, launch now"), a day earlier than planned. `launched: true` in `_config.yml`, so every page says `index, follow` and `robots.txt` names the sitemap. No page content changed. The domain was moved at about 11:10am and HTTPS enforced at 11:16am. Checked straight afterwards on www.drericlim.com: all 37 pages open and say `index, follow`; every internal link works except the awaited photo of Michael Evans; a sample of 23 old addresses lead to their new pages; drericlim.com and http addresses forward to https://www.drericlim.com; and all the patient page and About films and two archive lectures play.
 - **Same lungs in seven header graphics, 23 Dec 2026** (early-lung-cancer v1.7, how-much-lung-to-remove v1.6, locally-advanced-lung-cancer v1.6, advanced-lung-cancerstage-iv v1.6, pneumothorax v1.8, pleural-effusion-surgery v1.6, single-keyhole-surgery v1.5): Professor Lim asked for the lungs to be uniform. He compared the lungs from his logo with one drawn set and chose the logo lungs throughout. Only the seven round graphics changed; the page text and "Last reviewed" dates are the same. The recipe is in `assets/articles/README.md`.
 - **For professionals v1.24, 23 Dec 2026**: the VIOLET and MARS 2 cards each end with a short "Further papers" list, four for VIOLET and three for MARS 2, with a plain-English title, one line on what the paper found, journal and year (Professor Lim chose the cards, Option B of the mock-up v0.1, with a line on each finding taken from Option A). RAMON has none, as only its protocol is published. The papers are typed into the cards by hand, not copied from A3. Details checked against PubMed.

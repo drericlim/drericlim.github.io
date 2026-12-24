@@ -23,6 +23,7 @@
 | virtual Grand Rounds | `/virtual-grand-rounds` | The teaching programme, upcoming talks and archive |
 | virtual Grand Rounds archive | `/grand-rounds-archive` | Every past lecture since 2021, to watch or listen to |
 | About | `/about` | Professor Lim's story, career, where he practises and the team |
+| In the press | `/in-the-press` | News coverage and interviews, grouped by topic, with links to the original articles |
 | Contact | `/contact-us` | The enquiry form, phone number and directions |
 | Privacy notice | `/privacy` | What happens to the details people send through the form |
 
@@ -414,6 +415,7 @@ Fuller sections will be added to the guide as each piece is finished:
 - **Roles and committees, and Awards (About page):** these come from A3, Professor Lim's academic record, not from anything the team types. Only the entries he ticks "Show on website" in A3 appear. To correct one, change it in A3, then ask Claude: "Please update the website from A3."
 - **Publications (For professionals page):** the list also comes from A3. To add or correct a paper, change it in A3. The website updates itself from A3 on the 3rd of each month. To update it sooner, ask Claude: "Please update the website from A3."
 - **Further papers under VIOLET and MARS 2 (For professionals page):** these short lists are chosen by Professor Lim and do not come from A3. To add or remove a paper, ask Claude and give the paper's title or DOI.
+- **In the press page:** live from 24 December 2026. To add a news story, send Claude the link and say "Please add this to the press page". If a newspaper removes an old article, ask Claude to take the link off.
 - **Thoracic Reflections:** shown as "Coming soon" until the first essays are ready. The full design for the section is saved in `docs/thoracic-reflections-section-v1.8.html`.
 - **Articles:** publishing a new article or video. (Patient guides are now covered in section 4.)
 - **Launch:** done on 24 December 2026. What was changed, and how to undo it, is in `docs/launch-plan.md`.
