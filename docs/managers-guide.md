@@ -6,10 +6,11 @@
 
 ## 1. The new website at a glance
 
-- The new drericlim.com is being built to replace the current Squarespace site. Squarespace stays live until the new site is finished and approved.
-- While it is being built, the new site can be seen at **https://drericlim.github.io/**. It is hidden from Google until launch.
-- At launch, the drericlim.com address will be moved to the new site. Old links and bookmarks will still work: addresses from the Squarespace site that have changed lead to the matching new page by themselves.
-- **After launch, do not cancel Squarespace straight away.** It is the way back if something goes wrong. The launch plan says when it is safe.
+- The new website went live at **https://www.drericlim.com/** on 24 December 2026, replacing the Squarespace site.
+- **Every change now appears to the public within a few minutes.** There is no separate test copy, so check wording with Professor Lim before making a change.
+- Old links and bookmarks still work: addresses from the Squarespace site that have changed lead to the matching new page by themselves.
+- **Do not cancel Squarespace before 24 March 2027**, and do not disconnect drericlim.com from it. It is the way back if something goes wrong.
+- The drericlim.com address and its email are managed at IONOS. Please do not change anything there: IONOS may show a red "SSL certificate" warning, which can be ignored because GitHub supplies the site's security certificate.
 
 ### The main pages
 
@@ -384,11 +385,11 @@ The About page shows one film at a time beside the quote, taking turns weekly li
 
 - `vimeo` is the number at the end of the film's Vimeo address (vimeo.com/**231725351**).
 - `label` is the wording on the play button. `title` is a short description read out to visitors who use screen readers.
-- **To preview a particular film** without waiting for its week, add `?film=` and its position in the list to the About page address, e.g. **drericlim.github.io/about/?film=2#film** for the second film.
+- **To preview a particular film** without waiting for its week, add `?film=` and its position in the list to the About page address, e.g. **www.drericlim.com/about/?film=2#film** for the second film.
 - `thumbnail` is the cover picture shown behind the play button, kept in `assets/films/` (named `vimeo-` plus the film's number). Ask Claude to fetch it from Vimeo when adding a film.
 - **To add a film,** copy a block, paste it at the end of the list, change the details and commit. Or simply give Claude the Vimeo link.
 - **To remove one,** delete its block. Films take turns in the order listed.
-- **In Vimeo, each film must be allowed to play on the website.** Open the film in Vimeo, go to **Settings → Privacy → "Where can this be embedded?"**, choose **Specific domains**, and add `drericlim.com`, `www.drericlim.com` and (while testing) `drericlim.github.io`. Otherwise the site shows a Vimeo message saying the video can't be played here.
+- **In Vimeo, each film must be allowed to play on the website.** Open the film in Vimeo, go to **Settings → Privacy → "Where can this be embedded?"**, choose **Specific domains**, and add `drericlim.com` and `www.drericlim.com`. Otherwise the site shows a Vimeo message saying the video can't be played here.
 - When a film finishes, the website puts the cover back automatically. In Vimeo, it's still worth setting each film's **End screen** to **Empty** (Share → Embed → End screen), so Vimeo never suggests other videos.
 - To change how often the film changes, edit the `about-film` line in `_data/photo-rotation.yml` (`weekly` or `daily`).
 
@@ -402,9 +403,9 @@ Seven patient pages show one of Professor Lim's Vimeo films under the "In brief"
 
 ---
 
-## 7. Still to come before launch
+## 7. Recently added, and still to come
 
-These sections of the guide will be added as each piece is built:
+Fuller sections will be added to the guide as each piece is finished:
 
 - **The contact form:** connected on 23 December 2026 through Formspark, a form service. Each enquiry arrives as an email to Professor Lim and Maria, titled "Website enquiry" and the subject chosen. Press Reply to answer the person directly. Formspark also keeps a copy until someone deletes it in its dashboard, and holds suspected spam there for 30 days, so look there if a message seems to be missing. Formspark's terms do not allow health information to be collected, so please delete each message from its dashboard once it has been dealt with.
 - **Privacy notice** (`/privacy`, built 23 December 2026): it makes promises that the team must keep. Delete each message from the Formspark dashboard **within one month**, and delete enquiry emails from people who do not become patients **after 12 months**. If someone asks to see, correct or delete their details, reply within one month; acknowledge a complaint about privacy within 30 days.
@@ -415,7 +416,7 @@ These sections of the guide will be added as each piece is built:
 - **Further papers under VIOLET and MARS 2 (For professionals page):** these short lists are chosen by Professor Lim and do not come from A3. To add or remove a paper, ask Claude and give the paper's title or DOI.
 - **Thoracic Reflections:** shown as "Coming soon" until the first essays are ready. The full design for the section is saved in `docs/thoracic-reflections-section-v1.8.html`.
 - **Articles:** publishing a new article or video. (Patient guides are now covered in section 4.)
-- **Launch day:** moving the drericlim.com address to the new site. The steps, and how to undo them, are in `docs/launch-plan.md`.
+- **Launch:** done on 24 December 2026. What was changed, and how to undo it, is in `docs/launch-plan.md`.
 
 ---
 
