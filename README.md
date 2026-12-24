@@ -28,7 +28,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Your consultation | `/your-consultation` | v1.4 | 24 Dec 2026 | `your-consultation/index.html` | `YYYYMMDD-patient-your-consultation.html`, saved nightly |
 | Your operation | `/your-operation` | v1.4 | 24 Dec 2026 | `your-operation/index.html` | `YYYYMMDD-patient-your-operation.html`, saved nightly |
 | Early lung cancer | `/early-lung-cancer` | v1.8 | 24 Dec 2026 | `early-lung-cancer/index.html` | `YYYYMMDD-patient-early-lung-cancer.html`, saved nightly |
-| How much lung to remove | `/how-much-lung-to-remove` | v1.7 | 24 Dec 2026 | `how-much-lung-to-remove/index.html` | `YYYYMMDD-patient-how-much-lung-to-remove.html`, saved nightly |
+| How much lung to remove | `/how-much-lung-to-remove` | v1.8 | 24 Dec 2026 | `how-much-lung-to-remove/index.html` | `YYYYMMDD-patient-how-much-lung-to-remove.html`, saved nightly |
 | Locally advanced lung cancer | `/locally-advanced-lung-cancer` | v1.7 | 24 Dec 2026 | `locally-advanced-lung-cancer/index.html` | `YYYYMMDD-patient-locally-advanced-lung-cancer.html`, saved nightly |
 | Advanced lung cancer (stage IV) | `/advanced-lung-cancerstage-iv` | v1.7 | 24 Dec 2026 | `advanced-lung-cancerstage-iv/index.html` | `YYYYMMDD-patient-advanced-lung-cancerstage-iv.html`, saved nightly |
 | Small cell lung cancer | `/small-cell-lung-cancer` | v1.5 | 24 Dec 2026 | `small-cell-lung-cancer/index.html` | `YYYYMMDD-patient-small-cell-lung-cancer.html`, saved nightly |
@@ -70,6 +70,7 @@ The six statistics modules use one shared design, `_layouts/statistics-module.ht
 
 ### Amendment history
 
+- **How much lung to remove v1.8, 24 Dec 2026**: Kobe photo caption and alt text say "Professor" for Okada, Tsutani and Saji (his correction; titles checked on their university pages).
 - **How much lung to remove v1.7, 24 Dec 2026**: Professor Lim's photo from Kobe, 2026, added after the paragraph introducing JCOG0802 and CALGB 140503 (cropped from the chest up; `assets/images/jcog0802-kobe-2026.jpg`), with the caption he approved: "Kobe, 2026: discussing what the JCOG0802 trial means for patients. From left: Dr Morihito Okada, Dr Yasuhiro Tsutani, me and Dr Hisashi Saji." Last reviewed date now December 2026 (24 Dec).
 - **In the press v1.2, 24 Dec 2026**: both films now have a cover picture above a navy play bar, in the style of the patient pages, approved by Professor Lim on mock-up `film-covers-v0.1`. The covers are frames from the films (`assets/films/youtube-<id>.jpg`). The BBC cover says "BBC News London" in words: the BBC logo never appears in the clip, so none was added.
 - **In the press v1.1 and About v1.36, 24 Dec 2026**: Professor Lim asked for every press entry to have a working link, since readers cannot verify one without ("if there are no links, no point leaving it on the page"). The Times 2017 is removed from both pages and the IASLC Ginsberg award from About's press list (it stays under Awards). The broken LaingBuisson link now goes to the awards' previous winners page. Every remaining link on the press page was opened in a browser that day. **Rule: never add a press entry without a link that has been opened in a browser.**

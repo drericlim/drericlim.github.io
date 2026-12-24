@@ -7,7 +7,7 @@ Photos of Professor Lim and of the hospital, used across the site.
 - `eric-lim-portrait.jpg`: main portrait. It's the picture shown when any page is shared on social media and the one Google is told about. (The homepage and About page photos now rotate; see `assets/rotating/`.)
 - `eric-lim-portrait-2.jpg`: second portrait (also in the rotating sets).
 - `ward-round.jpg`: Professor Lim on a ward round, for the Testimonials page.
-- `jcog0802-kobe-2026.jpg`: Professor Lim with Drs Okada, Tsutani and Saji in Kobe, 2026 (JCOG0802 discussions), on How much lung to remove. Cropped from his photo, 1600 by 900.
+- `jcog0802-kobe-2026.jpg`: Professor Lim with Professors Okada, Tsutani and Saji in Kobe, 2026 (JCOG0802 discussions), on How much lung to remove. Cropped from his photo, 1600 by 900.
 
 ## Naming
 
