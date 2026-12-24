@@ -70,6 +70,7 @@ The six statistics modules use one shared design, `_layouts/statistics-module.ht
 
 ### Amendment history
 
+- **Day case surgery v1.7, 24 Dec 2026**: photo of Professor Lim with his first day case lobectomy patient and the patient's wife, the day after the operation, added after the paragraph on his first day case lobectomy (both agreed, he confirmed; patient not named; centred on the patient at his request). Caption: "October 2024: my first day case lobectomy patient, back at the hospital the day after his operation."
 - **How much lung to remove v1.8, 24 Dec 2026**: Kobe photo caption and alt text say "Professor" for Okada, Tsutani and Saji (his correction; titles checked on their university pages).
 - **How much lung to remove v1.7, 24 Dec 2026**: Professor Lim's photo from Kobe, 2026, added after the paragraph introducing JCOG0802 and CALGB 140503 (cropped from the chest up; `assets/images/jcog0802-kobe-2026.jpg`), with the caption he approved: "Kobe, 2026: discussing what the JCOG0802 trial means for patients. From left: Dr Morihito Okada, Dr Yasuhiro Tsutani, me and Dr Hisashi Saji." Last reviewed date now December 2026 (24 Dec).
 - **In the press v1.2, 24 Dec 2026**: both films now have a cover picture above a navy play bar, in the style of the patient pages, approved by Professor Lim on mock-up `film-covers-v0.1`. The covers are frames from the films (`assets/films/youtube-<id>.jpg`). The BBC cover says "BBC News London" in words: the BBC logo never appears in the clip, so none was added.
