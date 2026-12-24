@@ -4,6 +4,7 @@
   { "name": "For professionals",                                  "file": "for-professionals/index.html",                        "address": "/for-professionals",                        "drive": "hub-for-professionals" },
   { "name": "virtual Grand Rounds",                               "file": "virtual-grand-rounds/index.html",                     "address": "/virtual-grand-rounds",                     "drive": "hub-virtual-grand-rounds" },
   { "name": "About",                                              "file": "about/index.html",                                    "address": "/about",                                    "drive": "hub-about" },
+  { "name": "In the press", "file": "in-the-press/index.html", "address": "/in-the-press", "drive": "in-the-press" },
   { "name": "Contact",                                            "file": "contact-us/index.html",                               "address": "/contact-us",                               "drive": "contact" },
   { "name": "Privacy notice",                                     "file": "privacy/index.html",                                  "address": "/privacy",                                  "drive": "privacy" },
   { "name": "Personalised care",                                  "file": "personalised-care/index.html",                        "address": "/personalised-care",                        "drive": "patient-personalised-care" },
