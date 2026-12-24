@@ -2,11 +2,11 @@
 
 The website of Professor Eric Lim, thoracic surgeon at the Royal Brompton Hospital.
 
-## Status: testing
+## Status: live since 24 December 2026
 
-This repository holds the new site while it is being built and tested. The live site is still drericlim.com on Squarespace. The domain moves here only once every page is approved and tested.
+This repository is the live website, https://www.drericlim.com/. **Every change pushed to `main` is public within a minute or two; there is no separate test site.** The old test address, https://drericlim.github.io/, forwards to it. Where older notes below say "test site", they mean this site before the launch.
 
-The test site is published at https://drericlim.github.io/
+The old Squarespace site is the way back if something goes wrong: keep it paid for, with drericlim.com still connected there, until at least 24 March 2027 (see "Undo" in `docs/launch-plan.md`).
 
 ## Version register
 
@@ -57,9 +57,9 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Logo (dark and light) | none | official | 27 Oct 2026 | `assets/icons/logo-on-dark.svg`, `assets/icons/logo-on-light.svg` | `20261027-logo-dark.svg`, `20261027-logo-light.svg` |
 | Page not found | any missing address | v0.1 (draft) | 23 Dec 2026 | `404.html` | none |
 
-### Drafts on the test site (not yet approved)
+### Drafts (not yet approved)
 
-These pages are built and can be seen on the test site, but Professor Lim has not yet approved them. They are not saved to Drive. When one is approved, move it to the register above as v1.0 and add it to `tools/drive-backup/pages.json`.
+These pages are built and can be seen on the site, but Professor Lim has not yet approved them. They are not saved to Drive. When one is approved, move it to the register above as v1.0 and add it to `tools/drive-backup/pages.json`.
 
 | Page | Address | Draft version | Built on | File |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ The six statistics modules use one shared design, `_layouts/statistics-module.ht
 
 ### Amendment history
 
-- **Launch, 24 Dec 2026**: Professor Lim gave the go-ahead at 11am ("Yes, I'm ready, launch now"), a day earlier than planned. `launched: true` in `_config.yml`, so every page says `index, follow` and `robots.txt` names the sitemap. No page content changed.
+- **Launch, 24 Dec 2026**: Professor Lim gave the go-ahead at 11am ("Yes, I'm ready, launch now"), a day earlier than planned. `launched: true` in `_config.yml`, so every page says `index, follow` and `robots.txt` names the sitemap. No page content changed. The domain was moved at about 11:10am and HTTPS enforced at 11:16am. Checked straight afterwards on www.drericlim.com: all 37 pages open and say `index, follow`; every internal link works except the awaited photo of Michael Evans; a sample of 23 old addresses lead to their new pages; drericlim.com and http addresses forward to https://www.drericlim.com; and all the patient page and About films and two archive lectures play.
 - **Same lungs in seven header graphics, 23 Dec 2026** (early-lung-cancer v1.7, how-much-lung-to-remove v1.6, locally-advanced-lung-cancer v1.6, advanced-lung-cancerstage-iv v1.6, pneumothorax v1.8, pleural-effusion-surgery v1.6, single-keyhole-surgery v1.5): Professor Lim asked for the lungs to be uniform. He compared the lungs from his logo with one drawn set and chose the logo lungs throughout. Only the seven round graphics changed; the page text and "Last reviewed" dates are the same. The recipe is in `assets/articles/README.md`.
 - **For professionals v1.24, 23 Dec 2026**: the VIOLET and MARS 2 cards each end with a short "Further papers" list, four for VIOLET and three for MARS 2, with a plain-English title, one line on what the paper found, journal and year (Professor Lim chose the cards, Option B of the mock-up v0.1, with a line on each finding taken from Option A). RAMON has none, as only its protocol is published. The papers are typed into the cards by hand, not copied from A3. Details checked against PubMed.
 - **Section 01 of For professionals renamed, 23 Dec 2026**: "Research" is now "Clinical trials I have led" (Professor Lim's choice: more specific to him, and not tied to one funder), on the section label, in that page's menu and in the footer of every page. The address `#research`, the headline and the text are unchanged. New versions: home v1.38, for-patients v1.22, for-professionals v1.23, virtual-grand-rounds v1.31, about v1.34, contact-us v1.13, privacy v1.3, personalised-care v1.14, your-consultation v1.3, your-operation v1.3, early-lung-cancer v1.6, how-much-lung-to-remove v1.5, locally-advanced-lung-cancer v1.5, advanced-lung-cancerstage-iv v1.5, small-cell-lung-cancer v1.4, nonsmoking-lung-cancer v1.4, pneumothorax v1.7, emphysema v1.4, pleural-effusion-surgery v1.5, mediastinal-surgery v1.6, airway-reconstruction v1.5, day-case-thoracic-surgery v1.6, single-keyhole-surgery v1.4, ai-for-medical-advice v1.5, why-doctors-cannot-predict-prognosis v1.4, keyhole-surgery-for-pericardial-effusion v1.4, lung-cancer-screening v1.4, lung-screening-faqs v1.4, your-recovery v1.3, testimonials v1.3, grand-rounds-archive v1.3, recording-data v1.2, summarising-data v1.2, comparing-single-outcome-and-variable v1.2, comparing-with-multiple-variables v1.2, advanced-statistical-methods v1.2, predicting-survival v1.2.
@@ -320,11 +320,11 @@ The six statistics modules use one shared design, `_layouts/statistics-module.ht
 - **This repository** is the master copy of every approved page. Always start changes from the file here.
 - **Google Drive** ([Personal website folder](https://drive.google.com/drive/folders/1d-suhHutQ2Nndfd-cHDlm_kAuBiztmFl)) holds a reference copy of each approved version, named by date (for example `20261106-homepage.html`). Older copies are renamed `-v<version>-superseded` and kept. **Since 6 Nov 2026 Drive is updated automatically**, every night between 11pm and midnight UK time, by a script in Professor Lim's Google account (`tools/drive-backup/`). It saves only pages listed in `tools/drive-backup/pages.json` whose register version is v1.0 or later, checks each copy's size, writes the version into the copy's Drive description, and emails Professor Lim when something was saved or went wrong. So Drive is at most a day behind this repository. Nobody saves to Drive by hand.
 - Home and About copies keep their GitHub Pages front matter and Liquid tags (they are the source files; rotating photos, films and quotes are filled in by GitHub Pages).
-- The only difference between the two copies is the search-engine setting. The test site says `noindex, nofollow` until launch (the switch in `_config.yml`). The Drive copy says `index, follow`, as it will at launch.
+- The only difference between the two copies is the search-engine setting. Before launch the site said `noindex, nofollow` and the Drive copy `index, follow`. Since 24 Dec 2026 both say `index, follow`.
 
 ## Guide for the practice team
 
-`docs/managers-guide.md` is the practice team's guide to the site: where things are kept, what each person needs, and how to make changes. It is kept up to date as the site is built, and will be presented to the managers at launch.
+`docs/managers-guide.md` is the practice team's guide to the site: where things are kept, what each person needs, and how to make changes. It is kept up to date as the site changes, and will be presented to the managers.
 
 ## Content that managers edit
 
@@ -353,19 +353,19 @@ GitHub Pages builds these pages, so **after every push check that the build succ
 
 The six free statistics introductions use the layout `_layouts/statistics-module.html`: the forest-plot header, the same text sizes as the patient guides, the course band and the list of all six modules. Each page file holds its details (`module`, `level`, `title`, `seo_title`, `description`, `address`, `standfirst`, `teaches`, optional `references`) and its text. The names, addresses and order in the list at the foot of each page come from `_data/statistics-modules.yml`; the same list is written by hand on For professionals, section 04. Change `version` and the register with every change.
 
-## Before launch
+## Site settings, and work still to do
 
 - **Patient guides**: Your recovery needs its two placeholder sections written; the four stand-in pictures need replacing; the other patient pages linked from For patients are still to be built on the same layout.
 
-- **The launch steps, and how to undo them, are in `docs/launch-plan.md`.** The launch waits for Professor Lim's clear go-ahead.
-- **Launch switch:** `launched: false` in `_config.yml` keeps `noindex, nofollow` on every page. Changing it to `true` gives every page `index, follow`, adds the sitemap to `robots.txt` and removes `noindex` from the forwarding pages. Do not write the robots tag by hand: in a new page or layout, copy the line from `index.html` (the page must start with front matter).
+- **The launch steps, and how to undo them, are in `docs/launch-plan.md`.** The site was launched on 24 December 2026.
+- **Launch switch:** `launched` in `_config.yml` has been `true` since 24 December 2026; leave it so. `false` puts `noindex, nofollow` on every page and would take the site out of Google. `true` gives every page `index, follow`, adds the sitemap to `robots.txt` and removes `noindex` from the forwarding pages. Do not write the robots tag by hand: in a new page or layout, copy the line from `index.html` (the page must start with front matter).
 - **`sitemap.xml`** lists every page by itself; nothing to edit when a page is added.
-- **Old addresses:** each file in `redirects/` has the old address (`permalink`) and where it leads (`to`). GitHub Pages cannot send a true 301 for these, so they use an instant refresh, which Google treats as a permanent redirect. If a page's address changes after launch, add a file here.
+- **Old addresses:** each file in `redirects/` has the old address (`permalink`) and where it leads (`to`). GitHub Pages cannot send a true 301 for these, so they use an instant refresh, which Google treats as a permanent redirect. If a page's address changes, add a file here.
 - Images: all now in `assets/` (see `assets/README.md`). Still to supply: team photos (4), official partner logos (Medtronic, AstraZeneca, Medela), speaker headshots, and ideally higher-resolution originals of the two portraits.
 - The hero video link is still to be added.
 - **Trial pages**: a page each for VIOLET, MARS 2 and RAMON is proposed (question, at a glance, why it was needed, what we found, what it means, Professor Lim's reflections, papers from the trial, team and funding). Not yet built.
 - **Thoracic Reflections**: restore the full section from `docs/thoracic-reflections-section-v1.8.html` when the first essays are ready.
 - The `/testimonials` page is built (draft); it needs Professor Lim's approval and a header picture.
 - Check the photo beside Tony Marsh's testimonial (it shows a woman and a baby).
-- Vimeo: the six patient page films (199444840, 199444595, 199445152, 199445519, 199445325, 199445622) and the Single keyhole surgery film (240846473) play on `www.drericlim.com` but are blocked on `drericlim.github.io` (checked 23 Dec 2026). Add that address in Vimeo to see them on the test site.
-- Vimeo: each About page film must list `drericlim.com`, `www.drericlim.com` and `drericlim.github.io` under Privacy → "Where can this be embedded?" (Specific domains). Requested from Professor Lim on 25 Oct 2026.
+- Vimeo: the six patient page films (199444840, 199444595, 199445152, 199445519, 199445325, 199445622) and the Single keyhole surgery film (240846473) play on `www.drericlim.com` (checked 24 Dec 2026). They do not play in a copy of the site run anywhere else.
+- Vimeo: each About page film must list `drericlim.com` and `www.drericlim.com` under Privacy → "Where can this be embedded?" (Specific domains). Requested from Professor Lim on 25 Oct 2026.
