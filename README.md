@@ -38,7 +38,7 @@ Versions: drafts are v0.x. The approved version is v1.0. Amendments after approv
 | Pleural effusion | `/pleural-effusion-surgery` | v1.7 | 24 Dec 2026 | `pleural-effusion-surgery/index.html` | `YYYYMMDD-patient-pleural-effusion-surgery.html`, saved nightly |
 | Sub-xiphoid keyhole surgery for mediastinal masses | `/mediastinal-surgery` | v1.7 | 24 Dec 2026 | `mediastinal-surgery/index.html` | `YYYYMMDD-patient-mediastinal-surgery.html`, saved nightly |
 | Airway and blood vessel reconstruction | `/airway-reconstruction` | v1.6 | 24 Dec 2026 | `airway-reconstruction/index.html` | `YYYYMMDD-patient-airway-reconstruction.html`, saved nightly |
-| Day case thoracic surgery | `/day-case-thoracic-surgery` | v1.7 | 24 Dec 2026 | `day-case-thoracic-surgery/index.html` | `YYYYMMDD-patient-day-case-thoracic-surgery.html`, saved nightly |
+| Day case thoracic surgery | `/day-case-thoracic-surgery` | v1.8 | 24 Dec 2026 | `day-case-thoracic-surgery/index.html` | `YYYYMMDD-patient-day-case-thoracic-surgery.html`, saved nightly |
 | Single keyhole surgery | `/single-keyhole-surgery` | v1.6 | 24 Dec 2026 | `single-keyhole-surgery/index.html` | `YYYYMMDD-patient-single-keyhole-surgery.html`, saved nightly |
 | Using AI for medical advice (article) | `/ai-for-medical-advice` | v1.6 | 24 Dec 2026 | `ai-for-medical-advice/index.html` | `YYYYMMDD-article-ai-for-medical-advice.html`, saved nightly |
 | Why doctors cannot predict your prognosis (article) | `/why-doctors-cannot-predict-prognosis` | v1.5 | 24 Dec 2026 | `why-doctors-cannot-predict-prognosis/index.html` | `YYYYMMDD-article-why-doctors-cannot-predict-prognosis.html`, saved nightly |
@@ -70,6 +70,7 @@ The six statistics modules use one shared design, `_layouts/statistics-module.ht
 
 ### Amendment history
 
+- **Day case surgery v1.8, 24 Dec 2026**: "From minor operations to day case lobectomy" now runs in date order (his choice, mock-up v0.1): 2016 minor operations with Caroline Van Oss's quote (moved up from the end of the page), 2023 results of the first 107 patients (moved from the first section), October 2024 first day case lobectomy with the photo, 2025 LaingBuisson award. One sentence split in two; otherwise his wording unchanged. The page now ends with the invitation to send a message.
 - **Day case surgery v1.7, 24 Dec 2026**: photo of Professor Lim with his first day case lobectomy patient and the patient's wife, the day after the operation, added after the paragraph on his first day case lobectomy (both agreed, he confirmed; patient not named; centred on the patient at his request). Caption: "October 2024: my first day case lobectomy patient, back at the hospital the day after his operation."
 - **How much lung to remove v1.8, 24 Dec 2026**: Kobe photo caption and alt text say "Professor" for Okada, Tsutani and Saji (his correction; titles checked on their university pages).
 - **How much lung to remove v1.7, 24 Dec 2026**: Professor Lim's photo from Kobe, 2026, added after the paragraph introducing JCOG0802 and CALGB 140503 (cropped from the chest up; `assets/images/jcog0802-kobe-2026.jpg`), with the caption he approved: "Kobe, 2026: discussing what the JCOG0802 trial means for patients. From left: Dr Morihito Okada, Dr Yasuhiro Tsutani, me and Dr Hisashi Saji." Last reviewed date now December 2026 (24 Dec).
